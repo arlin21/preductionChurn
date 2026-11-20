@@ -1,0 +1,801 @@
+customer_id,age,gender,tenure,monthly_charges,total_charges,contract_type,payment_method,internet_service,number_of_complaints,churn_label
+C0001,35,Homme,46.0,22.49,1115.69,Mensuel,Virement,Fibre,3,1
+C0002,31,Homme,30.4,22.97,726.4,Deux ans,Carte bancaire,ADSL,3,0
+C0003,73,Homme,32.3,47.81,1456.34,Mensuel,Chèque,Câble,1,0
+C0004,40,Femme,7.4,57.98,432.16,Deux ans,Prélèvement automatique,Fibre,3,0
+C0005,71,Femme,27.3,75.19,1940.98,Deux ans,Virement,Fibre,0,0
+C0006,24,Femme,5.7,43.27,239.5,Un an,Chèque,Câble,0,0
+C0007,22,Homme,50.5,88.34,4255.91,Deux ans,Virement,ADSL,2,0
+C0008,38,Homme,49.5,41.95,1896.36,Mensuel,Carte bancaire,Câble,1,0
+C0009,31,Femme,40.8,91.78,3554.87,Un an,Chèque,ADSL,1,0
+C0010,75,Femme,18.9,78.45,1361.39,Un an,Virement,ADSL,2,1
+C0011,68,Femme,7.9,82.73,718.42,Deux ans,Carte bancaire,Aucun,1,0
+C0012,18,Homme,69.9,106.07,7317.56,Deux ans,Prélèvement automatique,Câble,0,0
+C0013,34,Homme,68.7,107.58,7402.07,Deux ans,Carte bancaire,Câble,5,0
+C0014,67,Homme,26.9,36.14,1055.6,Deux ans,Prélèvement automatique,Aucun,0,0
+C0015,21,Homme,59.9,50.74,3231.43,Deux ans,Carte bancaire,Fibre,4,0
+C0016,60,Femme,38.4,32.57,1277.35,Deux ans,Virement,Câble,2,0
+C0017,62,Homme,66.9,95.52,6581.84,Deux ans,Prélèvement automatique,Aucun,8,0
+C0018,32,Homme,37.3,32.09,1078.98,Un an,Carte bancaire,ADSL,2,0
+C0019,20,Femme,4.2,26.73,105.85,Mensuel,Virement,Câble,3,1
+C0020,48,Homme,67.4,77.09,5361.08,Un an,Chèque,ADSL,0,0
+C0021,21,Homme,29.6,106.37,2902.5,Mensuel,Chèque,Câble,4,1
+C0022,29,Femme,38.6,34.01,1407.66,Un an,Virement,Fibre,2,0
+C0023,71,Homme,3.6,119.92,430.1,Mensuel,Virement,ADSL,1,1
+C0024,18,Femme,65.0,36.45,2585.95,Un an,Chèque,Câble,2,0
+C0025,27,Homme,40.0,91.83,3704.2,Un an,Virement,Fibre,2,0
+C0026,50,Homme,4.1,78.41,293.7,Mensuel,Carte bancaire,ADSL,0,0
+C0027,54,Homme,29.1,114.15,3377.35,Deux ans,Carte bancaire,Fibre,1,0
+C0028,63,Femme,67.3,40.42,2799.43,Mensuel,Prélèvement automatique,Aucun,0,0
+C0029,18,Femme,66.9,113.56,7606.11,Deux ans,Carte bancaire,Fibre,2,0
+C0030,33,Femme,25.1,26.87,701.89,Un an,Virement,Aucun,4,0
+C0031,18,Femme,71.1,85.39,6544.44,Deux ans,Carte bancaire,ADSL,1,0
+C0032,31,Femme,11.2,48.17,583.54,Mensuel,Prélèvement automatique,Aucun,1,1
+C0033,20,Homme,45.7,102.92,4648.73,Un an,Virement,Câble,0,0
+C0034,78,Homme,40.4,31.18,1171.01,Deux ans,Carte bancaire,Câble,2,0
+C0035,68,Homme,22.2,109.89,2368.17,Un an,Virement,ADSL,3,1
+C0036,65,Homme,63.0,117.37,6691.53,Mensuel,Virement,ADSL,5,1
+C0037,69,Homme,23.9,113.07,2453.07,Un an,Virement,Fibre,1,1
+C0038,40,Femme,14.4,111.84,1577.79,Mensuel,Virement,Fibre,3,1
+C0039,40,Femme,5.0,97.32,532.38,Deux ans,Prélèvement automatique,Fibre,0,1
+C0040,24,Femme,69.3,46.54,3232.59,Un an,Prélèvement automatique,Aucun,3,0
+C0041,63,Femme,41.5,45.46,2055.96,Mensuel,Virement,Câble,2,0
+C0042,25,Femme,44.9,86.33,4029.1,Deux ans,Prélèvement automatique,Aucun,1,0
+C0043,42,Homme,13.8,86.48,1074.18,Deux ans,Prélèvement automatique,Aucun,2,0
+C0044,59,Femme,31.0,77.99,2423.09,Un an,Chèque,Aucun,3,0
+C0045,60,Homme,69.1,93.59,6791.89,Un an,Prélèvement automatique,Fibre,4,0
+C0046,19,Homme,16.2,39.9,696.3,Mensuel,Chèque,Fibre,2,1
+C0047,43,Homme,51.7,58.39,2849.01,Mensuel,Carte bancaire,Fibre,4,0
+C0048,53,Homme,50.1,66.44,3440.21,Mensuel,Chèque,ADSL,4,0
+C0049,75,Femme,42.9,114.99,5173.46,Deux ans,Chèque,Aucun,5,0
+C0050,58,Femme,18.7,44.71,765.43,Deux ans,Chèque,ADSL,1,0
+C0051,52,Homme,19.6,51.96,947.7,Mensuel,Virement,ADSL,1,1
+C0052,47,Femme,29.9,53.08,1672.73,Mensuel,Virement,Aucun,1,0
+C0053,54,Femme,1.4,108.06,147.96,Un an,Carte bancaire,Câble,1,0
+C0054,65,Homme,60.2,73.81,4024.82,Un an,Virement,Câble,2,0
+C0055,28,Femme,48.9,60.42,3050.86,Mensuel,Carte bancaire,Aucun,3,1
+C0056,29,Homme,30.9,106.68,3182.25,Un an,Chèque,Câble,0,0
+C0057,71,Femme,27.3,95.19,2619.17,Un an,Carte bancaire,Aucun,0,0
+C0058,67,Homme,25.2,85.0,2193.98,Mensuel,Virement,ADSL,4,1
+C0059,78,Homme,34.1,31.43,1094.75,Un an,Prélèvement automatique,Câble,0,0
+C0060,37,Homme,8.2,101.92,903.95,Deux ans,Carte bancaire,Câble,2,0
+C0061,55,Homme,67.8,39.82,2735.4,Mensuel,Prélèvement automatique,Fibre,4,1
+C0062,22,Femme,38.4,86.14,3612.61,Mensuel,Chèque,Aucun,0,0
+C0063,45,Homme,59.7,90.72,5768.82,Deux ans,Prélèvement automatique,Aucun,2,0
+C0064,77,Homme,23.2,44.54,1047.76,Un an,Chèque,ADSL,4,1
+C0065,38,Homme,24.2,69.42,1626.32,Un an,Virement,Câble,4,0
+C0066,18,Homme,50.5,47.62,2528.98,Mensuel,Virement,Aucun,2,0
+C0067,68,Homme,46.5,69.07,3046.87,Mensuel,Prélèvement automatique,ADSL,1,0
+C0068,40,Femme,26.6,75.34,1912.23,Deux ans,Prélèvement automatique,Câble,3,1
+C0069,25,Homme,8.7,39.25,347.59,Mensuel,Virement,Aucun,1,0
+C0070,71,Homme,43.0,118.04,4582.51,Un an,Virement,Câble,0,0
+C0071,53,Femme,19.8,117.42,2098.13,Deux ans,Virement,Aucun,0,0
+C0072,21,Femme,34.5,54.06,1706.2,Un an,Carte bancaire,Fibre,1,0
+C0073,54,Femme,3.9,34.91,133.87,Mensuel,Virement,Fibre,2,1
+C0074,42,Femme,44.5,97.56,4446.51,Un an,Prélèvement automatique,Aucun,1,0
+C0075,31,Homme,53.3,114.75,6179.77,Un an,Carte bancaire,ADSL,1,1
+C0076,48,Femme,29.4,88.93,2720.69,Mensuel,Virement,Câble,3,1
+C0077,68,Homme,49.5,112.38,6017.19,Un an,Carte bancaire,ADSL,3,0
+C0078,37,Femme,5.1,36.58,194.01,Un an,Carte bancaire,Aucun,3,0
+C0079,23,Homme,36.0,69.37,2361.93,Un an,Prélèvement automatique,Câble,0,0
+C0080,19,Femme,62.0,78.7,5027.26,Deux ans,Carte bancaire,ADSL,2,0
+C0081,58,Femme,13.1,78.52,991.8,Mensuel,Chèque,Câble,1,1
+C0082,49,Femme,11.6,61.15,683.03,Deux ans,Chèque,Fibre,2,1
+C0083,50,Homme,69.9,60.41,4238.23,Deux ans,Chèque,Aucun,0,0
+C0084,21,Homme,35.9,64.19,2395.79,Un an,Virement,Câble,2,1
+C0085,33,Homme,70.1,80.88,6227.88,Un an,Carte bancaire,Aucun,0,0
+C0086,71,Homme,33.2,31.74,1050.08,Un an,Prélèvement automatique,Câble,1,0
+C0087,30,Homme,32.9,34.45,1198.63,Mensuel,Prélèvement automatique,Aucun,1,1
+C0088,71,Femme,0.2,92.6,18.71,Mensuel,Chèque,Aucun,1,1
+C0089,30,Homme,32.8,52.17,1680.64,Deux ans,Chèque,ADSL,5,0
+C0090,42,Femme,34.1,111.33,3512.57,Deux ans,Virement,Aucun,6,0
+C0091,72,Femme,23.9,30.03,704.8,Mensuel,Chèque,Fibre,3,1
+C0092,34,Femme,11.1,66.94,795.39,Deux ans,Chèque,Fibre,5,0
+C0093,63,Femme,27.4,51.66,1467.69,Deux ans,Carte bancaire,Fibre,1,0
+C0094,24,Homme,16.4,29.03,432.86,Un an,Virement,Câble,5,0
+C0095,27,Homme,21.1,57.47,1110.51,Deux ans,Chèque,ADSL,0,0
+C0096,76,Homme,44.6,44.07,2031.11,Mensuel,Chèque,Câble,2,0
+C0097,52,Homme,33.5,48.75,1567.52,Mensuel,Chèque,Câble,7,0
+C0098,37,Homme,49.7,65.67,3310.75,Un an,Chèque,Fibre,1,0
+C0099,71,Femme,71.5,49.51,3713.55,Un an,Carte bancaire,Fibre,5,0
+C0100,32,Femme,65.0,97.56,6621.6,Mensuel,Virement,Câble,3,0
+C0101,75,Homme,60.4,82.81,5234.16,Un an,Chèque,Fibre,2,1
+C0102,29,Homme,21.2,94.74,1910.86,Mensuel,Prélèvement automatique,Câble,4,1
+C0103,65,Femme,34.7,100.64,3818.03,Mensuel,Chèque,Fibre,0,0
+C0104,72,Femme,52.1,117.98,5684.02,Mensuel,Chèque,Fibre,1,1
+C0105,42,Femme,53.9,46.21,2682.12,Mensuel,Virement,Aucun,0,0
+C0106,22,Femme,65.9,42.13,2523.91,Deux ans,Prélèvement automatique,Aucun,0,0
+C0107,33,Homme,71.7,31.6,2375.9,Un an,Chèque,Câble,3,0
+C0108,27,Femme,30.2,94.22,3095.3,Deux ans,Carte bancaire,Aucun,3,0
+C0109,46,Homme,49.7,41.72,2271.64,Un an,Carte bancaire,Câble,2,0
+C0110,25,Femme,28.7,38.97,1081.2,Mensuel,Virement,Fibre,0,0
+C0111,71,Homme,56.7,40.51,2135.01,Deux ans,Virement,ADSL,1,0
+C0112,27,Homme,0.2,105.83,22.72,Deux ans,Prélèvement automatique,ADSL,0,1
+C0113,55,Femme,25.8,98.83,2673.08,Mensuel,Virement,Câble,0,1
+C0114,67,Femme,53.7,67.61,3954.09,Deux ans,Carte bancaire,Aucun,2,0
+C0115,51,Femme,56.4,106.69,6435.28,Un an,Carte bancaire,Fibre,8,1
+C0116,46,Homme,7.8,91.23,679.57,Mensuel,Prélèvement automatique,ADSL,0,1
+C0117,56,Femme,39.5,52.51,1914.19,Un an,Chèque,Fibre,4,0
+C0118,73,Homme,63.2,75.12,5058.47,Un an,Chèque,ADSL,1,0
+C0119,38,Femme,52.5,51.24,2868.6,Un an,Virement,Aucun,0,0
+C0120,69,Homme,7.0,93.87,645.37,Deux ans,Carte bancaire,Câble,3,0
+C0121,76,Homme,67.8,62.28,4228.84,Un an,Prélèvement automatique,Câble,0,0
+C0122,40,Femme,34.7,104.72,3884.63,Mensuel,Prélèvement automatique,ADSL,4,0
+C0123,59,Homme,58.9,81.35,4985.76,Deux ans,Prélèvement automatique,Fibre,0,0
+C0124,73,Homme,24.5,20.6,518.14,Deux ans,Chèque,Fibre,0,1
+C0125,44,Femme,53.7,41.5,2150.28,Un an,Virement,Câble,1,0
+C0126,27,Homme,42.9,108.32,4797.43,Deux ans,Carte bancaire,Fibre,1,0
+C0127,66,Homme,31.8,47.31,1558.16,Un an,Chèque,Fibre,1,0
+C0128,43,Homme,48.0,24.53,1240.4,Mensuel,Virement,Câble,6,0
+C0129,49,Femme,20.8,31.99,629.48,Mensuel,Virement,Aucun,2,0
+C0130,43,Homme,48.1,55.41,2858.24,Un an,Carte bancaire,Aucun,6,0
+C0131,44,Femme,41.3,90.94,3509.34,Mensuel,Chèque,Fibre,6,1
+C0132,41,Homme,33.1,88.95,2885.62,Un an,Carte bancaire,ADSL,2,1
+C0133,32,Femme,62.7,94.57,5566.54,Mensuel,Carte bancaire,Fibre,2,0
+C0134,59,Homme,25.3,115.81,2738.66,Mensuel,Carte bancaire,ADSL,1,1
+C0135,78,Femme,54.7,27.53,1544.21,Un an,Chèque,Câble,5,1
+C0136,37,Femme,4.9,64.21,302.7,Deux ans,Carte bancaire,Câble,2,0
+C0137,22,Homme,4.1,103.16,461.38,Deux ans,Chèque,Aucun,2,0
+C0138,54,Homme,3.0,110.89,329.38,Un an,Chèque,ADSL,6,1
+C0139,23,Homme,60.3,118.23,7163.59,Mensuel,Virement,Aucun,8,1
+C0140,42,Femme,26.2,111.78,2691.13,Un an,Carte bancaire,Câble,0,0
+C0141,60,Homme,20.5,92.36,1821.52,Un an,Carte bancaire,ADSL,5,1
+C0142,63,Homme,47.7,32.89,1622.23,Un an,Chèque,Câble,4,0
+C0143,51,Homme,53.2,88.53,4529.76,Deux ans,Chèque,Câble,0,0
+C0144,30,Homme,24.6,96.61,2513.56,Mensuel,Virement,Fibre,1,1
+C0145,51,Homme,38.9,93.85,3398.32,Deux ans,Prélèvement automatique,ADSL,3,1
+C0146,75,Homme,49.9,82.46,4259.89,Deux ans,Chèque,Fibre,1,0
+C0147,65,Femme,32.0,48.48,1639.59,Mensuel,Virement,Câble,6,0
+C0148,54,Femme,14.0,87.82,1209.48,Un an,Prélèvement automatique,Aucun,2,1
+C0149,73,Femme,14.4,80.46,1066.53,Mensuel,Chèque,Câble,2,1
+C0150,66,Homme,61.3,48.5,2730.28,Un an,Chèque,ADSL,4,0
+C0151,77,Homme,58.8,108.45,6039.88,Un an,Carte bancaire,Aucun,2,0
+C0152,77,Homme,27.0,22.81,589.62,Deux ans,Prélèvement automatique,ADSL,0,0
+C0153,63,Femme,50.1,33.87,1600.39,Un an,Carte bancaire,Fibre,0,0
+C0154,45,Homme,67.7,80.88,5189.14,Un an,Virement,Câble,0,0
+C0155,71,Femme,44.8,26.27,1127.77,Deux ans,Carte bancaire,ADSL,3,1
+C0156,29,Homme,25.4,77.06,1974.58,Deux ans,Prélèvement automatique,Fibre,6,0
+C0157,73,Femme,36.5,22.02,725.97,Mensuel,Chèque,Câble,1,0
+C0158,58,Homme,24.8,93.28,2334.63,Deux ans,Prélèvement automatique,ADSL,0,0
+C0159,47,Femme,12.6,97.9,1301.68,Deux ans,Virement,ADSL,0,0
+C0160,30,Homme,21.1,24.37,518.63,Un an,Prélèvement automatique,Aucun,7,1
+C0161,40,Homme,54.2,39.1,2063.28,Deux ans,Prélèvement automatique,Câble,0,0
+C0162,42,Femme,53.5,109.45,6203.74,Mensuel,Chèque,Aucun,1,1
+C0163,45,Homme,5.9,62.44,355.72,Deux ans,Prélèvement automatique,Câble,0,0
+C0164,28,Femme,32.1,91.76,3187.97,Un an,Chèque,Fibre,3,1
+C0165,68,Homme,31.3,83.94,2758.63,Mensuel,Chèque,Câble,2,1
+C0166,61,Femme,2.2,104.86,237.39,Mensuel,Virement,Fibre,1,1
+C0167,27,Femme,68.4,23.23,1612.42,Un an,Prélèvement automatique,Aucun,4,0
+C0168,33,Homme,28.7,84.95,2639.71,Mensuel,Virement,Aucun,2,1
+C0169,31,Femme,55.8,90.39,5399.68,Deux ans,Chèque,ADSL,0,0
+C0170,23,Femme,64.7,64.5,3998.18,Deux ans,Prélèvement automatique,Fibre,2,0
+C0171,62,Homme,11.3,90.95,1087.77,Un an,Virement,Fibre,7,1
+C0172,54,Femme,35.6,56.08,1955.78,Un an,Virement,Fibre,0,0
+C0173,44,Homme,34.5,61.07,2182.81,Mensuel,Prélèvement automatique,Fibre,2,1
+C0174,58,Homme,63.2,98.02,6217.29,Mensuel,Chèque,Fibre,4,1
+C0175,32,Femme,11.7,113.46,1363.34,Deux ans,Prélèvement automatique,Fibre,1,0
+C0176,52,Homme,9.0,50.27,463.69,Deux ans,Virement,ADSL,0,0
+C0177,20,Homme,24.3,112.38,2876.64,Mensuel,Carte bancaire,Câble,3,1
+C0178,58,Femme,46.0,69.79,3407.68,Deux ans,Prélèvement automatique,Aucun,1,0
+C0179,28,Femme,32.7,88.85,2967.37,Un an,Chèque,Aucun,0,0
+C0180,73,Femme,51.7,93.41,4448.93,Un an,Virement,Câble,2,1
+C0181,27,Homme,8.8,64.95,562.2,Mensuel,Prélèvement automatique,Aucun,5,0
+C0182,77,Femme,65.0,101.34,6543.38,Mensuel,Virement,Aucun,8,1
+C0183,43,Femme,35.8,28.99,992.46,Mensuel,Virement,Câble,0,0
+C0184,36,Homme,60.7,87.24,5536.42,Mensuel,Chèque,ADSL,5,1
+C0185,54,Homme,26.3,60.05,1563.63,Un an,Prélèvement automatique,Fibre,1,0
+C0186,57,Homme,59.4,82.31,5365.22,Mensuel,Carte bancaire,Aucun,1,0
+C0187,56,Femme,26.3,34.42,943.92,Deux ans,Carte bancaire,Fibre,0,0
+C0188,75,Homme,37.4,34.88,1334.91,Un an,Prélèvement automatique,ADSL,1,0
+C0189,50,Femme,42.7,70.72,2940.24,Deux ans,Prélèvement automatique,Aucun,4,0
+C0190,68,Homme,70.6,78.36,5845.23,Deux ans,Chèque,Câble,6,0
+C0191,55,Femme,41.6,92.13,3635.0,Mensuel,Chèque,ADSL,4,1
+C0192,46,Femme,50.4,39.07,1933.83,Un an,Virement,Aucun,3,0
+C0193,65,Homme,66.3,107.27,7820.53,Deux ans,Virement,ADSL,2,0
+C0194,47,Femme,27.1,115.66,2941.47,Deux ans,Prélèvement automatique,Câble,3,1
+C0195,37,Femme,40.2,42.48,1656.06,Deux ans,Virement,Aucun,1,0
+C0196,25,Femme,57.3,47.34,2597.37,Un an,Prélèvement automatique,ADSL,1,0
+C0197,34,Femme,24.9,64.23,1662.08,Mensuel,Virement,Câble,6,1
+C0198,33,Homme,44.3,78.67,3424.65,Deux ans,Virement,ADSL,0,0
+C0199,18,Homme,7.2,97.07,734.68,Un an,Chèque,Aucun,3,1
+C0200,67,Homme,20.5,25.91,496.64,Deux ans,Virement,Fibre,5,0
+C0201,71,Femme,12.7,111.95,1282.22,Un an,Virement,Câble,5,1
+C0202,36,Femme,7.7,118.29,905.01,Deux ans,Chèque,ADSL,5,1
+C0203,47,Femme,8.1,36.24,310.61,Deux ans,Virement,Fibre,4,0
+C0204,72,Femme,54.5,37.54,1880.37,Un an,Prélèvement automatique,Fibre,1,0
+C0205,18,Femme,34.4,113.57,4261.57,Un an,Virement,Aucun,4,1
+C0206,59,Femme,52.0,21.13,1091.16,Deux ans,Virement,Fibre,3,0
+C0207,74,Femme,49.4,112.3,5237.9,Deux ans,Carte bancaire,Câble,1,0
+C0208,56,Femme,34.4,65.49,2334.11,Un an,Chèque,ADSL,4,1
+C0209,51,Femme,56.7,72.54,4444.44,Mensuel,Carte bancaire,Fibre,4,1
+C0210,72,Femme,38.6,36.44,1409.5,Mensuel,Virement,Aucun,0,0
+C0211,47,Homme,32.6,71.31,2276.33,Deux ans,Chèque,Câble,3,0
+C0212,20,Femme,53.7,77.82,3818.73,Un an,Carte bancaire,Fibre,6,0
+C0213,67,Homme,2.3,60.88,136.73,Deux ans,Chèque,Câble,8,1
+C0214,61,Homme,65.3,57.55,3786.02,Deux ans,Prélèvement automatique,Fibre,0,0
+C0215,18,Homme,52.4,42.26,2357.64,Un an,Chèque,Aucun,2,0
+C0216,77,Homme,24.9,47.55,1081.53,Mensuel,Chèque,Fibre,1,1
+C0217,73,Homme,32.1,87.19,2821.05,Mensuel,Carte bancaire,Aucun,2,0
+C0218,36,Homme,55.9,34.0,2043.62,Deux ans,Prélèvement automatique,Câble,1,0
+C0219,35,Homme,37.5,61.35,2092.14,Deux ans,Virement,Aucun,2,0
+C0220,51,Femme,46.3,58.11,2624.02,Deux ans,Chèque,Aucun,0,0
+C0221,37,Homme,34.1,104.92,3618.76,Un an,Carte bancaire,Aucun,6,1
+C0222,59,Homme,17.5,40.32,752.09,Un an,Prélèvement automatique,Fibre,2,1
+C0223,20,Homme,27.2,80.49,2367.55,Mensuel,Virement,Aucun,0,1
+C0224,30,Homme,65.4,41.17,2802.25,Deux ans,Chèque,ADSL,3,0
+C0225,36,Femme,17.2,52.15,899.28,Un an,Prélèvement automatique,Câble,1,0
+C0226,48,Femme,7.1,118.12,849.14,Mensuel,Prélèvement automatique,Câble,1,1
+C0227,77,Femme,10.5,46.07,472.11,Un an,Virement,ADSL,1,0
+C0228,61,Femme,35.9,85.45,3210.47,Un an,Chèque,Aucun,2,1
+C0229,29,Homme,10.1,74.64,779.23,Deux ans,Carte bancaire,Fibre,6,0
+C0230,32,Homme,29.7,104.24,3068.69,Deux ans,Virement,Fibre,0,1
+C0231,76,Femme,45.9,113.38,5257.89,Deux ans,Chèque,Fibre,0,1
+C0232,36,Homme,38.1,47.46,1662.23,Deux ans,Chèque,ADSL,0,0
+C0233,70,Femme,13.8,72.64,983.59,Un an,Chèque,Fibre,1,1
+C0234,61,Homme,71.3,42.58,2961.37,Deux ans,Carte bancaire,Fibre,1,0
+C0235,23,Femme,45.8,90.27,4480.95,Un an,Prélèvement automatique,Fibre,5,1
+C0236,54,Femme,64.9,89.22,5536.03,Un an,Carte bancaire,Fibre,3,0
+C0237,72,Femme,47.4,37.93,1874.37,Mensuel,Virement,ADSL,4,1
+C0238,33,Femme,5.5,36.24,184.97,Deux ans,Prélèvement automatique,Aucun,4,0
+C0239,40,Homme,52.1,70.07,3534.26,Mensuel,Chèque,ADSL,4,0
+C0240,67,Femme,68.7,59.66,3980.45,Mensuel,Prélèvement automatique,Aucun,2,0
+C0241,60,Femme,31.1,87.96,2506.88,Mensuel,Prélèvement automatique,ADSL,3,1
+C0242,65,Femme,51.2,83.38,4647.26,Un an,Prélèvement automatique,Fibre,0,0
+C0243,23,Homme,54.8,30.21,1519.63,Un an,Chèque,Aucun,0,0
+C0244,73,Femme,43.0,98.43,3880.94,Mensuel,Prélèvement automatique,Aucun,1,0
+C0245,54,Homme,65.2,117.81,7375.7,Deux ans,Chèque,ADSL,0,0
+C0246,44,Femme,4.6,63.46,277.12,Un an,Carte bancaire,Câble,1,0
+C0247,24,Homme,42.8,39.54,1732.99,Un an,Carte bancaire,Aucun,1,0
+C0248,70,Homme,23.7,53.46,1185.32,Un an,Prélèvement automatique,ADSL,2,1
+C0249,58,Femme,23.0,93.48,2286.14,Deux ans,Virement,Câble,1,0
+C0250,55,Homme,8.2,76.38,589.95,Deux ans,Carte bancaire,Aucun,6,0
+C0251,72,Femme,59.9,26.91,1528.74,Deux ans,Chèque,ADSL,3,0
+C0252,22,Femme,51.5,98.9,5524.75,Deux ans,Chèque,Aucun,2,0
+C0253,41,Homme,30.1,23.67,728.52,Mensuel,Virement,Câble,0,0
+C0254,66,Femme,46.4,84.66,3709.82,Un an,Carte bancaire,Fibre,0,0
+C0255,32,Femme,40.2,88.76,3631.37,Un an,Chèque,Aucun,4,0
+C0256,24,Femme,24.8,22.45,582.39,Un an,Carte bancaire,Fibre,4,1
+C0257,51,Femme,24.7,98.42,2526.64,Un an,Chèque,Fibre,2,1
+C0258,25,Homme,21.6,101.01,2286.76,Un an,Carte bancaire,ADSL,6,1
+C0259,45,Femme,39.7,53.09,2173.98,Mensuel,Chèque,ADSL,0,1
+C0260,46,Femme,53.1,108.3,6040.94,Un an,Carte bancaire,ADSL,0,0
+C0261,73,Homme,4.5,30.17,129.31,Un an,Prélèvement automatique,ADSL,2,0
+C0262,56,Femme,38.0,83.9,3408.52,Deux ans,Chèque,Fibre,1,0
+C0263,37,Homme,58.6,90.59,5101.94,Deux ans,Virement,Câble,0,0
+C0264,44,Homme,49.9,71.07,3642.5,Deux ans,Chèque,Aucun,0,0
+C0265,53,Homme,46.5,119.98,5960.66,Un an,Prélèvement automatique,ADSL,0,0
+C0266,49,Homme,62.3,115.17,7163.22,Mensuel,Chèque,Aucun,1,0
+C0267,54,Homme,32.0,36.72,1183.88,Mensuel,Prélèvement automatique,Fibre,1,1
+C0268,67,Femme,32.9,94.24,3127.23,Deux ans,Carte bancaire,Fibre,1,0
+C0269,66,Femme,39.0,95.67,3977.44,Deux ans,Virement,Aucun,0,0
+C0270,46,Femme,21.4,119.92,2369.91,Un an,Carte bancaire,Aucun,5,1
+C0271,62,Femme,15.1,93.75,1496.27,Deux ans,Chèque,ADSL,3,0
+C0272,52,Femme,58.0,77.0,4280.78,Deux ans,Virement,Câble,7,0
+C0273,75,Homme,68.6,71.43,5259.81,Mensuel,Chèque,Fibre,8,1
+C0274,63,Femme,62.4,44.96,2879.79,Mensuel,Chèque,Aucun,0,0
+C0275,68,Homme,27.0,27.54,741.8,Un an,Prélèvement automatique,Câble,2,0
+C0276,23,Femme,62.6,104.71,6420.75,Deux ans,Prélèvement automatique,Fibre,4,0
+C0277,38,Femme,59.4,69.46,4451.17,Un an,Virement,Aucun,4,0
+C0278,71,Femme,3.3,82.61,245.39,Mensuel,Carte bancaire,ADSL,2,0
+C0279,26,Femme,14.6,88.85,1232.45,Mensuel,Prélèvement automatique,Fibre,3,1
+C0280,43,Femme,65.1,36.54,2475.66,Deux ans,Virement,Aucun,3,1
+C0281,32,Femme,34.3,33.26,1252.2,Mensuel,Carte bancaire,Câble,4,1
+C0282,42,Homme,9.5,27.07,276.76,Deux ans,Carte bancaire,Fibre,1,0
+C0283,26,Homme,55.7,95.31,5544.93,Mensuel,Carte bancaire,ADSL,2,0
+C0284,61,Femme,10.9,61.16,616.4,Mensuel,Carte bancaire,Fibre,0,1
+C0285,68,Homme,25.3,62.93,1624.29,Mensuel,Prélèvement automatique,Fibre,1,1
+C0286,19,Femme,20.5,114.12,2131.05,Mensuel,Virement,Aucun,1,0
+C0287,25,Homme,68.7,69.48,5187.52,Un an,Carte bancaire,Fibre,7,1
+C0288,41,Homme,62.0,76.83,4300.25,Un an,Carte bancaire,Fibre,2,0
+C0289,43,Femme,66.4,114.86,6989.76,Deux ans,Chèque,Aucun,3,0
+C0290,37,Homme,44.4,47.74,2073.33,Deux ans,Virement,ADSL,2,0
+C0291,22,Femme,60.1,88.1,4856.63,Deux ans,Chèque,ADSL,0,0
+C0292,37,Homme,32.6,80.87,2459.11,Mensuel,Carte bancaire,ADSL,3,0
+C0293,64,Femme,37.7,98.29,3982.31,Mensuel,Prélèvement automatique,ADSL,4,1
+C0294,39,Femme,8.5,109.98,949.16,Un an,Carte bancaire,Câble,3,1
+C0295,49,Homme,32.8,56.0,1981.64,Un an,Virement,Câble,4,0
+C0296,18,Homme,8.3,94.07,762.51,Mensuel,Virement,Fibre,2,1
+C0297,53,Femme,67.0,105.74,7396.71,Mensuel,Prélèvement automatique,ADSL,1,1
+C0298,50,Homme,5.6,57.27,293.06,Mensuel,Virement,Fibre,6,1
+C0299,38,Homme,20.3,104.47,2032.35,Deux ans,Chèque,Fibre,1,0
+C0300,41,Femme,53.2,44.25,2311.74,Mensuel,Virement,ADSL,0,0
+C0301,74,Homme,24.9,103.95,2705.98,Un an,Carte bancaire,Aucun,5,1
+C0302,49,Homme,38.1,43.81,1579.52,Mensuel,Prélèvement automatique,Fibre,0,0
+C0303,47,Homme,29.7,109.55,3184.89,Deux ans,Carte bancaire,ADSL,3,0
+C0304,26,Homme,4.5,86.23,379.73,Un an,Prélèvement automatique,Câble,6,1
+C0305,32,Homme,23.5,65.27,1430.89,Mensuel,Virement,Fibre,0,1
+C0306,67,Homme,29.3,73.58,1992.01,Un an,Prélèvement automatique,Aucun,1,1
+C0307,62,Homme,49.4,102.63,4814.62,Mensuel,Prélèvement automatique,ADSL,0,1
+C0308,34,Homme,37.0,87.71,3277.8,Mensuel,Chèque,Aucun,2,1
+C0309,25,Homme,7.3,99.37,710.98,Mensuel,Virement,ADSL,0,1
+C0310,55,Femme,67.5,28.39,1972.28,Mensuel,Carte bancaire,Fibre,0,0
+C0311,69,Femme,6.6,104.72,749.78,Mensuel,Carte bancaire,Aucun,0,1
+C0312,42,Femme,52.2,69.6,3469.62,Mensuel,Prélèvement automatique,ADSL,5,1
+C0313,57,Homme,10.7,81.4,879.81,Deux ans,Prélèvement automatique,Aucun,1,1
+C0314,30,Homme,20.1,33.71,658.48,Deux ans,Carte bancaire,Aucun,4,0
+C0315,50,Femme,34.9,111.26,3958.39,Un an,Prélèvement automatique,ADSL,0,1
+C0316,69,Femme,58.4,48.08,2583.32,Deux ans,Prélèvement automatique,ADSL,7,0
+C0317,76,Homme,19.2,101.62,2142.91,Mensuel,Chèque,Câble,6,1
+C0318,65,Femme,17.0,51.79,891.63,Deux ans,Carte bancaire,Câble,6,0
+C0319,74,Femme,13.6,118.79,1483.15,Deux ans,Prélèvement automatique,ADSL,2,1
+C0320,18,Femme,15.8,72.63,1073.53,Deux ans,Virement,ADSL,1,0
+C0321,27,Homme,62.5,25.95,1765.22,Mensuel,Prélèvement automatique,Fibre,1,0
+C0322,26,Homme,7.3,50.17,342.38,Deux ans,Chèque,Aucun,3,0
+C0323,68,Femme,49.9,112.87,5844.55,Mensuel,Virement,Aucun,1,1
+C0324,78,Femme,52.5,114.87,6538.5,Deux ans,Carte bancaire,ADSL,3,0
+C0325,77,Femme,15.9,76.55,1334.57,Mensuel,Prélèvement automatique,Fibre,1,1
+C0326,63,Femme,63.7,28.86,1909.41,Un an,Carte bancaire,Câble,0,0
+C0327,21,Femme,56.7,92.03,5210.88,Un an,Chèque,ADSL,5,1
+C0328,48,Homme,39.3,30.13,1073.61,Mensuel,Chèque,Fibre,4,1
+C0329,39,Homme,18.8,30.46,618.25,Un an,Virement,Fibre,2,1
+C0330,48,Homme,42.8,81.35,3204.11,Un an,Virement,Aucun,0,0
+C0331,64,Femme,13.7,89.71,1118.32,Deux ans,Prélèvement automatique,Câble,1,0
+C0332,41,Homme,60.5,35.35,2192.18,Un an,Carte bancaire,Câble,4,0
+C0333,58,Femme,7.0,40.69,278.99,Mensuel,Chèque,Fibre,1,1
+C0334,52,Femme,47.6,29.1,1370.14,Mensuel,Prélèvement automatique,Aucun,1,0
+C0335,35,Homme,33.5,42.61,1515.42,Mensuel,Carte bancaire,Fibre,3,1
+C0336,21,Femme,54.5,42.74,2206.17,Deux ans,Chèque,Aucun,2,0
+C0337,20,Homme,28.4,105.38,2793.57,Mensuel,Chèque,ADSL,6,1
+C0338,23,Femme,13.9,24.26,352.53,Mensuel,Virement,Câble,1,0
+C0339,53,Femme,6.3,75.63,488.2,Un an,Chèque,Fibre,4,1
+C0340,27,Homme,30.2,61.43,1996.23,Mensuel,Carte bancaire,Câble,5,0
+C0341,54,Femme,19.0,85.47,1662.33,Mensuel,Virement,Câble,1,1
+C0342,74,Femme,28.9,59.57,1866.47,Deux ans,Virement,Fibre,4,0
+C0343,37,Femme,1.5,101.73,144.29,Un an,Chèque,Fibre,7,1
+C0344,38,Femme,53.5,97.39,4909.61,Deux ans,Chèque,Fibre,0,0
+C0345,73,Femme,53.3,95.94,5120.55,Mensuel,Virement,Fibre,1,1
+C0346,19,Homme,61.3,107.92,6557.87,Mensuel,Virement,Fibre,1,0
+C0347,70,Femme,50.7,47.39,2278.67,Deux ans,Chèque,Fibre,3,0
+C0348,48,Femme,32.1,116.04,3865.57,Un an,Virement,Câble,4,1
+C0349,54,Homme,27.8,36.28,990.33,Mensuel,Virement,ADSL,1,1
+C0350,18,Femme,56.2,96.75,5555.17,Mensuel,Virement,Fibre,1,0
+C0351,35,Femme,51.3,90.93,4633.64,Un an,Prélèvement automatique,Aucun,1,0
+C0352,24,Homme,59.4,59.71,3268.78,Deux ans,Prélèvement automatique,Câble,1,0
+C0353,73,Femme,71.2,84.05,6302.1,Un an,Prélèvement automatique,ADSL,0,0
+C0354,56,Femme,58.0,100.23,5994.02,Deux ans,Prélèvement automatique,ADSL,3,0
+C0355,42,Homme,18.7,61.85,1092.37,Deux ans,Virement,Câble,3,0
+C0356,60,Femme,56.5,110.64,6721.87,Deux ans,Prélèvement automatique,ADSL,5,1
+C0357,34,Homme,7.0,32.78,216.76,Deux ans,Prélèvement automatique,Fibre,1,0
+C0358,41,Femme,30.3,108.67,3273.3,Deux ans,Prélèvement automatique,Aucun,5,0
+C0359,22,Femme,42.0,114.42,4722.12,Mensuel,Carte bancaire,Aucun,2,0
+C0360,39,Femme,10.9,119.22,1355.55,Deux ans,Chèque,ADSL,1,0
+C0361,29,Femme,35.1,83.09,2746.94,Deux ans,Carte bancaire,Fibre,2,0
+C0362,68,Homme,41.5,35.83,1625.33,Mensuel,Chèque,Aucun,1,0
+C0363,41,Homme,2.7,39.93,110.54,Un an,Virement,Fibre,3,1
+C0364,26,Homme,49.9,54.42,2468.83,Un an,Prélèvement automatique,ADSL,0,0
+C0365,51,Femme,32.8,72.02,2357.62,Un an,Virement,Câble,8,1
+C0366,69,Femme,11.9,110.68,1219.94,Mensuel,Virement,ADSL,3,1
+C0367,41,Homme,42.5,36.89,1426.08,Un an,Prélèvement automatique,Fibre,3,1
+C0368,25,Femme,60.2,24.81,1485.91,Un an,Chèque,Fibre,2,0
+C0369,37,Femme,50.1,83.02,4326.28,Deux ans,Carte bancaire,Câble,3,0
+C0370,57,Homme,64.7,71.15,4703.76,Un an,Carte bancaire,Fibre,2,0
+C0371,40,Femme,59.9,117.3,7602.93,Un an,Virement,Fibre,2,0
+C0372,18,Homme,34.6,43.44,1587.05,Mensuel,Chèque,ADSL,6,1
+C0373,59,Homme,52.1,110.47,5294.83,Un an,Prélèvement automatique,Câble,2,1
+C0374,69,Femme,2.8,49.05,148.06,Un an,Carte bancaire,Fibre,5,1
+C0375,39,Femme,10.0,84.71,820.45,Un an,Prélèvement automatique,Fibre,1,1
+C0376,71,Femme,28.8,65.64,2002.69,Deux ans,Chèque,Aucun,3,1
+C0377,78,Homme,50.1,25.85,1341.29,Mensuel,Chèque,Aucun,4,1
+C0378,19,Homme,27.3,55.85,1506.62,Un an,Chèque,Fibre,5,1
+C0379,73,Homme,47.2,21.23,1047.48,Deux ans,Prélèvement automatique,Fibre,2,0
+C0380,27,Homme,47.8,84.13,4318.53,Mensuel,Virement,Aucun,5,1
+C0381,35,Homme,35.4,44.08,1477.73,Deux ans,Virement,Aucun,1,0
+C0382,72,Femme,57.7,64.8,3922.35,Un an,Prélèvement automatique,Fibre,7,1
+C0383,53,Homme,29.0,23.57,677.54,Mensuel,Prélèvement automatique,ADSL,3,1
+C0384,72,Femme,59.4,101.65,5571.9,Un an,Chèque,Câble,3,0
+C0385,71,Femme,16.0,54.13,807.91,Deux ans,Prélèvement automatique,Fibre,0,1
+C0386,24,Femme,51.6,92.15,5089.87,Deux ans,Virement,ADSL,0,0
+C0387,39,Homme,59.4,39.05,2296.61,Un an,Carte bancaire,Fibre,4,0
+C0388,49,Homme,68.8,33.45,2293.5,Deux ans,Carte bancaire,Aucun,4,0
+C0389,55,Homme,66.3,37.71,2550.45,Deux ans,Virement,Fibre,1,0
+C0390,56,Homme,36.3,58.46,2102.08,Un an,Chèque,Câble,7,1
+C0391,65,Femme,29.7,89.99,2739.08,Deux ans,Prélèvement automatique,ADSL,0,0
+C0392,63,Homme,24.9,87.23,2199.08,Deux ans,Prélèvement automatique,Fibre,4,1
+C0393,61,Femme,67.9,91.0,5740.6,Un an,Carte bancaire,Fibre,0,0
+C0394,28,Femme,14.4,95.01,1420.3,Deux ans,Prélèvement automatique,ADSL,4,1
+C0395,70,Femme,54.3,23.22,1332.54,Mensuel,Virement,Aucun,1,0
+C0396,77,Femme,20.7,86.44,1629.63,Un an,Chèque,Câble,6,1
+C0397,73,Femme,14.6,106.87,1705.19,Mensuel,Prélèvement automatique,ADSL,4,1
+C0398,29,Homme,12.8,88.26,1079.82,Deux ans,Carte bancaire,Aucun,0,0
+C0399,18,Femme,11.6,104.59,1170.21,Un an,Virement,Fibre,0,1
+C0400,60,Femme,67.1,81.55,5272.67,Un an,Prélèvement automatique,Fibre,4,1
+C0401,50,Homme,13.2,26.81,381.03,Un an,Chèque,Fibre,1,0
+C0402,78,Femme,23.8,49.35,1161.77,Deux ans,Carte bancaire,Fibre,3,0
+C0403,20,Femme,44.2,82.1,3791.37,Un an,Carte bancaire,Aucun,1,1
+C0404,50,Femme,37.2,97.04,3387.89,Un an,Carte bancaire,Câble,5,1
+C0405,67,Homme,68.3,36.73,2645.92,Deux ans,Carte bancaire,ADSL,3,0
+C0406,52,Femme,30.5,30.38,966.78,Deux ans,Carte bancaire,ADSL,0,0
+C0407,34,Homme,5.3,37.79,198.33,Deux ans,Virement,Câble,1,0
+C0408,25,Homme,22.8,58.94,1228.96,Deux ans,Carte bancaire,Fibre,3,0
+C0409,37,Homme,7.6,98.68,774.08,Un an,Chèque,Aucun,1,1
+C0410,43,Femme,38.4,33.63,1398.36,Deux ans,Virement,Câble,3,0
+C0411,78,Homme,52.5,57.3,3052.0,Deux ans,Virement,Fibre,0,0
+C0412,31,Femme,39.4,28.5,1060.19,Mensuel,Chèque,ADSL,0,0
+C0413,69,Homme,14.0,38.13,487.63,Deux ans,Chèque,Fibre,1,1
+C0414,39,Femme,52.2,68.71,3278.07,Mensuel,Virement,Fibre,1,1
+C0415,60,Femme,35.0,52.82,2018.28,Deux ans,Virement,Câble,4,1
+C0416,63,Femme,22.6,98.56,2152.42,Un an,Prélèvement automatique,ADSL,3,1
+C0417,49,Homme,32.1,97.47,2903.52,Mensuel,Carte bancaire,Câble,5,1
+C0418,22,Homme,19.0,108.62,1945.22,Mensuel,Carte bancaire,Aucun,4,1
+C0419,52,Femme,18.8,109.39,2217.53,Deux ans,Virement,Câble,1,0
+C0420,50,Homme,61.7,33.38,2202.88,Un an,Prélèvement automatique,Fibre,3,0
+C0421,50,Homme,44.2,36.57,1637.67,Un an,Virement,ADSL,2,0
+C0422,78,Femme,10.5,93.19,932.38,Mensuel,Virement,Aucun,1,1
+C0423,68,Femme,48.1,71.78,3134.91,Un an,Chèque,Aucun,5,0
+C0424,58,Femme,7.4,116.83,843.54,Deux ans,Prélèvement automatique,ADSL,1,1
+C0425,34,Femme,64.7,27.77,1741.03,Mensuel,Chèque,Câble,4,0
+C0426,74,Homme,63.9,20.65,1357.4,Un an,Virement,ADSL,0,0
+C0427,63,Homme,13.5,56.21,792.26,Deux ans,Virement,Aucun,4,0
+C0428,28,Femme,34.5,41.06,1442.73,Mensuel,Virement,Fibre,0,1
+C0429,27,Homme,36.9,109.07,3948.58,Mensuel,Prélèvement automatique,ADSL,2,0
+C0430,64,Femme,45.9,107.84,4921.56,Mensuel,Virement,Aucun,3,1
+C0431,27,Homme,15.8,61.07,934.54,Deux ans,Prélèvement automatique,ADSL,3,0
+C0432,42,Homme,42.5,42.97,1975.73,Mensuel,Carte bancaire,ADSL,2,0
+C0433,29,Femme,59.5,80.54,4944.9,Deux ans,Carte bancaire,Fibre,0,0
+C0434,78,Femme,38.8,20.11,811.11,Deux ans,Chèque,Câble,5,0
+C0435,67,Femme,67.6,68.2,4589.24,Un an,Carte bancaire,Aucun,0,0
+C0436,74,Femme,61.9,48.32,3164.14,Un an,Virement,Fibre,3,0
+C0437,59,Homme,8.5,20.71,163.88,Deux ans,Prélèvement automatique,Aucun,1,0
+C0438,45,Femme,18.3,105.49,1896.96,Deux ans,Prélèvement automatique,Aucun,4,0
+C0439,53,Femme,34.7,57.01,1937.94,Un an,Prélèvement automatique,Câble,4,1
+C0440,32,Femme,62.2,31.9,1944.72,Deux ans,Virement,Fibre,0,0
+C0441,63,Homme,39.6,89.7,3781.77,Mensuel,Chèque,Fibre,4,1
+C0442,34,Homme,43.2,28.8,1351.33,Un an,Carte bancaire,Fibre,3,0
+C0443,56,Homme,47.2,48.64,2456.78,Mensuel,Chèque,Aucun,0,0
+C0444,68,Homme,37.3,39.46,1517.49,Deux ans,Virement,Fibre,1,0
+C0445,43,Femme,6.3,47.58,300.82,Deux ans,Chèque,Aucun,2,0
+C0446,36,Femme,4.9,29.01,133.46,Un an,Prélèvement automatique,ADSL,3,0
+C0447,44,Homme,41.4,46.1,1762.35,Deux ans,Carte bancaire,Câble,1,0
+C0448,68,Femme,18.6,73.78,1446.4,Deux ans,Chèque,Aucun,2,0
+C0449,47,Homme,69.2,65.87,4680.06,Un an,Carte bancaire,Câble,0,0
+C0450,38,Femme,48.7,42.98,1922.75,Un an,Carte bancaire,Câble,1,0
+C0451,77,Homme,59.1,27.59,1654.61,Un an,Prélèvement automatique,Câble,0,0
+C0452,30,Femme,53.7,113.02,6521.62,Deux ans,Virement,ADSL,4,1
+C0453,57,Femme,14.6,44.96,679.5,Mensuel,Carte bancaire,Fibre,6,1
+C0454,52,Homme,44.2,96.41,4674.98,Un an,Prélèvement automatique,Câble,2,0
+C0455,66,Femme,62.6,69.07,4582.58,Un an,Virement,ADSL,0,0
+C0456,43,Homme,38.9,70.24,2463.7,Un an,Carte bancaire,Aucun,1,0
+C0457,41,Femme,27.3,30.06,895.89,Mensuel,Prélèvement automatique,ADSL,1,1
+C0458,44,Femme,13.2,62.38,835.18,Un an,Chèque,Câble,2,0
+C0459,64,Femme,49.4,101.41,5310.27,Mensuel,Chèque,Aucun,0,0
+C0460,44,Femme,34.1,20.96,723.62,Mensuel,Prélèvement automatique,Aucun,1,0
+C0461,21,Homme,28.7,89.04,2470.94,Un an,Chèque,Fibre,2,1
+C0462,34,Femme,40.3,113.17,4724.56,Mensuel,Chèque,Fibre,1,1
+C0463,52,Homme,41.5,84.98,3517.85,Un an,Prélèvement automatique,Câble,3,0
+C0464,36,Femme,64.1,58.1,4043.42,Deux ans,Virement,ADSL,3,0
+C0465,76,Homme,44.1,60.47,2569.06,Mensuel,Virement,Câble,1,1
+C0466,35,Femme,19.3,84.45,1745.35,Un an,Chèque,Aucun,0,1
+C0467,65,Homme,16.9,45.15,696.47,Mensuel,Virement,Aucun,0,0
+C0468,43,Homme,39.5,22.63,971.04,Mensuel,Prélèvement automatique,ADSL,0,0
+C0469,46,Homme,16.5,93.75,1502.59,Mensuel,Virement,Fibre,0,0
+C0470,73,Femme,62.2,66.71,4313.36,Deux ans,Chèque,ADSL,6,1
+C0471,58,Femme,43.0,83.09,3377.88,Deux ans,Prélèvement automatique,Câble,2,1
+C0472,27,Femme,22.2,61.21,1350.49,Mensuel,Carte bancaire,ADSL,1,1
+C0473,48,Femme,66.4,114.69,8067.42,Mensuel,Chèque,Câble,3,1
+C0474,45,Femme,13.6,108.21,1389.42,Mensuel,Virement,Aucun,4,1
+C0475,69,Femme,45.0,71.65,2945.97,Un an,Prélèvement automatique,Aucun,0,0
+C0476,46,Femme,7.9,65.52,481.6,Deux ans,Chèque,ADSL,1,0
+C0477,36,Femme,1.6,117.22,174.45,Mensuel,Chèque,Fibre,1,1
+C0478,69,Femme,24.6,51.15,1344.75,Un an,Chèque,Fibre,1,0
+C0479,22,Femme,4.0,97.56,415.86,Mensuel,Virement,Câble,4,1
+C0480,67,Femme,55.3,44.89,2616.96,Mensuel,Carte bancaire,ADSL,2,0
+C0481,61,Femme,70.7,67.27,4803.15,Un an,Virement,Fibre,4,1
+C0482,41,Homme,34.6,49.87,1702.78,Deux ans,Virement,Fibre,1,1
+C0483,43,Homme,57.2,78.46,4178.24,Mensuel,Carte bancaire,Aucun,3,0
+C0484,61,Femme,17.9,69.98,1165.94,Deux ans,Carte bancaire,Fibre,1,0
+C0485,38,Femme,7.7,68.77,514.51,Un an,Virement,Fibre,3,1
+C0486,46,Femme,64.7,68.52,4471.92,Deux ans,Chèque,ADSL,2,0
+C0487,56,Homme,33.7,106.76,3427.53,Mensuel,Virement,Aucun,1,1
+C0488,42,Homme,0.1,83.79,7.65,Mensuel,Prélèvement automatique,ADSL,1,0
+C0489,61,Femme,59.0,38.98,2364.63,Deux ans,Virement,Câble,1,0
+C0490,71,Homme,37.7,26.66,943.09,Mensuel,Carte bancaire,ADSL,0,1
+C0491,49,Femme,46.2,58.85,2485.52,Mensuel,Prélèvement automatique,ADSL,3,0
+C0492,74,Homme,15.0,69.13,1127.84,Un an,Carte bancaire,Câble,2,1
+C0493,70,Femme,26.6,90.83,2212.13,Deux ans,Carte bancaire,Fibre,4,1
+C0494,32,Femme,37.4,30.11,1226.9,Mensuel,Virement,ADSL,2,0
+C0495,67,Femme,40.2,94.6,3549.5,Deux ans,Chèque,Aucun,5,1
+C0496,28,Femme,28.9,53.74,1525.86,Un an,Prélèvement automatique,Câble,5,0
+C0497,33,Homme,59.5,52.34,3081.53,Un an,Prélèvement automatique,Câble,6,0
+C0498,56,Homme,52.3,118.29,6785.91,Deux ans,Virement,Câble,0,0
+C0499,78,Femme,22.7,97.14,2141.42,Deux ans,Virement,Fibre,0,1
+C0500,32,Femme,26.4,78.21,1948.06,Un an,Carte bancaire,Aucun,2,1
+C0501,49,Homme,23.4,68.24,1621.18,Deux ans,Prélèvement automatique,Fibre,4,1
+C0502,40,Femme,4.0,97.08,415.46,Un an,Carte bancaire,ADSL,4,0
+C0503,21,Femme,45.6,83.21,3528.45,Deux ans,Carte bancaire,Câble,2,0
+C0504,64,Femme,15.9,25.04,420.94,Un an,Carte bancaire,ADSL,2,1
+C0505,65,Homme,24.2,67.58,1636.03,Deux ans,Chèque,Câble,0,0
+C0506,53,Homme,9.4,33.48,346.0,Un an,Chèque,ADSL,2,0
+C0507,45,Femme,17.4,46.62,798.78,Deux ans,Carte bancaire,Fibre,3,0
+C0508,19,Femme,23.1,79.38,1811.84,Mensuel,Prélèvement automatique,Aucun,3,0
+C0509,27,Homme,16.8,88.53,1614.24,Mensuel,Carte bancaire,ADSL,6,1
+C0510,62,Homme,59.0,21.36,1186.9,Un an,Chèque,Aucun,0,0
+C0511,34,Femme,14.7,72.32,1149.44,Deux ans,Virement,Fibre,1,0
+C0512,30,Femme,18.4,26.0,493.74,Mensuel,Chèque,Fibre,0,0
+C0513,24,Homme,65.7,56.01,3686.14,Un an,Chèque,ADSL,7,0
+C0514,56,Homme,65.1,68.46,4646.13,Mensuel,Virement,Aucun,2,1
+C0515,49,Femme,66.4,50.48,3252.6,Deux ans,Virement,Fibre,1,0
+C0516,50,Femme,17.0,117.81,2128.89,Mensuel,Prélèvement automatique,Aucun,5,1
+C0517,27,Femme,40.0,48.01,1928.36,Un an,Virement,Fibre,3,0
+C0518,44,Homme,62.8,88.64,6022.76,Deux ans,Virement,Aucun,7,0
+C0519,26,Homme,39.0,40.67,1715.88,Mensuel,Prélèvement automatique,ADSL,2,0
+C0520,28,Femme,47.2,76.47,3883.44,Mensuel,Carte bancaire,ADSL,1,0
+C0521,44,Femme,55.1,108.0,5579.39,Un an,Chèque,Câble,0,1
+C0522,57,Femme,1.9,118.59,203.96,Deux ans,Virement,ADSL,1,1
+C0523,72,Femme,56.1,33.4,1870.53,Deux ans,Prélèvement automatique,ADSL,5,1
+C0524,66,Homme,13.9,23.21,354.12,Un an,Chèque,ADSL,4,0
+C0525,46,Femme,4.8,112.7,533.12,Deux ans,Prélèvement automatique,Aucun,5,1
+C0526,64,Femme,43.8,102.42,4779.39,Un an,Carte bancaire,Fibre,2,1
+C0527,43,Homme,71.7,71.86,5090.07,Deux ans,Chèque,Fibre,0,0
+C0528,28,Femme,55.7,48.58,2784.97,Un an,Carte bancaire,ADSL,2,0
+C0529,55,Homme,36.0,37.97,1279.13,Un an,Chèque,Câble,2,0
+C0530,47,Homme,51.3,40.18,1906.04,Un an,Prélèvement automatique,ADSL,3,1
+C0531,51,Femme,32.4,56.28,1657.14,Deux ans,Virement,Aucun,2,0
+C0532,73,Homme,24.1,107.12,2349.93,Mensuel,Virement,ADSL,4,1
+C0533,36,Homme,52.6,116.09,6430.45,Mensuel,Virement,ADSL,0,1
+C0534,69,Homme,35.8,69.85,2580.39,Deux ans,Chèque,ADSL,0,0
+C0535,18,Homme,31.8,80.11,2368.28,Deux ans,Prélèvement automatique,ADSL,0,0
+C0536,60,Femme,2.6,105.37,301.01,Un an,Carte bancaire,Fibre,0,1
+C0537,62,Homme,20.5,86.08,1693.81,Un an,Prélèvement automatique,Fibre,0,1
+C0538,45,Homme,27.3,26.76,783.06,Un an,Chèque,ADSL,0,0
+C0539,31,Homme,29.8,40.97,1246.49,Mensuel,Carte bancaire,Aucun,3,0
+C0540,72,Femme,50.9,62.7,3189.13,Un an,Prélèvement automatique,ADSL,3,0
+C0541,74,Homme,35.8,100.79,3264.76,Deux ans,Prélèvement automatique,ADSL,0,0
+C0542,69,Femme,8.5,104.8,945.32,Un an,Carte bancaire,Câble,1,1
+C0543,34,Homme,46.1,88.99,3785.6,Un an,Prélèvement automatique,Câble,4,1
+C0544,19,Homme,28.5,76.88,2181.92,Mensuel,Prélèvement automatique,Câble,6,1
+C0545,27,Femme,2.6,33.57,85.78,Deux ans,Prélèvement automatique,Aucun,4,0
+C0546,64,Femme,60.1,49.92,2899.22,Deux ans,Carte bancaire,ADSL,2,0
+C0547,27,Femme,57.3,26.61,1629.17,Mensuel,Prélèvement automatique,Aucun,3,0
+C0548,73,Femme,28.0,79.51,2042.3,Deux ans,Prélèvement automatique,Fibre,1,0
+C0549,37,Homme,26.8,102.94,2916.01,Deux ans,Prélèvement automatique,ADSL,0,0
+C0550,19,Femme,65.8,64.37,4221.54,Deux ans,Virement,ADSL,1,0
+C0551,67,Homme,22.3,52.72,1166.1,Deux ans,Virement,ADSL,3,0
+C0552,77,Homme,37.6,20.4,697.41,Deux ans,Carte bancaire,Câble,2,0
+C0553,54,Femme,47.4,51.24,2325.1,Deux ans,Virement,Câble,0,0
+C0554,35,Homme,55.6,87.1,4961.84,Mensuel,Prélèvement automatique,Fibre,0,0
+C0555,38,Femme,14.9,55.02,788.87,Mensuel,Prélèvement automatique,ADSL,0,0
+C0556,19,Femme,38.9,25.06,894.14,Deux ans,Carte bancaire,Fibre,1,0
+C0557,58,Femme,50.7,109.12,5198.39,Deux ans,Prélèvement automatique,Câble,1,0
+C0558,77,Femme,58.3,27.84,1759.31,Deux ans,Virement,Fibre,4,0
+C0559,63,Femme,32.8,88.44,3130.4,Un an,Virement,ADSL,0,1
+C0560,76,Femme,26.2,38.33,999.29,Un an,Chèque,Aucun,0,0
+C0561,67,Femme,33.2,37.07,1283.47,Deux ans,Virement,Fibre,1,0
+C0562,37,Femme,40.0,27.08,1093.59,Un an,Chèque,ADSL,3,0
+C0563,70,Femme,27.6,54.06,1542.67,Un an,Prélèvement automatique,ADSL,0,0
+C0564,25,Femme,51.3,103.66,5802.61,Un an,Carte bancaire,Aucun,0,1
+C0565,67,Femme,7.8,101.4,841.07,Un an,Chèque,Fibre,0,0
+C0566,18,Homme,65.0,83.6,5314.43,Deux ans,Virement,Aucun,2,0
+C0567,38,Femme,14.1,88.14,1345.95,Deux ans,Prélèvement automatique,Aucun,3,0
+C0568,50,Femme,42.0,81.14,3441.2,Mensuel,Prélèvement automatique,Fibre,1,1
+C0569,40,Homme,50.6,102.07,5257.88,Un an,Carte bancaire,ADSL,2,0
+C0570,45,Homme,51.2,60.59,3136.59,Deux ans,Virement,Aucun,0,0
+C0571,36,Homme,25.9,61.71,1484.49,Mensuel,Carte bancaire,Fibre,3,0
+C0572,26,Homme,47.4,117.49,5786.65,Mensuel,Chèque,Aucun,5,0
+C0573,45,Femme,44.9,65.43,2999.25,Un an,Prélèvement automatique,ADSL,0,0
+C0574,50,Femme,61.0,43.66,2699.56,Un an,Prélèvement automatique,Fibre,7,0
+C0575,62,Homme,8.1,68.14,554.51,Mensuel,Prélèvement automatique,Aucun,2,1
+C0576,60,Homme,17.7,83.06,1480.46,Deux ans,Prélèvement automatique,Fibre,5,1
+C0577,54,Femme,32.7,110.6,3280.51,Un an,Prélèvement automatique,Câble,1,0
+C0578,54,Femme,54.0,92.69,5161.74,Mensuel,Chèque,ADSL,2,1
+C0579,49,Homme,53.1,22.72,1234.37,Mensuel,Carte bancaire,Câble,1,0
+C0580,56,Homme,18.5,94.13,1628.35,Deux ans,Virement,Aucun,1,0
+C0581,51,Homme,17.0,38.07,688.83,Un an,Carte bancaire,ADSL,3,0
+C0582,42,Homme,54.2,61.28,3477.06,Deux ans,Chèque,ADSL,0,0
+C0583,25,Homme,46.2,95.54,4393.0,Mensuel,Chèque,Aucun,2,0
+C0584,61,Femme,66.4,43.36,2841.52,Un an,Prélèvement automatique,ADSL,2,0
+C0585,38,Homme,57.4,58.19,3441.69,Mensuel,Prélèvement automatique,Aucun,3,1
+C0586,34,Femme,19.5,100.22,2023.75,Un an,Virement,ADSL,2,0
+C0587,18,Homme,22.6,21.05,493.38,Mensuel,Chèque,Fibre,2,1
+C0588,20,Homme,52.2,45.18,2432.26,Deux ans,Carte bancaire,Fibre,6,0
+C0589,63,Homme,68.4,83.8,6190.36,Mensuel,Virement,Aucun,3,0
+C0590,62,Homme,69.6,109.59,6980.22,Un an,Prélèvement automatique,Aucun,3,0
+C0591,62,Femme,71.7,96.93,6341.61,Un an,Virement,Fibre,1,0
+C0592,70,Femme,71.7,45.81,3566.12,Mensuel,Chèque,Fibre,2,0
+C0593,27,Femme,12.8,69.2,815.48,Mensuel,Carte bancaire,Aucun,3,1
+C0594,46,Homme,41.1,45.05,1912.51,Un an,Virement,Fibre,6,1
+C0595,54,Homme,50.4,110.45,5949.72,Deux ans,Chèque,Aucun,2,0
+C0596,18,Femme,56.5,74.0,4544.78,Deux ans,Chèque,Fibre,2,0
+C0597,58,Homme,49.1,60.05,3102.04,Un an,Prélèvement automatique,Fibre,5,1
+C0598,42,Homme,14.6,75.44,1070.42,Un an,Chèque,Fibre,3,1
+C0599,26,Homme,45.6,93.52,3891.79,Mensuel,Carte bancaire,ADSL,2,1
+C0600,71,Femme,22.2,73.38,1722.8,Mensuel,Carte bancaire,Câble,0,1
+C0601,60,Femme,8.5,100.7,776.67,Deux ans,Virement,ADSL,6,1
+C0602,76,Homme,47.1,67.11,2876.38,Mensuel,Virement,Fibre,0,1
+C0603,28,Homme,57.1,65.61,3832.97,Mensuel,Carte bancaire,Aucun,3,1
+C0604,71,Femme,14.6,53.72,857.2,Un an,Carte bancaire,ADSL,1,1
+C0605,22,Homme,3.3,37.33,119.98,Un an,Virement,Aucun,0,0
+C0606,26,Homme,17.5,78.19,1364.76,Deux ans,Chèque,ADSL,0,1
+C0607,59,Femme,12.9,28.9,383.24,Un an,Chèque,ADSL,0,0
+C0608,57,Homme,29.7,113.8,3101.37,Deux ans,Virement,Aucun,3,0
+C0609,53,Homme,21.7,61.87,1439.98,Mensuel,Carte bancaire,Fibre,3,0
+C0610,58,Homme,36.5,66.41,2253.91,Un an,Carte bancaire,ADSL,0,0
+C0611,28,Homme,65.6,69.74,4347.46,Mensuel,Prélèvement automatique,Câble,0,0
+C0612,24,Homme,64.1,65.3,4173.22,Deux ans,Virement,ADSL,4,0
+C0613,55,Femme,64.4,92.13,5470.54,Un an,Virement,Câble,1,0
+C0614,30,Femme,17.1,61.25,954.02,Mensuel,Carte bancaire,Aucun,2,1
+C0615,29,Femme,15.6,80.93,1295.84,Un an,Virement,Aucun,3,0
+C0616,62,Homme,14.6,32.71,473.61,Un an,Virement,Fibre,5,1
+C0617,56,Homme,24.7,108.63,2874.72,Deux ans,Virement,ADSL,0,0
+C0618,71,Femme,71.7,79.15,5387.5,Un an,Carte bancaire,Aucun,4,0
+C0619,55,Homme,41.7,109.17,4133.62,Deux ans,Carte bancaire,Aucun,7,1
+C0620,51,Femme,55.3,23.35,1183.59,Un an,Carte bancaire,Aucun,2,0
+C0621,31,Homme,49.9,60.65,2778.71,Un an,Prélèvement automatique,ADSL,3,0
+C0622,72,Homme,21.9,90.32,1940.57,Un an,Chèque,ADSL,5,1
+C0623,58,Homme,26.7,66.42,1714.15,Deux ans,Carte bancaire,Aucun,5,1
+C0624,78,Homme,30.7,46.97,1313.59,Deux ans,Carte bancaire,Câble,4,0
+C0625,25,Femme,48.6,108.79,4943.81,Un an,Chèque,Fibre,1,0
+C0626,31,Homme,4.8,90.92,457.14,Un an,Virement,Fibre,3,1
+C0627,66,Homme,62.7,90.27,5572.69,Un an,Prélèvement automatique,Câble,2,1
+C0628,50,Homme,26.8,65.23,1853.02,Un an,Prélèvement automatique,Aucun,3,0
+C0629,22,Homme,58.2,114.08,6212.95,Un an,Carte bancaire,Fibre,1,0
+C0630,25,Homme,5.5,36.47,205.69,Un an,Virement,ADSL,2,1
+C0631,26,Femme,69.8,74.13,4679.08,Un an,Chèque,Aucun,4,0
+C0632,71,Femme,1.6,100.19,165.62,Un an,Prélèvement automatique,Câble,2,1
+C0633,54,Homme,39.5,65.79,2532.13,Un an,Virement,Câble,1,0
+C0634,36,Femme,60.9,34.82,1982.86,Mensuel,Virement,Câble,0,0
+C0635,28,Homme,65.1,99.44,6397.01,Mensuel,Carte bancaire,Câble,2,0
+C0636,60,Femme,14.8,90.7,1470.01,Un an,Virement,Câble,2,1
+C0637,77,Femme,8.7,22.48,213.97,Mensuel,Chèque,Câble,0,1
+C0638,36,Femme,36.5,84.71,2852.18,Un an,Virement,Aucun,1,0
+C0639,25,Femme,2.9,87.79,233.84,Mensuel,Chèque,ADSL,2,1
+C0640,32,Femme,46.2,78.33,3579.37,Mensuel,Carte bancaire,Fibre,2,0
+C0641,30,Femme,6.3,71.17,467.74,Un an,Carte bancaire,Câble,1,0
+C0642,40,Femme,27.8,21.21,635.37,Un an,Chèque,Fibre,0,0
+C0643,28,Femme,29.9,64.24,1958.4,Deux ans,Chèque,ADSL,4,1
+C0644,51,Femme,21.8,118.83,2662.41,Mensuel,Chèque,Fibre,0,1
+C0645,54,Homme,12.6,66.2,832.55,Mensuel,Virement,Aucun,1,0
+C0646,49,Femme,21.7,78.51,1635.58,Mensuel,Carte bancaire,Fibre,0,1
+C0647,60,Femme,45.8,32.41,1527.36,Un an,Virement,Aucun,5,1
+C0648,22,Femme,55.1,69.3,3916.18,Deux ans,Chèque,Aucun,5,0
+C0649,50,Homme,50.0,31.95,1585.05,Un an,Virement,Fibre,0,0
+C0650,41,Femme,25.7,25.28,653.54,Deux ans,Prélèvement automatique,Fibre,1,0
+C0651,29,Homme,37.0,96.63,3809.01,Deux ans,Virement,Câble,5,0
+C0652,62,Femme,21.7,88.53,1928.08,Mensuel,Prélèvement automatique,ADSL,0,1
+C0653,76,Homme,34.9,54.02,2010.32,Mensuel,Virement,ADSL,2,0
+C0654,78,Homme,40.2,88.96,3312.44,Un an,Chèque,Fibre,0,1
+C0655,26,Femme,25.1,89.1,2025.63,Deux ans,Prélèvement automatique,ADSL,3,0
+C0656,27,Homme,16.0,105.67,1548.23,Un an,Virement,ADSL,0,0
+C0657,67,Femme,56.5,27.76,1660.37,Un an,Carte bancaire,ADSL,0,0
+C0658,34,Homme,4.3,31.88,144.83,Mensuel,Prélèvement automatique,Fibre,4,1
+C0659,29,Femme,14.8,110.11,1773.64,Mensuel,Carte bancaire,ADSL,5,1
+C0660,50,Homme,25.0,36.05,948.7,Deux ans,Carte bancaire,Fibre,4,0
+C0661,28,Homme,51.5,116.42,6416.88,Deux ans,Carte bancaire,ADSL,6,0
+C0662,61,Homme,50.3,38.5,1942.07,Mensuel,Prélèvement automatique,Aucun,2,0
+C0663,47,Homme,54.8,51.42,2933.19,Deux ans,Virement,Aucun,4,0
+C0664,25,Femme,2.9,52.8,163.57,Un an,Chèque,Câble,3,1
+C0665,45,Homme,29.3,118.49,3818.05,Mensuel,Chèque,Câble,0,1
+C0666,60,Homme,7.6,63.8,493.66,Mensuel,Virement,Aucun,1,1
+C0667,22,Femme,66.6,117.78,8613.91,Mensuel,Prélèvement automatique,ADSL,3,1
+C0668,35,Femme,60.3,92.51,5693.45,Deux ans,Chèque,Câble,2,0
+C0669,67,Femme,34.9,47.88,1581.05,Mensuel,Carte bancaire,Câble,2,0
+C0670,71,Homme,2.1,93.77,203.97,Un an,Carte bancaire,ADSL,1,1
+C0671,22,Femme,44.8,29.62,1324.39,Un an,Virement,Câble,3,0
+C0672,52,Homme,24.7,105.96,2520.14,Mensuel,Chèque,Fibre,1,1
+C0673,53,Femme,33.1,23.28,741.67,Deux ans,Virement,Aucun,2,0
+C0674,49,Femme,55.0,76.88,4223.91,Un an,Virement,Fibre,1,0
+C0675,36,Femme,44.4,55.27,2388.42,Mensuel,Carte bancaire,Fibre,0,0
+C0676,58,Femme,42.0,96.51,3937.79,Un an,Carte bancaire,Aucun,1,0
+C0677,59,Femme,47.6,44.75,1965.86,Deux ans,Carte bancaire,Fibre,5,1
+C0678,60,Femme,38.8,23.73,915.14,Deux ans,Chèque,Câble,0,0
+C0679,38,Homme,22.8,77.03,1757.26,Un an,Carte bancaire,ADSL,1,0
+C0680,41,Femme,24.4,81.47,2002.11,Mensuel,Chèque,Fibre,5,1
+C0681,43,Homme,3.4,119.61,388.24,Deux ans,Carte bancaire,Fibre,3,1
+C0682,40,Homme,38.2,62.7,2414.28,Deux ans,Prélèvement automatique,Câble,2,0
+C0683,47,Homme,29.0,82.49,2613.31,Mensuel,Virement,Aucun,0,0
+C0684,52,Femme,33.6,113.71,3551.49,Deux ans,Carte bancaire,ADSL,1,1
+C0685,45,Femme,49.3,50.02,2351.04,Un an,Carte bancaire,ADSL,5,1
+C0686,33,Femme,11.6,88.68,976.35,Mensuel,Carte bancaire,ADSL,0,0
+C0687,45,Femme,33.4,75.97,2352.89,Deux ans,Carte bancaire,ADSL,0,0
+C0688,29,Homme,57.9,85.86,5365.52,Deux ans,Chèque,Fibre,0,0
+C0689,44,Femme,21.5,26.35,591.93,Deux ans,Carte bancaire,Aucun,6,1
+C0690,77,Homme,8.1,93.44,717.22,Deux ans,Prélèvement automatique,Aucun,5,1
+C0691,55,Femme,58.1,52.92,2832.87,Deux ans,Virement,Aucun,0,0
+C0692,73,Homme,19.8,60.83,1186.07,Un an,Prélèvement automatique,Fibre,1,0
+C0693,77,Homme,69.4,107.93,6772.88,Un an,Chèque,Câble,4,0
+C0694,60,Homme,43.6,104.14,4367.3,Deux ans,Virement,Câble,2,0
+C0695,25,Homme,26.1,101.22,2585.29,Un an,Chèque,Fibre,5,0
+C0696,70,Homme,18.4,29.02,548.0,Un an,Virement,ADSL,5,0
+C0697,20,Femme,55.2,60.62,3631.66,Mensuel,Chèque,Aucun,4,1
+C0698,24,Homme,30.4,111.84,3469.37,Deux ans,Prélèvement automatique,Fibre,1,0
+C0699,19,Homme,53.1,65.32,3216.05,Deux ans,Virement,Aucun,4,0
+C0700,23,Homme,45.2,51.36,2407.72,Mensuel,Virement,ADSL,5,0
+C0701,65,Homme,23.0,67.83,1466.07,Un an,Virement,Câble,4,1
+C0702,78,Homme,13.1,107.63,1543.65,Mensuel,Carte bancaire,ADSL,5,1
+C0703,43,Femme,50.5,36.87,1812.75,Deux ans,Prélèvement automatique,ADSL,0,0
+C0704,45,Femme,8.4,91.85,725.73,Deux ans,Chèque,Fibre,1,0
+C0705,65,Femme,58.6,46.61,2786.02,Un an,Virement,Aucun,5,0
+C0706,44,Homme,20.4,87.71,1704.04,Un an,Virement,Fibre,1,0
+C0707,61,Femme,65.3,56.95,3587.37,Mensuel,Carte bancaire,Aucun,0,0
+C0708,63,Femme,49.5,91.32,4121.42,Deux ans,Prélèvement automatique,Fibre,0,0
+C0709,56,Homme,16.9,110.81,1833.25,Mensuel,Prélèvement automatique,Aucun,1,1
+C0710,55,Homme,69.7,75.95,5693.81,Un an,Virement,Aucun,6,1
+C0711,27,Femme,22.8,73.03,1664.82,Mensuel,Prélèvement automatique,Fibre,7,1
+C0712,45,Femme,20.2,56.05,1056.35,Un an,Prélèvement automatique,Câble,2,0
+C0713,53,Femme,35.4,115.0,3813.01,Mensuel,Virement,ADSL,0,1
+C0714,25,Femme,11.8,66.7,796.64,Mensuel,Chèque,Câble,7,1
+C0715,27,Homme,8.1,91.97,697.38,Un an,Carte bancaire,ADSL,5,1
+C0716,75,Homme,36.6,47.27,1583.66,Deux ans,Carte bancaire,ADSL,1,0
+C0717,19,Femme,48.7,108.73,5749.63,Deux ans,Carte bancaire,Aucun,1,0
+C0718,47,Femme,23.3,22.88,484.47,Un an,Prélèvement automatique,Fibre,1,0
+C0719,64,Homme,32.6,114.73,3407.72,Mensuel,Carte bancaire,Câble,1,1
+C0720,43,Femme,68.5,58.13,4262.51,Mensuel,Virement,Aucun,0,0
+C0721,66,Homme,56.1,48.48,2848.04,Mensuel,Prélèvement automatique,Aucun,4,0
+C0722,40,Homme,65.1,80.34,5113.07,Un an,Virement,Aucun,2,0
+C0723,45,Femme,43.2,29.01,1151.21,Deux ans,Virement,Aucun,3,0
+C0724,59,Homme,70.1,87.63,5625.86,Un an,Carte bancaire,Câble,2,0
+C0725,61,Femme,21.6,118.41,2583.74,Mensuel,Chèque,Câble,2,1
+C0726,44,Homme,37.0,71.06,2409.3,Un an,Prélèvement automatique,Câble,1,0
+C0727,29,Homme,8.2,86.15,735.31,Un an,Carte bancaire,Fibre,1,1
+C0728,46,Femme,52.1,95.73,5233.95,Un an,Virement,ADSL,0,0
+C0729,52,Homme,62.8,30.62,1982.86,Mensuel,Chèque,Fibre,0,0
+C0730,65,Femme,29.2,85.76,2297.66,Un an,Prélèvement automatique,Aucun,4,1
+C0731,62,Homme,13.7,101.59,1433.46,Mensuel,Virement,Aucun,3,1
+C0732,30,Homme,45.1,98.99,4037.48,Un an,Chèque,ADSL,2,1
+C0733,49,Femme,11.0,90.25,1006.54,Mensuel,Chèque,ADSL,0,1
+C0734,58,Femme,3.7,20.78,75.34,Un an,Chèque,Câble,0,0
+C0735,75,Femme,52.2,113.52,5707.5,Mensuel,Carte bancaire,Fibre,2,1
+C0736,48,Homme,64.3,61.7,3587.09,Un an,Prélèvement automatique,Aucun,3,0
+C0737,32,Homme,13.8,54.37,719.3,Deux ans,Prélèvement automatique,Aucun,0,0
+C0738,61,Femme,69.1,103.3,7493.87,Un an,Virement,ADSL,1,0
+C0739,56,Femme,9.3,39.94,349.86,Mensuel,Chèque,Aucun,1,1
+C0740,40,Homme,1.3,108.08,129.66,Mensuel,Carte bancaire,Fibre,1,1
+C0741,39,Femme,40.5,68.63,2987.25,Mensuel,Prélèvement automatique,ADSL,5,1
+C0742,78,Femme,7.5,25.03,191.84,Un an,Carte bancaire,Fibre,4,0
+C0743,50,Homme,7.3,76.24,518.38,Mensuel,Carte bancaire,ADSL,5,1
+C0744,64,Homme,31.8,70.58,2075.21,Mensuel,Prélèvement automatique,Câble,4,1
+C0745,18,Homme,69.8,96.91,6203.2,Un an,Prélèvement automatique,Câble,2,0
+C0746,60,Homme,54.3,56.05,3000.19,Mensuel,Chèque,ADSL,0,0
+C0747,51,Femme,64.7,115.17,7775.83,Mensuel,Chèque,ADSL,4,1
+C0748,43,Homme,5.0,53.82,277.72,Un an,Carte bancaire,Aucun,4,0
+C0749,58,Femme,65.0,25.77,1612.64,Un an,Chèque,Câble,3,0
+C0750,57,Homme,59.5,110.01,7052.98,Deux ans,Chèque,Aucun,3,0
+C0751,40,Femme,44.5,64.2,2762.33,Mensuel,Prélèvement automatique,Fibre,0,0
+C0752,52,Femme,53.3,32.59,1826.35,Mensuel,Carte bancaire,Câble,2,1
+C0753,55,Femme,2.0,99.65,183.77,Mensuel,Prélèvement automatique,Aucun,7,1
+C0754,40,Homme,26.9,82.69,2329.73,Mensuel,Carte bancaire,Aucun,1,1
+C0755,55,Homme,70.8,100.53,7566.04,Un an,Prélèvement automatique,Câble,3,0
+C0756,65,Homme,10.1,57.76,567.19,Mensuel,Prélèvement automatique,ADSL,4,1
+C0757,23,Homme,51.2,102.83,5208.21,Mensuel,Chèque,ADSL,2,1
+C0758,51,Femme,37.9,78.81,3099.81,Un an,Chèque,Aucun,8,0
+C0759,28,Homme,52.7,61.68,3009.6,Deux ans,Virement,Aucun,3,0
+C0760,31,Femme,62.2,31.8,1926.27,Un an,Carte bancaire,ADSL,6,0
+C0761,25,Femme,43.3,60.85,2433.37,Deux ans,Prélèvement automatique,Fibre,2,0
+C0762,19,Homme,27.0,49.39,1281.57,Mensuel,Chèque,Fibre,6,1
+C0763,18,Homme,13.2,93.96,1219.83,Deux ans,Prélèvement automatique,Fibre,5,1
+C0764,68,Femme,40.7,110.02,4442.83,Un an,Virement,ADSL,2,1
+C0765,38,Homme,32.3,106.62,3371.78,Deux ans,Chèque,Aucun,1,0
+C0766,65,Femme,69.0,108.99,7628.59,Deux ans,Carte bancaire,ADSL,3,0
+C0767,25,Homme,50.9,76.09,3875.03,Mensuel,Carte bancaire,ADSL,4,1
+C0768,19,Femme,47.4,73.18,3492.0,Mensuel,Virement,Aucun,0,0
+C0769,77,Homme,42.4,69.14,3142.4,Un an,Chèque,ADSL,1,1
+C0770,24,Homme,18.5,31.45,534.07,Un an,Virement,ADSL,1,0
+C0771,57,Femme,29.3,36.91,994.67,Mensuel,Carte bancaire,Fibre,1,1
+C0772,78,Homme,64.3,45.78,2994.3,Mensuel,Virement,ADSL,4,1
+C0773,25,Femme,54.2,58.49,2894.64,Mensuel,Prélèvement automatique,Aucun,2,1
+C0774,19,Femme,45.6,111.36,5231.93,Deux ans,Carte bancaire,ADSL,4,1
+C0775,72,Homme,40.9,64.59,2661.56,Mensuel,Prélèvement automatique,ADSL,4,1
+C0776,18,Femme,65.6,65.16,4645.1,Deux ans,Prélèvement automatique,ADSL,0,0
+C0777,42,Femme,43.0,103.94,4683.22,Deux ans,Virement,Câble,0,0
+C0778,25,Homme,21.6,59.52,1286.87,Deux ans,Prélèvement automatique,Aucun,0,0
+C0779,58,Femme,63.6,114.53,7987.78,Deux ans,Chèque,Câble,1,0
+C0780,19,Homme,33.1,79.94,2386.48,Deux ans,Carte bancaire,Aucun,0,0
+C0781,49,Femme,40.0,89.64,3867.12,Deux ans,Carte bancaire,Fibre,2,0
+C0782,70,Femme,32.1,32.33,1093.41,Deux ans,Prélèvement automatique,Aucun,0,0
+C0783,77,Homme,0.6,66.26,41.81,Un an,Carte bancaire,ADSL,4,1
+C0784,70,Femme,51.1,39.14,2186.98,Deux ans,Virement,ADSL,7,1
+C0785,56,Homme,35.5,90.39,3065.95,Mensuel,Virement,Aucun,0,0
+C0786,65,Homme,12.3,39.37,526.24,Mensuel,Virement,Fibre,0,0
+C0787,35,Homme,63.4,92.88,6339.78,Deux ans,Carte bancaire,Câble,3,1
+C0788,59,Homme,30.8,87.3,2785.73,Un an,Chèque,Aucun,1,0
+C0789,74,Homme,26.0,95.89,2401.51,Mensuel,Prélèvement automatique,Aucun,2,1
+C0790,69,Homme,24.1,108.0,2819.87,Deux ans,Virement,Aucun,6,1
+C0791,58,Homme,23.7,26.27,634.12,Mensuel,Chèque,Aucun,4,1
+C0792,24,Femme,24.1,45.03,1089.49,Mensuel,Prélèvement automatique,Fibre,4,1
+C0793,46,Homme,5.2,79.99,379.4,Deux ans,Chèque,Fibre,0,1
+C0794,22,Homme,22.6,104.76,2427.33,Mensuel,Chèque,Fibre,1,1
+C0795,36,Femme,48.8,75.92,3778.68,Un an,Carte bancaire,Aucun,1,0
+C0796,68,Femme,0.8,58.38,48.35,Deux ans,Carte bancaire,Câble,3,1
+C0797,24,Homme,37.2,78.77,2711.05,Mensuel,Carte bancaire,ADSL,5,1
+C0798,57,Femme,25.6,68.13,1590.82,Mensuel,Virement,ADSL,4,1
+C0799,66,Femme,31.4,115.96,3716.39,Un an,Virement,ADSL,2,1
+C0800,60,Homme,69.9,71.76,4710.45,Mensuel,Virement,Fibre,2,1

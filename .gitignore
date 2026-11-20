@@ -1,0 +1,37 @@
+# Environnements
+.env
+.env.local
+*.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Stockage local (artefacts générés)
+storage/models/*
+!storage/models/.gitkeep
+storage/reports/*
+!storage/reports/.gitkeep
+storage/datasets/*
+!storage/datasets/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Divers
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/

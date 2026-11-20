@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Variables de thème (palette neutre + accent indigo). */
+:root {
+  --couleur-fond: #f8fafc;
+  --couleur-texte: #0f172a;
+  --couleur-accent: #4f46e5;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background-color: var(--couleur-fond);
+  color: var(--couleur-texte);
+  font-family: 'Inter', system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Recharts : les libellés suivent la police de l'application. */
+.recharts-text {
+  font-size: 12px;
+}

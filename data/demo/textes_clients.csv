@@ -1,0 +1,1738 @@
+customer_id,text_content,text_type
+C0001,Comment activer le contrôle parental sur ma box ?,SUPPORT_TICKET
+C0001,"Le conseiller a raccroché au nez, je suis furieux.",SUPPORT_TICKET
+C0001,"Trois semaines sans connexion, aucune compensation proposée.",SUPPORT_TICKET
+C0001,Les engagements de débit ne sont jamais respectés.,SUPPORT_TICKET
+C0002,"Très bon suivi commercial, je renouvelle mon abonnement avec plaisir.",REVIEW
+C0002,La connexion est rapide et parfaitement stable depuis plusieurs mois.,REVIEW
+C0002,"La facturation est claire et sans surprise, c'est appréciable.",REVIEW
+C0002,Je souhaite mettre à jour mon adresse de facturation.,SUPPORT_TICKET
+C0003,"Excellente qualité de service, je suis client depuis des années.",REVIEW
+C0003,Le service correspond exactement à mes attentes.,REVIEW
+C0003,Le débit est conforme à ce qui était annoncé.,REVIEW
+C0003,Comment activer le contrôle parental sur ma box ?,REVIEW
+C0004,"Service client réactif et efficace, je recommande vivement.",REVIEW
+C0004,La connexion est rapide et parfaitement stable depuis plusieurs mois.,REVIEW
+C0005,"Très satisfait de mon abonnement, excellent rapport qualité-prix.",REVIEW
+C0006,Le service correspond exactement à mes attentes.,REVIEW
+C0007,"Service client réactif et efficace, je recommande vivement.",REVIEW
+C0007,"Aucun problème depuis un an, je suis pleinement satisfait.",REVIEW
+C0007,"Assistant technique patient et compétent, problème résolu.",REVIEW
+C0007,"Très satisfait de mon abonnement, excellent rapport qualité-prix.",REVIEW
+C0008,"Très satisfait de mon abonnement, excellent rapport qualité-prix.",REVIEW
+C0009,"Aucun problème depuis un an, je suis pleinement satisfait.",REVIEW
+C0010,"Le support technique me fait tourner en rond depuis des semaines, je veux partir.",REVIEW
+C0010,"Impossible de travailler correctement, les coupures sont quotidiennes.",REVIEW
+C0010,"Aucun problème depuis un an, je suis pleinement satisfait.",REVIEW
+C0010,Je vais changer d'opérateur dès la fin de mon engagement.,REVIEW
+C0011,Je regrette vraiment d'avoir choisi cet opérateur.,SUPPORT_TICKET
+C0011,Je voudrais connaître les modalités de changement d'option tarifaire.,SUPPORT_TICKET
+C0012,"Ma facture du mois semble différente de d'habitude, pouvez-vous vérifier ?",SUPPORT_TICKET
+C0013,Le support a résolu ma question en quelques minutes.,REVIEW
+C0013,Je recommande cet opérateur à mon entourage sans hésiter.,REVIEW
+C0014,Le service correspond exactement à mes attentes.,REVIEW
+C0015,Comment activer le contrôle parental sur ma box ?,SUPPORT_TICKET
+C0015,"Service client réactif et efficace, je recommande vivement.",REVIEW
+C0016,"Très satisfait de mon abonnement, excellent rapport qualité-prix.",REVIEW
+C0016,Quels sont les délais pour un déménagement de ligne ?,REVIEW
+C0017,Le débit est conforme à ce qui était annoncé.,REVIEW
+C0017,Quels sont les délais pour un déménagement de ligne ?,SUPPORT_TICKET
+C0018,"Assistant technique patient et compétent, problème résolu.",REVIEW
+C0019,"Le conseiller a raccroché au nez, je suis furieux.",SUPPORT_TICKET
+C0019,"La qualité du réseau se dégrade, je ne recommande pas du tout.",SUPPORT_TICKET
+C0020,"Excellente qualité de service, je suis client depuis des années.",REVIEW
+C0020,"Le conseiller a raccroché au nez, je suis furieux.",SUPPORT_TICKET
+C0021,Les engagements de débit ne sont jamais respectés.,SUPPORT_TICKET
+C0021,"Encore une panne aujourd'hui, c'est la quatrième ce mois-ci.",COMPLAINT
+C0022,"Installation rapide et technicien très professionnel, merci.",REVIEW
+C0022,"Assistant technique patient et compétent, problème résolu.",REVIEW
+C0023,Je vais changer d'opérateur dès la fin de mon engagement.,REVIEW
+C0023,"Le support technique me fait tourner en rond depuis des semaines, je veux partir.",COMPLAINT
+C0024,"Installation rapide et technicien très professionnel, merci.",REVIEW
+C0025,Le service correspond exactement à mes attentes.,REVIEW
+C0025,Le débit est conforme à ce qui était annoncé.,REVIEW
+C0026,"La facturation est claire et sans surprise, c'est appréciable.",REVIEW
+C0026,"Aucun problème depuis un an, je suis pleinement satisfait.",REVIEW
+C0027,"Installation rapide et technicien très professionnel, merci.",REVIEW
+C0027,La connexion est rapide et parfaitement stable depuis plusieurs mois.,REVIEW
+C0028,Rapport qualité-prix très intéressant pour cette offre.,REVIEW
+C0029,La connexion est rapide et parfaitement stable depuis plusieurs mois.,REVIEW
+C0029,"Ma facture du mois semble différente de d'habitude, pouvez-vous vérifier ?",SUPPORT_TICKET
+C0030,"Équipe à l'écoute et vraiment arrangeante, un grand merci.",REVIEW
+C0030,"Installation rapide et technicien très professionnel, merci.",REVIEW
+C0031,"Excellente qualité de service, je suis client depuis des années.",REVIEW
+C0031,J'ai une question sur les frais de résiliation anticipée.,REVIEW
+C0032,"Le support technique me fait tourner en rond depuis des semaines, je veux partir.",SUPPORT_TICKET
+C0033,Je voudrais connaître les modalités de changement d'option tarifaire.,REVIEW
+C0033,Le support a résolu ma question en quelques minutes.,REVIEW
+C0033,Je souhaite mettre à jour mon adresse de facturation.,REVIEW
+C0034,Je voudrais connaître les modalités de changement d'option tarifaire.,REVIEW
+C0034,"La facturation est claire et sans surprise, c'est appréciable.",REVIEW
+C0034,Le service est devenu trop cher pour ce qu'il propose réellement.,COMPLAINT
+C0035,"Le conseiller a raccroché au nez, je suis furieux.",COMPLAINT
+C0035,"Débit très faible le soir, impossible de regarder une vidéo correctement.",REVIEW
+C0036,Facturation erronée depuis trois mois et personne ne corrige le problème.,REVIEW
+C0036,Je souhaite mettre à jour mon adresse de facturation.,SUPPORT_TICKET
+C0036,J'ai une question sur les frais de résiliation anticipée.,SUPPORT_TICKET
+C0037,"Débit très faible le soir, impossible de regarder une vidéo correctement.",COMPLAINT
+C0037,Les engagements de débit ne sont jamais respectés.,COMPLAINT
+C0038,"Le conseiller a raccroché au nez, je suis furieux.",SUPPORT_TICKET
+C0038,Comment activer le contrôle parental sur ma box ?,SUPPORT_TICKET
+C0039,Le service est devenu trop cher pour ce qu'il propose réellement.,SUPPORT_TICKET
+C0040,"Service client réactif et efficace, je recommande vivement.",REVIEW
+C0040,"Service client réactif et efficace, je recommande vivement.",REVIEW
+C0041,Le support a résolu ma question en quelques minutes.,REVIEW
+C0041,"La facturation est claire et sans surprise, c'est appréciable.",REVIEW
+C0041,Le service correspond exactement à mes attentes.,REVIEW
+C0041,"Très bon suivi commercial, je renouvelle mon abonnement avec plaisir.",REVIEW
+C0042,"Très bon suivi commercial, je renouvelle mon abonnement avec plaisir.",REVIEW
+C0042,"Très bon suivi commercial, je renouvelle mon abonnement avec plaisir.",REVIEW
+C0042,La connexion est rapide et parfaitement stable depuis plusieurs mois.,REVIEW
+C0042,Le débit est conforme à ce qui était annoncé.,REVIEW
+C0043,"Très satisfait de mon abonnement, excellent rapport qualité-prix.",REVIEW
+C0043,"Équipe à l'écoute et vraiment arrangeante, un grand merci.",REVIEW
+C0044,Quels sont les délais pour un déménagement de ligne ?,REVIEW
+C0044,"Installation rapide et technicien très professionnel, merci.",REVIEW
+C0045,"Aucun suivi de ma réclamation, je suis extrêmement mécontent.",COMPLAINT
+C0045,Je recommande cet opérateur à mon entourage sans hésiter.,REVIEW
+C0046,Je vais changer d'opérateur dès la fin de mon engagement.,SUPPORT_TICKET
+C0046,"La qualité du réseau se dégrade, je ne recommande pas du tout.",REVIEW
+C0047,"Le support technique me fait tourner en rond depuis des semaines, je veux partir.",SUPPORT_TICKET
+C0047,La connexion est rapide et parfaitement stable depuis plusieurs mois.,REVIEW
+C0048,"Ma facture du mois semble différente de d'habitude, pouvez-vous vérifier ?",SUPPORT_TICKET
+C0048,Comment activer le contrôle parental sur ma box ?,REVIEW
+C0049,"Très satisfait de mon abonnement, excellent rapport qualité-prix.",REVIEW
+C0049,"Aucun problème depuis un an, je suis pleinement satisfait.",REVIEW
+C0049,"Équipe à l'écoute et vraiment arrangeante, un grand merci.",REVIEW
+C0050,"Installation rapide et technicien très professionnel, merci.",REVIEW
+C0050,"Très satisfait de mon abonnement, excellent rapport qualité-prix.",REVIEW
+C0050,Rapport qualité-prix très intéressant pour cette offre.,REVIEW
+C0051,Quels sont les délais pour un déménagement de ligne ?,SUPPORT_TICKET
+C0051,Les engagements de débit ne sont jamais respectés.,REVIEW
+C0052,"Excellente qualité de service, je suis client depuis des années.",REVIEW
+C0052,Je recommande cet opérateur à mon entourage sans hésiter.,REVIEW
+C0053,"Excellente qualité de service, je suis client depuis des années.",REVIEW
+C0053,Comment activer le contrôle parental sur ma box ?,REVIEW
+C0053,"La facturation est claire et sans surprise, c'est appréciable.",REVIEW
+C0054,"Très satisfait de mon abonnement, excellent rapport qualité-prix.",REVIEW
+C0054,J'ai une question sur les frais de résiliation anticipée.,REVIEW
+C0054,"Assistant technique patient et compétent, problème résolu.",REVIEW
+C0055,"Impossible de travailler correctement, les coupures sont quotidiennes.",REVIEW
+C0055,"Le tarif a augmenté sans aucune justification, je vais résilier mon abonnement.",COMPLAINT
+C0056,"Assistant technique patient et compétent, problème résolu.",REVIEW
+C0056,"Aucun problème depuis un an, je suis pleinement satisfait.",REVIEW
+C0056,La connexion est rapide et parfaitement stable depuis plusieurs mois.,REVIEW
+C0057,"Ma facture du mois semble différente de d'habitude, pouvez-vous vérifier ?",REVIEW
+C0057,"La facturation est claire et sans surprise, c'est appréciable.",REVIEW
+C0057,Le support a résolu ma question en quelques minutes.,REVIEW
+C0058,"La qualité du réseau se dégrade, je ne recommande pas du tout.",REVIEW
+C0058,On m'a facturé des options que je n'ai jamais demandées.,COMPLAINT
+C0059,La connexion est rapide et parfaitement stable depuis plusieurs mois.,REVIEW
+C0059,Je recommande cet opérateur à mon entourage sans hésiter.,REVIEW
+C0060,"Excellente qualité de service, je suis client depuis des années.",REVIEW
+C0060,"Installation rapide et technicien très professionnel, merci.",REVIEW
+C0060,"Service client réactif et efficace, je recommande vivement.",REVIEW
+C0061,"Le support technique me fait tourner en rond depuis des semaines, je veux partir.",REVIEW
+C0061,"Trois semaines sans connexion, aucune compensation proposée.",REVIEW
+C0062,Je recommande cet opérateur à mon entourage sans hésiter.,REVIEW
+C0062,Le débit est conforme à ce qui était annoncé.,REVIEW
+C0063,"Ma facture du mois semble différente de d'habitude, pouvez-vous vérifier ?",SUPPORT_TICKET
+C0064,"Je souhaite résilier, le service ne correspond plus du tout à mes besoins.",REVIEW
+C0064,Le service est devenu trop cher pour ce qu'il propose réellement.,COMPLAINT
+C0064,"Je suis très déçu, la connexion est instable et le service client ne répond jamais.",SUPPORT_TICKET
+C0065,"Très satisfait de mon abonnement, excellent rapport qualité-prix.",REVIEW
+C0065,"Service client réactif et efficace, je recommande vivement.",REVIEW
+C0066,Le débit est conforme à ce qui était annoncé.,REVIEW
+C0066,Rapport qualité-prix très intéressant pour cette offre.,REVIEW
+C0066,"Équipe à l'écoute et vraiment arrangeante, un grand merci.",REVIEW
+C0067,"Assistant technique patient et compétent, problème résolu.",REVIEW
+C0067,"Excellente qualité de service, je suis client depuis des années.",REVIEW
+C0068,"Je suis très déçu, la connexion est instable et le service client ne répond jamais.",COMPLAINT
+C0068,"Ma facture du mois semble différente de d'habitude, pouvez-vous vérifier ?",SUPPORT_TICKET
+C0069,"Installation rapide et technicien très professionnel, merci.",REVIEW
+C0069,"Service client réactif et efficace, je recommande vivement.",REVIEW
+C0069,"Service client réactif et efficace, je recommande vivement.",REVIEW
+C0069,"Installation rapide et technicien très professionnel, merci.",REVIEW
+C0070,"Assistant technique patient et compétent, problème résolu.",REVIEW
+C0070,Rapport qualité-prix très intéressant pour cette offre.,REVIEW
+C0071,"Très satisfait de mon abonnement, excellent rapport qualité-prix.",REVIEW
+C0071,"Équipe à l'écoute et vraiment arrangeante, un grand merci.",REVIEW
+C0071,Le support a résolu ma question en quelques minutes.,REVIEW
+C0072,Le service correspond exactement à mes attentes.,REVIEW
+C0073,"Mes appels sont coupés en permanence, c'est inacceptable.",COMPLAINT
+C0074,Le support a résolu ma question en quelques minutes.,REVIEW
+C0075,"La qualité du réseau se dégrade, je ne recommande pas du tout.",COMPLAINT
+C0076,Facturation erronée depuis trois mois et personne ne corrige le problème.,SUPPORT_TICKET
+C0076,J'ai une question sur les frais de résiliation anticipée.,SUPPORT_TICKET
+C0077,"Assistant technique patient et compétent, problème résolu.",REVIEW
+C0077,"Aucun problème depuis un an, je suis pleinement satisfait.",REVIEW
+C0078,La connexion est rapide et parfaitement stable depuis plusieurs mois.,REVIEW
+C0078,"La facturation est claire et sans surprise, c'est appréciable.",REVIEW
+C0078,Les engagements de débit ne sont jamais respectés.,COMPLAINT
+C0079,Le support a résolu ma question en quelques minutes.,REVIEW
+C0080,Je recommande cet opérateur à mon entourage sans hésiter.,REVIEW
+C0080,J'ai une question sur les frais de résiliation anticipée.,SUPPORT_TICKET
+C0080,Je recommande cet opérateur à mon entourage sans hésiter.,REVIEW
+C0080,J'ai une question sur les frais de résiliation anticipée.,REVIEW
+C0081,Facturation erronée depuis trois mois et personne ne corrige le problème.,REVIEW
+C0081,Les engagements de débit ne sont jamais respectés.,REVIEW
+C0081,"Encore une panne aujourd'hui, c'est la quatrième ce mois-ci.",SUPPORT_TICKET
+C0081,"Je suis très déçu, la connexion est instable et le service client ne répond jamais.",COMPLAINT
+C0083,"Installation rapide et technicien très professionnel, merci.",REVIEW
+C0083,"Ma facture du mois semble différente de d'habitude, pouvez-vous vérifier ?",SUPPORT_TICKET
+C0083,Le support a résolu ma question en quelques minutes.,REVIEW
+C0084,Le service est devenu trop cher pour ce qu'il propose réellement.,COMPLAINT
+C0084,"Encore une panne aujourd'hui, c'est la quatrième ce mois-ci.",SUPPORT_TICKET
+C0085,"La qualité du réseau se dégrade, je ne recommande pas du tout.",COMPLAINT
+C0085,Je recommande cet opérateur à mon entourage sans hésiter.,REVIEW
+C0086,"La facturation est claire et sans surprise, c'est appréciable.",REVIEW
+C0086,"Aucun suivi de ma réclamation, je suis extrêmement mécontent.",COMPLAINT
+C0086,"Excellente qualité de service, je suis client depuis des années.",REVIEW
+C0087,"Débit très faible le soir, impossible de regarder une vidéo correctement.",COMPLAINT
+C0088,"Encore une panne aujourd'hui, c'est la quatrième ce mois-ci.",SUPPORT_TICKET
+C0088,"Encore une panne aujourd'hui, c'est la quatrième ce mois-ci.",SUPPORT_TICKET
+C0088,Quels sont les délais pour un déménagement de ligne ?,SUPPORT_TICKET
+C0088,"Trois semaines sans connexion, aucune compensation proposée.",SUPPORT_TICKET
+C0089,Je voudrais connaître les modalités de changement d'option tarifaire.,SUPPORT_TICKET
+C0089,"Très satisfait de mon abonnement, excellent rapport qualité-prix.",REVIEW
+C0090,"Très satisfait de mon abonnement, excellent rapport qualité-prix.",REVIEW
+C0090,Rapport qualité-prix très intéressant pour cette offre.,REVIEW
+C0090,"Ma facture du mois semble différente de d'habitude, pouvez-vous vérifier ?",SUPPORT_TICKET
+C0090,"Très bon suivi commercial, je renouvelle mon abonnement avec plaisir.",REVIEW
+C0091,"Prestation très en dessous de mes attentes, je cherche un autre opérateur.",COMPLAINT
+C0091,Je regrette vraiment d'avoir choisi cet opérateur.,COMPLAINT
+C0091,Les engagements de débit ne sont jamais respectés.,REVIEW
+C0092,Rapport qualité-prix très intéressant pour cette offre.,REVIEW
+C0092,Je voudrais connaître les modalités de changement d'option tarifaire.,REVIEW
+C0092,"Très satisfait de mon abonnement, excellent rapport qualité-prix.",REVIEW
+C0092,"Très bon suivi commercial, je renouvelle mon abonnement avec plaisir.",REVIEW
+C0093,"Ma facture du mois semble différente de d'habitude, pouvez-vous vérifier ?",REVIEW
+C0093,"Très bon suivi commercial, je renouvelle mon abonnement avec plaisir.",REVIEW
+C0094,"Assistant technique patient et compétent, problème résolu.",REVIEW
+C0094,Quels sont les délais pour un déménagement de ligne ?,SUPPORT_TICKET
+C0095,"Très bon suivi commercial, je renouvelle mon abonnement avec plaisir.",REVIEW
+C0095,Le débit est conforme à ce qui était annoncé.,REVIEW
+C0096,Le débit est conforme à ce qui était annoncé.,REVIEW
+C0097,Le débit est conforme à ce qui était annoncé.,REVIEW
+C0097,"Assistant technique patient et compétent, problème résolu.",REVIEW
+C0098,"Équipe à l'écoute et vraiment arrangeante, un grand merci.",REVIEW
+C0099,"Très bon suivi commercial, je renouvelle mon abonnement avec plaisir.",REVIEW
+C0099,Je souhaite mettre à jour mon adresse de facturation.,REVIEW
+C0099,"Aucun problème depuis un an, je suis pleinement satisfait.",REVIEW
+C0100,"Très bon suivi commercial, je renouvelle mon abonnement avec plaisir.",REVIEW
+C0100,Je voudrais connaître les modalités de changement d'option tarifaire.,REVIEW
+C0101,"Mes appels sont coupés en permanence, c'est inacceptable.",REVIEW
+C0101,J'ai une question sur les frais de résiliation anticipée.,SUPPORT_TICKET
+C0101,"Le conseiller a raccroché au nez, je suis furieux.",SUPPORT_TICKET
+C0101,"Le tarif a augmenté sans aucune justification, je vais résilier mon abonnement.",SUPPORT_TICKET
+C0102,"Encore une panne aujourd'hui, c'est la quatrième ce mois-ci.",COMPLAINT
+C0102,Je vais changer d'opérateur dès la fin de mon engagement.,SUPPORT_TICKET
+C0103,Je recommande cet opérateur à mon entourage sans hésiter.,REVIEW
+C0103,"Aucun problème depuis un an, je suis pleinement satisfait.",REVIEW
+C0103,Je recommande cet opérateur à mon entourage sans hésiter.,REVIEW
+C0104,Les engagements de débit ne sont jamais respectés.,SUPPORT_TICKET
+C0105,"La facturation est claire et sans surprise, c'est appréciable.",REVIEW
+C0105,"Excellente qualité de service, je suis client depuis des années.",REVIEW
+C0105,Je souhaite mettre à jour mon adresse de facturation.,SUPPORT_TICKET
+C0106,"Très bon suivi commercial, je renouvelle mon abonnement avec plaisir.",REVIEW
+C0106,"Très bon suivi commercial, je renouvelle mon abonnement avec plaisir.",REVIEW
+C0107,"Équipe à l'écoute et vraiment arrangeante, un grand merci.",REVIEW
+C0107,"Très bon suivi commercial, je renouvelle mon abonnement avec plaisir.",REVIEW
+C0108,J'ai une question sur les frais de résiliation anticipée.,SUPPORT_TICKET
+C0108,Le service correspond exactement à mes attentes.,REVIEW
+C0109,"Très satisfait de mon abonnement, excellent rapport qualité-prix.",REVIEW
+C0109,"Installation rapide et technicien très professionnel, merci.",REVIEW
+C0109,Je souhaite mettre à jour mon adresse de facturation.,REVIEW
+C0111,La connexion est rapide et parfaitement stable depuis plusieurs mois.,REVIEW
+C0112,Je demande la résiliation immédiate de mon contrat.,REVIEW
+C0113,"Je souhaite résilier, le service ne correspond plus du tout à mes besoins.",COMPLAINT
+C0113,"Le support technique me fait tourner en rond depuis des semaines, je veux partir.",COMPLAINT
+C0114,La connexion est rapide et parfaitement stable depuis plusieurs mois.,REVIEW
+C0114,Rapport qualité-prix très intéressant pour cette offre.,REVIEW
+C0115,"Je souhaite résilier, le service ne correspond plus du tout à mes besoins.",COMPLAINT
+C0115,"Mes appels sont coupés en permanence, c'est inacceptable.",REVIEW
+C0116,"Je souhaite résilier, le service ne correspond plus du tout à mes besoins.",COMPLAINT
+C0116,Le service est devenu trop cher pour ce qu'il propose réellement.,COMPLAINT
+C0117,Le service correspond exactement à mes attentes.,REVIEW
+C0117,Le débit est conforme à ce qui était annoncé.,REVIEW
+C0118,"Service client réactif et efficace, je recommande vivement.",REVIEW
+C0118,"Service client réactif et efficace, je recommande vivement.",REVIEW
+C0119,Je voudrais connaître les modalités de changement d'option tarifaire.,SUPPORT_TICKET
+C0119,"La facturation est claire et sans surprise, c'est appréciable.",REVIEW
+C0120,"La facturation est claire et sans surprise, c'est appréciable.",REVIEW
+C0120,Le débit est conforme à ce qui était annoncé.,REVIEW
+C0121,"Très bon suivi commercial, je renouvelle mon abonnement avec plaisir.",REVIEW
+C0121,Je recommande cet opérateur à mon entourage sans hésiter.,REVIEW
+C0122,"Encore une panne aujourd'hui, c'est la quatrième ce mois-ci.",SUPPORT_TICKET
+C0122,"Très bon suivi commercial, je renouvelle mon abonnement avec plaisir.",REVIEW
+C0122,Le support a résolu ma question en quelques minutes.,REVIEW
+C0123,Je voudrais connaître les modalités de changement d'option tarifaire.,REVIEW
+C0123,Je souhaite mettre à jour mon adresse de facturation.,SUPPORT_TICKET
+C0123,La connexion est rapide et parfaitement stable depuis plusieurs mois.,REVIEW
+C0124,"Encore une panne aujourd'hui, c'est la quatrième ce mois-ci.",REVIEW
+C0124,"Le conseiller a raccroché au nez, je suis furieux.",SUPPORT_TICKET
+C0124,"Prestation très en dessous de mes attentes, je cherche un autre opérateur.",COMPLAINT
+C0125,"La qualité du réseau se dégrade, je ne recommande pas du tout.",COMPLAINT
+C0125,Rapport qualité-prix très intéressant pour cette offre.,REVIEW
+C0125,"La facturation est claire et sans surprise, c'est appréciable.",REVIEW
+C0125,J'ai une question sur les frais de résiliation anticipée.,REVIEW
+C0126,"Excellente qualité de service, je suis client depuis des années.",REVIEW
+C0127,"Très bon suivi commercial, je renouvelle mon abonnement avec plaisir.",REVIEW
+C0127,Je souhaite mettre à jour mon adresse de facturation.,SUPPORT_TICKET
+C0128,"Installation rapide et technicien très professionnel, merci.",REVIEW
+C0128,Rapport qualité-prix très intéressant pour cette offre.,REVIEW
+C0128,Le service correspond exactement à mes attentes.,REVIEW
+C0129,"Service client réactif et efficace, je recommande vivement.",REVIEW
+C0129,"La facturation est claire et sans surprise, c'est appréciable.",REVIEW
+C0129,Rapport qualité-prix très intéressant pour cette offre.,REVIEW
+C0130,Rapport qualité-prix très intéressant pour cette offre.,REVIEW
+C0130,"Assistant technique patient et compétent, problème résolu.",REVIEW
+C0131,"Débit très faible le soir, impossible de regarder une vidéo correctement.",COMPLAINT
+C0131,"Je souhaite résilier, le service ne correspond plus du tout à mes besoins.",SUPPORT_TICKET
+C0132,"Je suis très déçu, la connexion est instable et le service client ne répond jamais.",COMPLAINT
+C0132,Le support a résolu ma question en quelques minutes.,REVIEW
+C0132,Comment activer le contrôle parental sur ma box ?,SUPPORT_TICKET
+C0133,Le débit est conforme à ce qui était annoncé.,REVIEW
+C0134,"Le support technique me fait tourner en rond depuis des semaines, je veux partir.",SUPPORT_TICKET
+C0134,"Le conseiller a raccroché au nez, je suis furieux.",COMPLAINT
+C0134,Comment activer le contrôle parental sur ma box ?,SUPPORT_TICKET
+C0134,Quels sont les délais pour un déménagement de ligne ?,SUPPORT_TICKET
+C0135,"La qualité du réseau se dégrade, je ne recommande pas du tout.",REVIEW
+C0135,J'ai une question sur les frais de résiliation anticipée.,SUPPORT_TICKET
+C0135,Le service est devenu trop cher pour ce qu'il propose réellement.,SUPPORT_TICKET
+C0136,Rapport qualité-prix très intéressant pour cette offre.,REVIEW
+C0136,"Installation rapide et technicien très professionnel, merci.",REVIEW
+C0137,La connexion est rapide et parfaitement stable depuis plusieurs mois.,REVIEW
+C0138,Les engagements de débit ne sont jamais respectés.,COMPLAINT
+C0138,"Impossible de travailler correctement, les coupures sont quotidiennes.",SUPPORT_TICKET
+C0139,Je souhaite mettre à jour mon adresse de facturation.,SUPPORT_TICKET
+C0139,"Je suis très déçu, la connexion est instable et le service client ne répond jamais.",REVIEW
+C0140,Rapport qualité-prix très intéressant pour cette offre.,REVIEW
+C0141,Je vais changer d'opérateur dès la fin de mon engagement.,SUPPORT_TICKET
+C0141,"Très satisfait de mon abonnement, excellent rapport qualité-prix.",REVIEW
+C0142,"Installation rapide et technicien très professionnel, merci.",REVIEW
+C0142,"Service client réactif et efficace, je recommande vivement.",REVIEW
+C0143,"Très satisfait de mon abonnement, excellent rapport qualité-prix.",REVIEW
+C0143,Comment activer le contrôle parental sur ma box ?,SUPPORT_TICKET
+C0144,Je regrette vraiment d'avoir choisi cet opérateur.,REVIEW
+C0144,"Le tarif a augmenté sans aucune justification, je vais résilier mon abonnement.",SUPPORT_TICKET
+C0145,"Impossible de travailler correctement, les coupures sont quotidiennes.",REVIEW
+C0145,"Excellente qualité de service, je suis client depuis des années.",REVIEW
+C0146,"Installation rapide et technicien très professionnel, merci.",REVIEW
+C0146,"Excellente qualité de service, je suis client depuis des années.",REVIEW
+C0147,"La facturation est claire et sans surprise, c'est appréciable.",REVIEW
+C0147,Rapport qualité-prix très intéressant pour cette offre.,REVIEW
+C0147,Rapport qualité-prix très intéressant pour cette offre.,REVIEW
+C0147,"Ma facture du mois semble différente de d'habitude, pouvez-vous vérifier ?",SUPPORT_TICKET
+C0148,Je souhaite mettre à jour mon adresse de facturation.,SUPPORT_TICKET
+C0148,"Aucun suivi de ma réclamation, je suis extrêmement mécontent.",SUPPORT_TICKET
+C0148,"Ma facture du mois semble différente de d'habitude, pouvez-vous vérifier ?",SUPPORT_TICKET
+C0148,"Équipe à l'écoute et vraiment arrangeante, un grand merci.",REVIEW
+C0149,"Le conseiller a raccroché au nez, je suis furieux.",REVIEW
+C0149,Je souhaite mettre à jour mon adresse de facturation.,SUPPORT_TICKET
+C0150,Comment activer le contrôle parental sur ma box ?,SUPPORT_TICKET
+C0150,"Équipe à l'écoute et vraiment arrangeante, un grand merci.",REVIEW
+C0151,"La facturation est claire et sans surprise, c'est appréciable.",REVIEW
+C0151,Je voudrais connaître les modalités de changement d'option tarifaire.,REVIEW
+C0152,"Très satisfait de mon abonnement, excellent rapport qualité-prix.",REVIEW
+C0152,Le débit est conforme à ce qui était annoncé.,REVIEW
+C0153,"Installation rapide et technicien très professionnel, merci.",REVIEW
+C0154,Je recommande cet opérateur à mon entourage sans hésiter.,REVIEW
+C0154,"Excellente qualité de service, je suis client depuis des années.",REVIEW
+C0154,Je voudrais connaître les modalités de changement d'option tarifaire.,SUPPORT_TICKET
+C0155,Je recommande cet opérateur à mon entourage sans hésiter.,REVIEW
+C0155,Je voudrais connaître les modalités de changement d'option tarifaire.,SUPPORT_TICKET
+C0156,"Je souhaite résilier, le service ne correspond plus du tout à mes besoins.",COMPLAINT
+C0156,"Équipe à l'écoute et vraiment arrangeante, un grand merci.",REVIEW
+C0157,"Très satisfait de mon abonnement, excellent rapport qualité-prix.",REVIEW
+C0157,"Très bon suivi commercial, je renouvelle mon abonnement avec plaisir.",REVIEW
+C0158,"Très bon suivi commercial, je renouvelle mon abonnement avec plaisir.",REVIEW
+C0159,"Très satisfait de mon abonnement, excellent rapport qualité-prix.",REVIEW
+C0159,"Très bon suivi commercial, je renouvelle mon abonnement avec plaisir.",REVIEW
+C0160,Je recommande cet opérateur à mon entourage sans hésiter.,REVIEW
+C0160,"Trois semaines sans connexion, aucune compensation proposée.",SUPPORT_TICKET
+C0160,"Trois semaines sans connexion, aucune compensation proposée.",REVIEW
+C0162,Je demande la résiliation immédiate de mon contrat.,COMPLAINT
+C0164,On m'a facturé des options que je n'ai jamais demandées.,SUPPORT_TICKET
+C0164,Les engagements de débit ne sont jamais respectés.,COMPLAINT
+C0165,"Excellente qualité de service, je suis client depuis des années.",REVIEW
+C0165,Les engagements de débit ne sont jamais respectés.,COMPLAINT
+C0166,"Débit très faible le soir, impossible de regarder une vidéo correctement.",COMPLAINT
+C0167,"Très bon suivi commercial, je renouvelle mon abonnement avec plaisir.",REVIEW
+C0167,"Équipe à l'écoute et vraiment arrangeante, un grand merci.",REVIEW
+C0168,Facturation erronée depuis trois mois et personne ne corrige le problème.,SUPPORT_TICKET
+C0168,Quels sont les délais pour un déménagement de ligne ?,SUPPORT_TICKET
+C0168,"Impossible de travailler correctement, les coupures sont quotidiennes.",COMPLAINT
+C0169,"Ma facture du mois semble différente de d'habitude, pouvez-vous vérifier ?",SUPPORT_TICKET
+C0169,Le débit est conforme à ce qui était annoncé.,REVIEW
+C0169,Je voudrais connaître les modalités de changement d'option tarifaire.,SUPPORT_TICKET
+C0169,"Installation rapide et technicien très professionnel, merci.",REVIEW
+C0170,"Aucun problème depuis un an, je suis pleinement satisfait.",REVIEW
+C0170,Je voudrais connaître les modalités de changement d'option tarifaire.,SUPPORT_TICKET
+C0171,Je vais changer d'opérateur dès la fin de mon engagement.,SUPPORT_TICKET
+C0171,"Je suis très déçu, la connexion est instable et le service client ne répond jamais.",COMPLAINT
+C0171,Je demande la résiliation immédiate de mon contrat.,REVIEW
+C0171,"Trois semaines sans connexion, aucune compensation proposée.",COMPLAINT
+C0172,"Équipe à l'écoute et vraiment arrangeante, un grand merci.",REVIEW
+C0172,Comment activer le contrôle parental sur ma box ?,SUPPORT_TICKET
+C0173,"Le tarif a augmenté sans aucune justification, je vais résilier mon abonnement.",COMPLAINT
+C0173,"Le support technique me fait tourner en rond depuis des semaines, je veux partir.",REVIEW
+C0173,"Ma facture du mois semble différente de d'habitude, pouvez-vous vérifier ?",SUPPORT_TICKET
+C0174,"Prestation très en dessous de mes attentes, je cherche un autre opérateur.",SUPPORT_TICKET
+C0174,"Le support technique me fait tourner en rond depuis des semaines, je veux partir.",SUPPORT_TICKET
+C0174,Facturation erronée depuis trois mois et personne ne corrige le problème.,SUPPORT_TICKET
+C0174,Le service est devenu trop cher pour ce qu'il propose réellement.,SUPPORT_TICKET
+C0175,La connexion est rapide et parfaitement stable depuis plusieurs mois.,REVIEW
+C0175,"Mes appels sont coupés en permanence, c'est inacceptable.",COMPLAINT
+C0175,La connexion est rapide et parfaitement stable depuis plusieurs mois.,REVIEW
+C0175,"Aucun problème depuis un an, je suis pleinement satisfait.",REVIEW
+C0176,"Installation rapide et technicien très professionnel, merci.",REVIEW
+C0176,Le service correspond exactement à mes attentes.,REVIEW
+C0176,Rapport qualité-prix très intéressant pour cette offre.,REVIEW
+C0176,"Très satisfait de mon abonnement, excellent rapport qualité-prix.",REVIEW
+C0177,"Mes appels sont coupés en permanence, c'est inacceptable.",REVIEW
+C0177,Je regrette vraiment d'avoir choisi cet opérateur.,COMPLAINT
+C0178,La connexion est rapide et parfaitement stable depuis plusieurs mois.,REVIEW
+C0179,Le support a résolu ma question en quelques minutes.,REVIEW
+C0179,Le support a résolu ma question en quelques minutes.,REVIEW
+C0179,Comment activer le contrôle parental sur ma box ?,SUPPORT_TICKET
+C0180,"Je suis très déçu, la connexion est instable et le service client ne répond jamais.",COMPLAINT
+C0180,"Encore une panne aujourd'hui, c'est la quatrième ce mois-ci.",REVIEW
+C0180,"La facturation est claire et sans surprise, c'est appréciable.",REVIEW
+C0181,"Excellente qualité de service, je suis client depuis des années.",REVIEW
+C0181,Quels sont les délais pour un déménagement de ligne ?,REVIEW
+C0181,Le support a résolu ma question en quelques minutes.,REVIEW
+C0181,Rapport qualité-prix très intéressant pour cette offre.,REVIEW
+C0182,"Impossible de travailler correctement, les coupures sont quotidiennes.",COMPLAINT
+C0182,Le service est devenu trop cher pour ce qu'il propose réellement.,COMPLAINT
+C0183,Quels sont les délais pour un déménagement de ligne ?,REVIEW
+C0184,"Je suis très déçu, la connexion est instable et le service client ne répond jamais.",SUPPORT_TICKET
+C0184,"Le support technique me fait tourner en rond depuis des semaines, je veux partir.",SUPPORT_TICKET
+C0185,"Excellente qualité de service, je suis client depuis des années.",REVIEW
+C0186,J'ai une question sur les frais de résiliation anticipée.,REVIEW
+C0187,Le service correspond exactement à mes attentes.,REVIEW
+C0187,Le débit est conforme à ce qui était annoncé.,REVIEW
+C0187,Le support a résolu ma question en quelques minutes.,REVIEW
+C0188,"Aucun problème depuis un an, je suis pleinement satisfait.",REVIEW
+C0188,Je demande la résiliation immédiate de mon contrat.,COMPLAINT
+C0188,Rapport qualité-prix très intéressant pour cette offre.,REVIEW
+C0189,"La facturation est claire et sans surprise, c'est appréciable.",REVIEW
+C0189,La connexion est rapide et parfaitement stable depuis plusieurs mois.,REVIEW
+C0190,"Installation rapide et technicien très professionnel, merci.",REVIEW
+C0190,"Je souhaite résilier, le service ne correspond plus du tout à mes besoins.",COMPLAINT
+C0191,"Le conseiller a raccroché au nez, je suis furieux.",COMPLAINT
+C0191,"Très bon suivi commercial, je renouvelle mon abonnement avec plaisir.",REVIEW
+C0192,"Ma facture du mois semble différente de d'habitude, pouvez-vous vérifier ?",REVIEW
+C0192,Je recommande cet opérateur à mon entourage sans hésiter.,REVIEW
+C0193,J'ai une question sur les frais de résiliation anticipée.,SUPPORT_TICKET
+C0193,Le service correspond exactement à mes attentes.,REVIEW
+C0193,Rapport qualité-prix très intéressant pour cette offre.,REVIEW
+C0193,J'ai une question sur les frais de résiliation anticipée.,REVIEW
+C0194,"Encore une panne aujourd'hui, c'est la quatrième ce mois-ci.",SUPPORT_TICKET
+C0194,Je demande la résiliation immédiate de mon contrat.,SUPPORT_TICKET
+C0194,Je regrette vraiment d'avoir choisi cet opérateur.,REVIEW
+C0195,"Assistant technique patient et compétent, problème résolu.",REVIEW
+C0195,"Ma facture du mois semble différente de d'habitude, pouvez-vous vérifier ?",SUPPORT_TICKET
+C0195,Rapport qualité-prix très intéressant pour cette offre.,REVIEW
+C0195,Le support a résolu ma question en quelques minutes.,REVIEW
+C0196,"Très bon suivi commercial, je renouvelle mon abonnement avec plaisir.",REVIEW
+C0196,La connexion est rapide et parfaitement stable depuis plusieurs mois.,REVIEW
+C0196,Je recommande cet opérateur à mon entourage sans hésiter.,REVIEW
+C0196,"Équipe à l'écoute et vraiment arrangeante, un grand merci.",REVIEW
+C0197,Comment activer le contrôle parental sur ma box ?,SUPPORT_TICKET
+C0197,"Aucun suivi de ma réclamation, je suis extrêmement mécontent.",REVIEW
+C0197,Les engagements de débit ne sont jamais respectés.,REVIEW
+C0198,"Assistant technique patient et compétent, problème résolu.",REVIEW
+C0199,"Le tarif a augmenté sans aucune justification, je vais résilier mon abonnement.",REVIEW
+C0199,Je souhaite mettre à jour mon adresse de facturation.,SUPPORT_TICKET
+C0199,"Je suis très déçu, la connexion est instable et le service client ne répond jamais.",SUPPORT_TICKET
+C0199,"Aucun suivi de ma réclamation, je suis extrêmement mécontent.",REVIEW
+C0200,"Excellente qualité de service, je suis client depuis des années.",REVIEW
+C0200,Le support a résolu ma question en quelques minutes.,REVIEW
+C0201,"Prestation très en dessous de mes attentes, je cherche un autre opérateur.",COMPLAINT
+C0201,"Le support technique me fait tourner en rond depuis des semaines, je veux partir.",REVIEW
+C0202,"Le support technique me fait tourner en rond depuis des semaines, je veux partir.",SUPPORT_TICKET
+C0202,"Le conseiller a raccroché au nez, je suis furieux.",REVIEW
+C0203,"Assistant technique patient et compétent, problème résolu.",REVIEW
+C0203,"La facturation est claire et sans surprise, c'est appréciable.",REVIEW
+C0204,"Trois semaines sans connexion, aucune compensation proposée.",COMPLAINT
+C0205,"Je suis très déçu, la connexion est instable et le service client ne répond jamais.",REVIEW
+C0205,J'ai une question sur les frais de résiliation anticipée.,SUPPORT_TICKET
+C0206,"Service client réactif et efficace, je recommande vivement.",REVIEW
+C0206,"Très bon suivi commercial, je renouvelle mon abonnement avec plaisir.",REVIEW
+C0207,"Ma facture du mois semble différente de d'habitude, pouvez-vous vérifier ?",SUPPORT_TICKET
+C0207,On m'a facturé des options que je n'ai jamais demandées.,COMPLAINT
+C0207,"Équipe à l'écoute et vraiment arrangeante, un grand merci.",REVIEW
+C0208,"Le support technique me fait tourner en rond depuis des semaines, je veux partir.",REVIEW
+C0208,Je souhaite mettre à jour mon adresse de facturation.,SUPPORT_TICKET
+C0209,Rapport qualité-prix très intéressant pour cette offre.,REVIEW
+C0209,"Ma facture du mois semble différente de d'habitude, pouvez-vous vérifier ?",SUPPORT_TICKET
+C0210,"Service client réactif et efficace, je recommande vivement.",REVIEW
+C0211,"Service client réactif et efficace, je recommande vivement.",REVIEW
+C0211,"Ma facture du mois semble différente de d'habitude, pouvez-vous vérifier ?",SUPPORT_TICKET
+C0212,Le service correspond exactement à mes attentes.,REVIEW
+C0212,Je souhaite mettre à jour mon adresse de facturation.,REVIEW
+C0213,"Mes appels sont coupés en permanence, c'est inacceptable.",COMPLAINT
+C0213,Je demande la résiliation immédiate de mon contrat.,COMPLAINT
+C0214,Comment activer le contrôle parental sur ma box ?,SUPPORT_TICKET
+C0215,Le débit est conforme à ce qui était annoncé.,REVIEW
+C0215,"La facturation est claire et sans surprise, c'est appréciable.",REVIEW
+C0216,Je regrette vraiment d'avoir choisi cet opérateur.,COMPLAINT
+C0217,J'ai une question sur les frais de résiliation anticipée.,SUPPORT_TICKET
+C0218,"Service client réactif et efficace, je recommande vivement.",REVIEW
+C0219,"Très satisfait de mon abonnement, excellent rapport qualité-prix.",REVIEW
+C0220,La connexion est rapide et parfaitement stable depuis plusieurs mois.,REVIEW
+C0220,Je souhaite mettre à jour mon adresse de facturation.,REVIEW
+C0221,"Encore une panne aujourd'hui, c'est la quatrième ce mois-ci.",COMPLAINT
+C0221,"Le conseiller a raccroché au nez, je suis furieux.",COMPLAINT
+C0222,"Aucun suivi de ma réclamation, je suis extrêmement mécontent.",COMPLAINT
+C0222,On m'a facturé des options que je n'ai jamais demandées.,REVIEW
+C0223,"Le tarif a augmenté sans aucune justification, je vais résilier mon abonnement.",COMPLAINT
+C0223,"Le tarif a augmenté sans aucune justification, je vais résilier mon abonnement.",SUPPORT_TICKET
+C0223,"Prestation très en dessous de mes attentes, je cherche un autre opérateur.",REVIEW
+C0224,Je voudrais connaître les modalités de changement d'option tarifaire.,REVIEW
+C0224,Le débit est conforme à ce qui était annoncé.,REVIEW
+C0225,La connexion est rapide et parfaitement stable depuis plusieurs mois.,REVIEW
+C0225,Je recommande cet opérateur à mon entourage sans hésiter.,REVIEW
+C0226,Comment activer le contrôle parental sur ma box ?,SUPPORT_TICKET
+C0226,Je vais changer d'opérateur dès la fin de mon engagement.,SUPPORT_TICKET
+C0227,Le support a résolu ma question en quelques minutes.,REVIEW
+C0227,"Aucun problème depuis un an, je suis pleinement satisfait.",REVIEW
+C0227,"Très bon suivi commercial, je renouvelle mon abonnement avec plaisir.",REVIEW
+C0228,Je regrette vraiment d'avoir choisi cet opérateur.,COMPLAINT
+C0229,"Prestation très en dessous de mes attentes, je cherche un autre opérateur.",COMPLAINT
+C0229,"Assistant technique patient et compétent, problème résolu.",REVIEW
+C0230,Le service correspond exactement à mes attentes.,REVIEW
+C0231,"Prestation très en dessous de mes attentes, je cherche un autre opérateur.",SUPPORT_TICKET
+C0232,"Installation rapide et technicien très professionnel, merci.",REVIEW
+C0232,"Excellente qualité de service, je suis client depuis des années.",REVIEW
+C0232,"Assistant technique patient et compétent, problème résolu.",REVIEW
+C0233,Quels sont les délais pour un déménagement de ligne ?,SUPPORT_TICKET
+C0233,"Assistant technique patient et compétent, problème résolu.",REVIEW
+C0233,"Impossible de travailler correctement, les coupures sont quotidiennes.",REVIEW
+C0234,"Assistant technique patient et compétent, problème résolu.",REVIEW
+C0235,"Ma facture du mois semble différente de d'habitude, pouvez-vous vérifier ?",SUPPORT_TICKET
+C0235,"Le support technique me fait tourner en rond depuis des semaines, je veux partir.",REVIEW
+C0235,Les engagements de débit ne sont jamais respectés.,COMPLAINT
+C0235,J'ai une question sur les frais de résiliation anticipée.,SUPPORT_TICKET
+C0236,Je souhaite mettre à jour mon adresse de facturation.,SUPPORT_TICKET
+C0236,"La facturation est claire et sans surprise, c'est appréciable.",REVIEW
+C0237,Le service est devenu trop cher pour ce qu'il propose réellement.,REVIEW
+C0237,"Prestation très en dessous de mes attentes, je cherche un autre opérateur.",COMPLAINT
+C0238,Le service correspond exactement à mes attentes.,REVIEW
+C0238,"Assistant technique patient et compétent, problème résolu.",REVIEW
+C0239,"Équipe à l'écoute et vraiment arrangeante, un grand merci.",REVIEW
+C0239,"Équipe à l'écoute et vraiment arrangeante, un grand merci.",REVIEW
+C0239,Rapport qualité-prix très intéressant pour cette offre.,REVIEW
+C0239,"Excellente qualité de service, je suis client depuis des années.",REVIEW
+C0240,"Installation rapide et technicien très professionnel, merci.",REVIEW
+C0241,"Le tarif a augmenté sans aucune justification, je vais résilier mon abonnement.",SUPPORT_TICKET
+C0241,On m'a facturé des options que je n'ai jamais demandées.,COMPLAINT
+C0242,J'ai une question sur les frais de résiliation anticipée.,SUPPORT_TICKET
+C0243,La connexion est rapide et parfaitement stable depuis plusieurs mois.,REVIEW
+C0243,Le support a résolu ma question en quelques minutes.,REVIEW
+C0243,Le support a résolu ma question en quelques minutes.,REVIEW
+C0243,"Excellente qualité de service, je suis client depuis des années.",REVIEW
+C0244,"Très satisfait de mon abonnement, excellent rapport qualité-prix.",REVIEW
+C0244,Le service correspond exactement à mes attentes.,REVIEW
+C0244,"Service client réactif et efficace, je recommande vivement.",REVIEW
+C0245,Le support a résolu ma question en quelques minutes.,REVIEW
+C0245,"Aucun problème depuis un an, je suis pleinement satisfait.",REVIEW
+C0246,"Débit très faible le soir, impossible de regarder une vidéo correctement.",COMPLAINT
+C0247,Je recommande cet opérateur à mon entourage sans hésiter.,REVIEW
+C0247,Je recommande cet opérateur à mon entourage sans hésiter.,REVIEW
+C0247,"Équipe à l'écoute et vraiment arrangeante, un grand merci.",REVIEW
+C0248,"La qualité du réseau se dégrade, je ne recommande pas du tout.",REVIEW
+C0249,Rapport qualité-prix très intéressant pour cette offre.,REVIEW
+C0250,"Installation rapide et technicien très professionnel, merci.",REVIEW
+C0250,Je souhaite mettre à jour mon adresse de facturation.,REVIEW
+C0250,Le débit est conforme à ce qui était annoncé.,REVIEW
+C0251,"Très satisfait de mon abonnement, excellent rapport qualité-prix.",REVIEW
+C0251,"Ma facture du mois semble différente de d'habitude, pouvez-vous vérifier ?",SUPPORT_TICKET
+C0252,"Je souhaite résilier, le service ne correspond plus du tout à mes besoins.",SUPPORT_TICKET
+C0252,"Très satisfait de mon abonnement, excellent rapport qualité-prix.",REVIEW
+C0253,J'ai une question sur les frais de résiliation anticipée.,SUPPORT_TICKET
+C0253,La connexion est rapide et parfaitement stable depuis plusieurs mois.,REVIEW
+C0253,Le débit est conforme à ce qui était annoncé.,REVIEW
+C0254,"Impossible de travailler correctement, les coupures sont quotidiennes.",COMPLAINT
+C0254,Je voudrais connaître les modalités de changement d'option tarifaire.,SUPPORT_TICKET
+C0254,"Service client réactif et efficace, je recommande vivement.",REVIEW
+C0254,"Service client réactif et efficace, je recommande vivement.",REVIEW
+C0255,"Service client réactif et efficace, je recommande vivement.",REVIEW
+C0255,"La facturation est claire et sans surprise, c'est appréciable.",REVIEW
+C0255,"Très satisfait de mon abonnement, excellent rapport qualité-prix.",REVIEW
+C0256,"Je suis très déçu, la connexion est instable et le service client ne répond jamais.",COMPLAINT
+C0256,"La qualité du réseau se dégrade, je ne recommande pas du tout.",SUPPORT_TICKET
+C0256,"Le support technique me fait tourner en rond depuis des semaines, je veux partir.",REVIEW
+C0256,Je souhaite mettre à jour mon adresse de facturation.,SUPPORT_TICKET
+C0257,"Le conseiller a raccroché au nez, je suis furieux.",COMPLAINT
+C0257,"Débit très faible le soir, impossible de regarder une vidéo correctement.",SUPPORT_TICKET
+C0257,"Débit très faible le soir, impossible de regarder une vidéo correctement.",COMPLAINT
+C0258,"Débit très faible le soir, impossible de regarder une vidéo correctement.",REVIEW
+C0258,"Mes appels sont coupés en permanence, c'est inacceptable.",COMPLAINT
+C0260,"Très bon suivi commercial, je renouvelle mon abonnement avec plaisir.",REVIEW
+C0261,"Installation rapide et technicien très professionnel, merci.",REVIEW
+C0262,Je recommande cet opérateur à mon entourage sans hésiter.,REVIEW
+C0262,Je voudrais connaître les modalités de changement d'option tarifaire.,REVIEW
+C0262,La connexion est rapide et parfaitement stable depuis plusieurs mois.,REVIEW
+C0262,"Aucun problème depuis un an, je suis pleinement satisfait.",REVIEW
+C0263,La connexion est rapide et parfaitement stable depuis plusieurs mois.,REVIEW
+C0264,Je voudrais connaître les modalités de changement d'option tarifaire.,SUPPORT_TICKET
+C0264,"Très satisfait de mon abonnement, excellent rapport qualité-prix.",REVIEW
+C0265,"Très satisfait de mon abonnement, excellent rapport qualité-prix.",REVIEW
+C0265,"Très satisfait de mon abonnement, excellent rapport qualité-prix.",REVIEW
+C0266,Le service correspond exactement à mes attentes.,REVIEW
+C0266,Comment activer le contrôle parental sur ma box ?,SUPPORT_TICKET
+C0266,Le débit est conforme à ce qui était annoncé.,REVIEW
+C0267,"La facturation est claire et sans surprise, c'est appréciable.",REVIEW
+C0267,Je voudrais connaître les modalités de changement d'option tarifaire.,SUPPORT_TICKET
+C0268,"Ma facture du mois semble différente de d'habitude, pouvez-vous vérifier ?",SUPPORT_TICKET
+C0268,"Très bon suivi commercial, je renouvelle mon abonnement avec plaisir.",REVIEW
+C0268,"La facturation est claire et sans surprise, c'est appréciable.",REVIEW
+C0269,La connexion est rapide et parfaitement stable depuis plusieurs mois.,REVIEW
+C0269,"Très bon suivi commercial, je renouvelle mon abonnement avec plaisir.",REVIEW
+C0269,On m'a facturé des options que je n'ai jamais demandées.,COMPLAINT
+C0270,"Très satisfait de mon abonnement, excellent rapport qualité-prix.",REVIEW
+C0270,Comment activer le contrôle parental sur ma box ?,SUPPORT_TICKET
+C0271,"Excellente qualité de service, je suis client depuis des années.",REVIEW
+C0271,Je regrette vraiment d'avoir choisi cet opérateur.,SUPPORT_TICKET
+C0272,"Encore une panne aujourd'hui, c'est la quatrième ce mois-ci.",SUPPORT_TICKET
+C0272,Le débit est conforme à ce qui était annoncé.,REVIEW
+C0273,"Débit très faible le soir, impossible de regarder une vidéo correctement.",COMPLAINT
+C0273,Les engagements de débit ne sont jamais respectés.,SUPPORT_TICKET
+C0274,"Excellente qualité de service, je suis client depuis des années.",REVIEW
+C0274,"Ma facture du mois semble différente de d'habitude, pouvez-vous vérifier ?",SUPPORT_TICKET
+C0275,Rapport qualité-prix très intéressant pour cette offre.,REVIEW
+C0276,"Très satisfait de mon abonnement, excellent rapport qualité-prix.",REVIEW
+C0276,Je voudrais connaître les modalités de changement d'option tarifaire.,REVIEW
+C0277,"Ma facture du mois semble différente de d'habitude, pouvez-vous vérifier ?",REVIEW
+C0277,Rapport qualité-prix très intéressant pour cette offre.,REVIEW
+C0278,"Mes appels sont coupés en permanence, c'est inacceptable.",COMPLAINT
+C0278,"Installation rapide et technicien très professionnel, merci.",REVIEW
+C0278,"Très satisfait de mon abonnement, excellent rapport qualité-prix.",REVIEW
+C0279,"Le support technique me fait tourner en rond depuis des semaines, je veux partir.",REVIEW
+C0279,"Mes appels sont coupés en permanence, c'est inacceptable.",REVIEW
+C0280,Les engagements de débit ne sont jamais respectés.,COMPLAINT
+C0280,Je regrette vraiment d'avoir choisi cet opérateur.,COMPLAINT
+C0281,Facturation erronée depuis trois mois et personne ne corrige le problème.,COMPLAINT
+C0281,Les engagements de débit ne sont jamais respectés.,REVIEW
+C0282,"Excellente qualité de service, je suis client depuis des années.",REVIEW
+C0283,"Aucun problème depuis un an, je suis pleinement satisfait.",REVIEW
+C0284,"Trois semaines sans connexion, aucune compensation proposée.",SUPPORT_TICKET
+C0284,"Aucun suivi de ma réclamation, je suis extrêmement mécontent.",COMPLAINT
+C0285,Je voudrais connaître les modalités de changement d'option tarifaire.,SUPPORT_TICKET
+C0286,"Très satisfait de mon abonnement, excellent rapport qualité-prix.",REVIEW
+C0286,Rapport qualité-prix très intéressant pour cette offre.,REVIEW
+C0287,Le débit est conforme à ce qui était annoncé.,REVIEW
+C0287,On m'a facturé des options que je n'ai jamais demandées.,SUPPORT_TICKET
+C0288,"Très bon suivi commercial, je renouvelle mon abonnement avec plaisir.",REVIEW
+C0288,Comment activer le contrôle parental sur ma box ?,SUPPORT_TICKET
+C0289,"Le support technique me fait tourner en rond depuis des semaines, je veux partir.",COMPLAINT
+C0289,"Service client réactif et efficace, je recommande vivement.",REVIEW
+C0290,"Excellente qualité de service, je suis client depuis des années.",REVIEW
+C0291,La connexion est rapide et parfaitement stable depuis plusieurs mois.,REVIEW
+C0291,Je souhaite mettre à jour mon adresse de facturation.,REVIEW
+C0291,Je recommande cet opérateur à mon entourage sans hésiter.,REVIEW
+C0291,"Très bon suivi commercial, je renouvelle mon abonnement avec plaisir.",REVIEW
+C0292,J'ai une question sur les frais de résiliation anticipée.,REVIEW
+C0292,La connexion est rapide et parfaitement stable depuis plusieurs mois.,REVIEW
+C0293,"La qualité du réseau se dégrade, je ne recommande pas du tout.",COMPLAINT
+C0293,"Je souhaite résilier, le service ne correspond plus du tout à mes besoins.",SUPPORT_TICKET
+C0294,"Je suis très déçu, la connexion est instable et le service client ne répond jamais.",REVIEW
+C0294,"Prestation très en dessous de mes attentes, je cherche un autre opérateur.",SUPPORT_TICKET
+C0295,La connexion est rapide et parfaitement stable depuis plusieurs mois.,REVIEW
+C0295,Les engagements de débit ne sont jamais respectés.,COMPLAINT
+C0295,"La facturation est claire et sans surprise, c'est appréciable.",REVIEW
+C0295,"Service client réactif et efficace, je recommande vivement.",REVIEW
+C0296,"Service client réactif et efficace, je recommande vivement.",REVIEW
+C0297,Je souhaite mettre à jour mon adresse de facturation.,SUPPORT_TICKET
+C0297,"La qualité du réseau se dégrade, je ne recommande pas du tout.",REVIEW
+C0297,"Le support technique me fait tourner en rond depuis des semaines, je veux partir.",SUPPORT_TICKET
+C0297,"La qualité du réseau se dégrade, je ne recommande pas du tout.",REVIEW
+C0298,Je demande la résiliation immédiate de mon contrat.,COMPLAINT
+C0298,Le service est devenu trop cher pour ce qu'il propose réellement.,REVIEW
+C0298,"Le tarif a augmenté sans aucune justification, je vais résilier mon abonnement.",REVIEW
+C0299,La connexion est rapide et parfaitement stable depuis plusieurs mois.,REVIEW
+C0300,"Excellente qualité de service, je suis client depuis des années.",REVIEW
+C0300,"Installation rapide et technicien très professionnel, merci.",REVIEW
+C0300,J'ai une question sur les frais de résiliation anticipée.,SUPPORT_TICKET
+C0301,Je demande la résiliation immédiate de mon contrat.,SUPPORT_TICKET
+C0301,Le service correspond exactement à mes attentes.,REVIEW
+C0301,"La qualité du réseau se dégrade, je ne recommande pas du tout.",REVIEW
+C0302,Le support a résolu ma question en quelques minutes.,REVIEW
+C0302,"Très bon suivi commercial, je renouvelle mon abonnement avec plaisir.",REVIEW
+C0302,"Excellente qualité de service, je suis client depuis des années.",REVIEW
+C0303,"Installation rapide et technicien très professionnel, merci.",REVIEW
+C0303,Je regrette vraiment d'avoir choisi cet opérateur.,COMPLAINT
+C0303,Les engagements de débit ne sont jamais respectés.,SUPPORT_TICKET
+C0304,"Aucun suivi de ma réclamation, je suis extrêmement mécontent.",SUPPORT_TICKET
+C0304,Je voudrais connaître les modalités de changement d'option tarifaire.,SUPPORT_TICKET
+C0305,"Je souhaite résilier, le service ne correspond plus du tout à mes besoins.",REVIEW
+C0305,On m'a facturé des options que je n'ai jamais demandées.,SUPPORT_TICKET
+C0306,"Je souhaite résilier, le service ne correspond plus du tout à mes besoins.",SUPPORT_TICKET
+C0306,Comment activer le contrôle parental sur ma box ?,SUPPORT_TICKET
+C0307,"La facturation est claire et sans surprise, c'est appréciable.",REVIEW
+C0307,J'ai une question sur les frais de résiliation anticipée.,SUPPORT_TICKET
+C0307,La connexion est rapide et parfaitement stable depuis plusieurs mois.,REVIEW
+C0307,Le débit est conforme à ce qui était annoncé.,REVIEW
+C0309,Je regrette vraiment d'avoir choisi cet opérateur.,SUPPORT_TICKET
+C0309,Je vais changer d'opérateur dès la fin de mon engagement.,SUPPORT_TICKET
+C0309,Comment activer le contrôle parental sur ma box ?,SUPPORT_TICKET
+C0310,"Équipe à l'écoute et vraiment arrangeante, un grand merci.",REVIEW
+C0310,"Assistant technique patient et compétent, problème résolu.",REVIEW
+C0311,Je regrette vraiment d'avoir choisi cet opérateur.,SUPPORT_TICKET
+C0311,"Encore une panne aujourd'hui, c'est la quatrième ce mois-ci.",SUPPORT_TICKET
+C0311,Je voudrais connaître les modalités de changement d'option tarifaire.,SUPPORT_TICKET
+C0312,Le service est devenu trop cher pour ce qu'il propose réellement.,COMPLAINT
+C0312,Facturation erronée depuis trois mois et personne ne corrige le problème.,COMPLAINT
+C0313,Facturation erronée depuis trois mois et personne ne corrige le problème.,REVIEW
+C0313,"Débit très faible le soir, impossible de regarder une vidéo correctement.",REVIEW
+C0314,La connexion est rapide et parfaitement stable depuis plusieurs mois.,REVIEW
+C0314,Je souhaite mettre à jour mon adresse de facturation.,REVIEW
+C0315,"La qualité du réseau se dégrade, je ne recommande pas du tout.",REVIEW
+C0316,"Excellente qualité de service, je suis client depuis des années.",REVIEW
+C0316,Je voudrais connaître les modalités de changement d'option tarifaire.,REVIEW
+C0316,"Équipe à l'écoute et vraiment arrangeante, un grand merci.",REVIEW
+C0316,Le débit est conforme à ce qui était annoncé.,REVIEW
+C0317,Les engagements de débit ne sont jamais respectés.,COMPLAINT
+C0317,"La facturation est claire et sans surprise, c'est appréciable.",REVIEW
+C0318,Comment activer le contrôle parental sur ma box ?,REVIEW
+C0318,"Prestation très en dessous de mes attentes, je cherche un autre opérateur.",COMPLAINT
+C0319,"Mes appels sont coupés en permanence, c'est inacceptable.",REVIEW
+C0320,"Très satisfait de mon abonnement, excellent rapport qualité-prix.",REVIEW
+C0321,"Aucun problème depuis un an, je suis pleinement satisfait.",REVIEW
+C0322,"Très bon suivi commercial, je renouvelle mon abonnement avec plaisir.",REVIEW
+C0322,Je recommande cet opérateur à mon entourage sans hésiter.,REVIEW
+C0322,"Ma facture du mois semble différente de d'habitude, pouvez-vous vérifier ?",SUPPORT_TICKET
+C0323,Comment activer le contrôle parental sur ma box ?,SUPPORT_TICKET
+C0324,"Installation rapide et technicien très professionnel, merci.",REVIEW
+C0324,"Très bon suivi commercial, je renouvelle mon abonnement avec plaisir.",REVIEW
+C0324,"Équipe à l'écoute et vraiment arrangeante, un grand merci.",REVIEW
+C0324,"Très satisfait de mon abonnement, excellent rapport qualité-prix.",REVIEW
+C0325,Les engagements de débit ne sont jamais respectés.,REVIEW
+C0325,Quels sont les délais pour un déménagement de ligne ?,SUPPORT_TICKET
+C0325,Quels sont les délais pour un déménagement de ligne ?,SUPPORT_TICKET
+C0325,Les engagements de débit ne sont jamais respectés.,SUPPORT_TICKET
+C0326,Rapport qualité-prix très intéressant pour cette offre.,REVIEW
+C0327,"La qualité du réseau se dégrade, je ne recommande pas du tout.",COMPLAINT
+C0327,"Trois semaines sans connexion, aucune compensation proposée.",COMPLAINT
+C0327,"La qualité du réseau se dégrade, je ne recommande pas du tout.",COMPLAINT
+C0327,J'ai une question sur les frais de résiliation anticipée.,SUPPORT_TICKET
+C0328,"Je suis très déçu, la connexion est instable et le service client ne répond jamais.",REVIEW
+C0328,Rapport qualité-prix très intéressant pour cette offre.,REVIEW
+C0329,Les engagements de débit ne sont jamais respectés.,COMPLAINT
+C0331,"Excellente qualité de service, je suis client depuis des années.",REVIEW
+C0331,"Très satisfait de mon abonnement, excellent rapport qualité-prix.",REVIEW
+C0331,"Installation rapide et technicien très professionnel, merci.",REVIEW
+C0332,Les engagements de débit ne sont jamais respectés.,COMPLAINT
+C0332,Le support a résolu ma question en quelques minutes.,REVIEW
+C0334,Rapport qualité-prix très intéressant pour cette offre.,REVIEW
+C0334,Le débit est conforme à ce qui était annoncé.,REVIEW
+C0334,Le débit est conforme à ce qui était annoncé.,REVIEW
+C0335,"Débit très faible le soir, impossible de regarder une vidéo correctement.",REVIEW
+C0335,"La qualité du réseau se dégrade, je ne recommande pas du tout.",COMPLAINT
+C0336,Le support a résolu ma question en quelques minutes.,REVIEW
+C0336,Le service correspond exactement à mes attentes.,REVIEW
+C0336,"Très bon suivi commercial, je renouvelle mon abonnement avec plaisir.",REVIEW
+C0336,Rapport qualité-prix très intéressant pour cette offre.,REVIEW
+C0337,"Aucun suivi de ma réclamation, je suis extrêmement mécontent.",SUPPORT_TICKET
+C0337,"Impossible de travailler correctement, les coupures sont quotidiennes.",COMPLAINT
+C0338,Je recommande cet opérateur à mon entourage sans hésiter.,REVIEW
+C0338,"Assistant technique patient et compétent, problème résolu.",REVIEW
+C0338,Le débit est conforme à ce qui était annoncé.,REVIEW
+C0339,"Débit très faible le soir, impossible de regarder une vidéo correctement.",COMPLAINT
+C0339,Je demande la résiliation immédiate de mon contrat.,SUPPORT_TICKET
+C0339,J'ai une question sur les frais de résiliation anticipée.,SUPPORT_TICKET
+C0340,"Installation rapide et technicien très professionnel, merci.",REVIEW
+C0340,Quels sont les délais pour un déménagement de ligne ?,REVIEW
+C0341,Je voudrais connaître les modalités de changement d'option tarifaire.,SUPPORT_TICKET
+C0342,Je souhaite mettre à jour mon adresse de facturation.,REVIEW
+C0342,J'ai une question sur les frais de résiliation anticipée.,REVIEW
+C0343,"Encore une panne aujourd'hui, c'est la quatrième ce mois-ci.",SUPPORT_TICKET
+C0343,On m'a facturé des options que je n'ai jamais demandées.,REVIEW
+C0344,Je souhaite mettre à jour mon adresse de facturation.,SUPPORT_TICKET
+C0344,"Assistant technique patient et compétent, problème résolu.",REVIEW
+C0344,"Service client réactif et efficace, je recommande vivement.",REVIEW
+C0346,Quels sont les délais pour un déménagement de ligne ?,REVIEW
+C0346,Le service correspond exactement à mes attentes.,REVIEW
+C0346,"Encore une panne aujourd'hui, c'est la quatrième ce mois-ci.",SUPPORT_TICKET
+C0347,Rapport qualité-prix très intéressant pour cette offre.,REVIEW
+C0347,"Assistant technique patient et compétent, problème résolu.",REVIEW
+C0348,Le service est devenu trop cher pour ce qu'il propose réellement.,SUPPORT_TICKET
+C0348,"La qualité du réseau se dégrade, je ne recommande pas du tout.",SUPPORT_TICKET
+C0349,"Le support technique me fait tourner en rond depuis des semaines, je veux partir.",SUPPORT_TICKET
+C0350,"Très bon suivi commercial, je renouvelle mon abonnement avec plaisir.",REVIEW
+C0351,"Aucun problème depuis un an, je suis pleinement satisfait.",REVIEW
+C0351,"Ma facture du mois semble différente de d'habitude, pouvez-vous vérifier ?",REVIEW
+C0351,La connexion est rapide et parfaitement stable depuis plusieurs mois.,REVIEW
+C0354,Le service correspond exactement à mes attentes.,REVIEW
+C0354,"Assistant technique patient et compétent, problème résolu.",REVIEW
+C0354,Les engagements de débit ne sont jamais respectés.,SUPPORT_TICKET
+C0355,Je souhaite mettre à jour mon adresse de facturation.,REVIEW
+C0355,Je recommande cet opérateur à mon entourage sans hésiter.,REVIEW
+C0356,"Débit très faible le soir, impossible de regarder une vidéo correctement.",COMPLAINT
+C0356,Le service est devenu trop cher pour ce qu'il propose réellement.,REVIEW
+C0356,On m'a facturé des options que je n'ai jamais demandées.,COMPLAINT
+C0357,Je recommande cet opérateur à mon entourage sans hésiter.,REVIEW
+C0357,"Impossible de travailler correctement, les coupures sont quotidiennes.",COMPLAINT
+C0357,Le service correspond exactement à mes attentes.,REVIEW
+C0357,"Très satisfait de mon abonnement, excellent rapport qualité-prix.",REVIEW
+C0358,Je voudrais connaître les modalités de changement d'option tarifaire.,SUPPORT_TICKET
+C0358,Le support a résolu ma question en quelques minutes.,REVIEW
+C0359,La connexion est rapide et parfaitement stable depuis plusieurs mois.,REVIEW
+C0359,"Service client réactif et efficace, je recommande vivement.",REVIEW
+C0359,Le débit est conforme à ce qui était annoncé.,REVIEW
+C0359,Facturation erronée depuis trois mois et personne ne corrige le problème.,COMPLAINT
+C0360,Le support a résolu ma question en quelques minutes.,REVIEW
+C0360,Le débit est conforme à ce qui était annoncé.,REVIEW
+C0360,"Ma facture du mois semble différente de d'habitude, pouvez-vous vérifier ?",REVIEW
+C0362,Le service correspond exactement à mes attentes.,REVIEW
+C0363,"La qualité du réseau se dégrade, je ne recommande pas du tout.",REVIEW
+C0363,Je regrette vraiment d'avoir choisi cet opérateur.,SUPPORT_TICKET
+C0363,"Je souhaite résilier, le service ne correspond plus du tout à mes besoins.",SUPPORT_TICKET
+C0364,"Ma facture du mois semble différente de d'habitude, pouvez-vous vérifier ?",SUPPORT_TICKET
+C0364,"Équipe à l'écoute et vraiment arrangeante, un grand merci.",REVIEW
+C0364,"Très satisfait de mon abonnement, excellent rapport qualité-prix.",REVIEW
+C0365,"Prestation très en dessous de mes attentes, je cherche un autre opérateur.",COMPLAINT
+C0365,"Encore une panne aujourd'hui, c'est la quatrième ce mois-ci.",COMPLAINT
+C0366,"Aucun problème depuis un an, je suis pleinement satisfait.",REVIEW
+C0366,"Prestation très en dessous de mes attentes, je cherche un autre opérateur.",COMPLAINT
+C0366,"Débit très faible le soir, impossible de regarder une vidéo correctement.",SUPPORT_TICKET
+C0367,"Le conseiller a raccroché au nez, je suis furieux.",REVIEW
+C0367,Le service est devenu trop cher pour ce qu'il propose réellement.,COMPLAINT
+C0368,Rapport qualité-prix très intéressant pour cette offre.,REVIEW
+C0369,"Très bon suivi commercial, je renouvelle mon abonnement avec plaisir.",REVIEW
+C0369,"La facturation est claire et sans surprise, c'est appréciable.",REVIEW
+C0369,Comment activer le contrôle parental sur ma box ?,SUPPORT_TICKET
+C0370,"Le conseiller a raccroché au nez, je suis furieux.",SUPPORT_TICKET
+C0370,Je souhaite mettre à jour mon adresse de facturation.,REVIEW
+C0370,Quels sont les délais pour un déménagement de ligne ?,SUPPORT_TICKET
+C0371,Le service correspond exactement à mes attentes.,REVIEW
+C0371,"Assistant technique patient et compétent, problème résolu.",REVIEW
+C0372,"Je souhaite résilier, le service ne correspond plus du tout à mes besoins.",COMPLAINT
+C0372,"Aucun problème depuis un an, je suis pleinement satisfait.",REVIEW
+C0373,Je demande la résiliation immédiate de mon contrat.,REVIEW
+C0373,"Impossible de travailler correctement, les coupures sont quotidiennes.",COMPLAINT
+C0374,"Je souhaite résilier, le service ne correspond plus du tout à mes besoins.",REVIEW
+C0374,"Prestation très en dessous de mes attentes, je cherche un autre opérateur.",SUPPORT_TICKET
+C0374,"Le support technique me fait tourner en rond depuis des semaines, je veux partir.",REVIEW
+C0375,"Je suis très déçu, la connexion est instable et le service client ne répond jamais.",SUPPORT_TICKET
+C0376,"La qualité du réseau se dégrade, je ne recommande pas du tout.",COMPLAINT
+C0376,Le service est devenu trop cher pour ce qu'il propose réellement.,REVIEW
+C0377,"Impossible de travailler correctement, les coupures sont quotidiennes.",SUPPORT_TICKET
+C0377,Je regrette vraiment d'avoir choisi cet opérateur.,SUPPORT_TICKET
+C0378,Je souhaite mettre à jour mon adresse de facturation.,SUPPORT_TICKET
+C0378,"Mes appels sont coupés en permanence, c'est inacceptable.",REVIEW
+C0379,"Service client réactif et efficace, je recommande vivement.",REVIEW
+C0379,Je souhaite mettre à jour mon adresse de facturation.,SUPPORT_TICKET
+C0379,"Mes appels sont coupés en permanence, c'est inacceptable.",COMPLAINT
+C0380,"La qualité du réseau se dégrade, je ne recommande pas du tout.",SUPPORT_TICKET
+C0380,Les engagements de débit ne sont jamais respectés.,COMPLAINT
+C0381,Rapport qualité-prix très intéressant pour cette offre.,REVIEW
+C0382,"Trois semaines sans connexion, aucune compensation proposée.",REVIEW
+C0382,Le service est devenu trop cher pour ce qu'il propose réellement.,COMPLAINT
+C0383,Je voudrais connaître les modalités de changement d'option tarifaire.,SUPPORT_TICKET
+C0383,"Je suis très déçu, la connexion est instable et le service client ne répond jamais.",COMPLAINT
+C0383,"Mes appels sont coupés en permanence, c'est inacceptable.",SUPPORT_TICKET
+C0384,Le support a résolu ma question en quelques minutes.,REVIEW
+C0384,"Équipe à l'écoute et vraiment arrangeante, un grand merci.",REVIEW
+C0385,"Le tarif a augmenté sans aucune justification, je vais résilier mon abonnement.",REVIEW
+C0385,"Trois semaines sans connexion, aucune compensation proposée.",REVIEW
+C0385,Je voudrais connaître les modalités de changement d'option tarifaire.,SUPPORT_TICKET
+C0386,Je voudrais connaître les modalités de changement d'option tarifaire.,SUPPORT_TICKET
+C0386,Rapport qualité-prix très intéressant pour cette offre.,REVIEW
+C0386,La connexion est rapide et parfaitement stable depuis plusieurs mois.,REVIEW
+C0387,J'ai une question sur les frais de résiliation anticipée.,REVIEW
+C0387,La connexion est rapide et parfaitement stable depuis plusieurs mois.,REVIEW
+C0387,"Assistant technique patient et compétent, problème résolu.",REVIEW
+C0387,Quels sont les délais pour un déménagement de ligne ?,SUPPORT_TICKET
+C0388,Comment activer le contrôle parental sur ma box ?,SUPPORT_TICKET
+C0388,"Aucun problème depuis un an, je suis pleinement satisfait.",REVIEW
+C0388,Le support a résolu ma question en quelques minutes.,REVIEW
+C0388,"La facturation est claire et sans surprise, c'est appréciable.",REVIEW
+C0389,"Très satisfait de mon abonnement, excellent rapport qualité-prix.",REVIEW
+C0389,Quels sont les délais pour un déménagement de ligne ?,REVIEW
+C0389,Le support a résolu ma question en quelques minutes.,REVIEW
+C0390,Je souhaite mettre à jour mon adresse de facturation.,SUPPORT_TICKET
+C0390,"Impossible de travailler correctement, les coupures sont quotidiennes.",SUPPORT_TICKET
+C0390,Les engagements de débit ne sont jamais respectés.,REVIEW
+C0391,"La qualité du réseau se dégrade, je ne recommande pas du tout.",SUPPORT_TICKET
+C0391,"Aucun problème depuis un an, je suis pleinement satisfait.",REVIEW
+C0392,Je vais changer d'opérateur dès la fin de mon engagement.,SUPPORT_TICKET
+C0392,"Ma facture du mois semble différente de d'habitude, pouvez-vous vérifier ?",SUPPORT_TICKET
+C0392,"Prestation très en dessous de mes attentes, je cherche un autre opérateur.",SUPPORT_TICKET
+C0393,"Le tarif a augmenté sans aucune justification, je vais résilier mon abonnement.",COMPLAINT
+C0394,Le service est devenu trop cher pour ce qu'il propose réellement.,COMPLAINT
+C0394,"La qualité du réseau se dégrade, je ne recommande pas du tout.",COMPLAINT
+C0395,Quels sont les délais pour un déménagement de ligne ?,REVIEW
+C0395,Comment activer le contrôle parental sur ma box ?,REVIEW
+C0395,Rapport qualité-prix très intéressant pour cette offre.,REVIEW
+C0396,"Ma facture du mois semble différente de d'habitude, pouvez-vous vérifier ?",SUPPORT_TICKET
+C0396,Je souhaite mettre à jour mon adresse de facturation.,SUPPORT_TICKET
+C0397,Quels sont les délais pour un déménagement de ligne ?,SUPPORT_TICKET
+C0397,Le service est devenu trop cher pour ce qu'il propose réellement.,COMPLAINT
+C0397,"Mes appels sont coupés en permanence, c'est inacceptable.",COMPLAINT
+C0397,Les engagements de débit ne sont jamais respectés.,SUPPORT_TICKET
+C0398,La connexion est rapide et parfaitement stable depuis plusieurs mois.,REVIEW
+C0399,"Trois semaines sans connexion, aucune compensation proposée.",COMPLAINT
+C0399,"Le conseiller a raccroché au nez, je suis furieux.",SUPPORT_TICKET
+C0399,Je vais changer d'opérateur dès la fin de mon engagement.,REVIEW
+C0400,Je vais changer d'opérateur dès la fin de mon engagement.,REVIEW
+C0400,Le service est devenu trop cher pour ce qu'il propose réellement.,SUPPORT_TICKET
+C0401,Le débit est conforme à ce qui était annoncé.,REVIEW
+C0401,La connexion est rapide et parfaitement stable depuis plusieurs mois.,REVIEW
+C0402,"Assistant technique patient et compétent, problème résolu.",REVIEW
+C0402,"Aucun problème depuis un an, je suis pleinement satisfait.",REVIEW
+C0403,On m'a facturé des options que je n'ai jamais demandées.,SUPPORT_TICKET
+C0404,"Impossible de travailler correctement, les coupures sont quotidiennes.",SUPPORT_TICKET
+C0404,"Encore une panne aujourd'hui, c'est la quatrième ce mois-ci.",COMPLAINT
+C0405,"Service client réactif et efficace, je recommande vivement.",REVIEW
+C0405,"Installation rapide et technicien très professionnel, merci.",REVIEW
+C0406,"Installation rapide et technicien très professionnel, merci.",REVIEW
+C0407,"Très bon suivi commercial, je renouvelle mon abonnement avec plaisir.",REVIEW
+C0407,La connexion est rapide et parfaitement stable depuis plusieurs mois.,REVIEW
+C0407,Rapport qualité-prix très intéressant pour cette offre.,REVIEW
+C0408,"Installation rapide et technicien très professionnel, merci.",REVIEW
+C0408,"Installation rapide et technicien très professionnel, merci.",REVIEW
+C0408,"Aucun problème depuis un an, je suis pleinement satisfait.",REVIEW
+C0409,"Je suis très déçu, la connexion est instable et le service client ne répond jamais.",COMPLAINT
+C0409,Je regrette vraiment d'avoir choisi cet opérateur.,REVIEW
+C0409,"Encore une panne aujourd'hui, c'est la quatrième ce mois-ci.",COMPLAINT
+C0410,"Très satisfait de mon abonnement, excellent rapport qualité-prix.",REVIEW
+C0410,Le débit est conforme à ce qui était annoncé.,REVIEW
+C0411,Le débit est conforme à ce qui était annoncé.,REVIEW
+C0412,"Aucun problème depuis un an, je suis pleinement satisfait.",REVIEW
+C0412,"Ma facture du mois semble différente de d'habitude, pouvez-vous vérifier ?",SUPPORT_TICKET
+C0413,Le service correspond exactement à mes attentes.,REVIEW
+C0413,"Encore une panne aujourd'hui, c'est la quatrième ce mois-ci.",REVIEW
+C0414,Quels sont les délais pour un déménagement de ligne ?,SUPPORT_TICKET
+C0415,"Encore une panne aujourd'hui, c'est la quatrième ce mois-ci.",SUPPORT_TICKET
+C0415,"Le support technique me fait tourner en rond depuis des semaines, je veux partir.",COMPLAINT
+C0415,"La qualité du réseau se dégrade, je ne recommande pas du tout.",REVIEW
+C0416,"Débit très faible le soir, impossible de regarder une vidéo correctement.",REVIEW
+C0416,On m'a facturé des options que je n'ai jamais demandées.,REVIEW
+C0417,Comment activer le contrôle parental sur ma box ?,SUPPORT_TICKET
+C0417,Je demande la résiliation immédiate de mon contrat.,SUPPORT_TICKET
+C0418,Quels sont les délais pour un déménagement de ligne ?,SUPPORT_TICKET
+C0418,On m'a facturé des options que je n'ai jamais demandées.,SUPPORT_TICKET
+C0418,"Je suis très déçu, la connexion est instable et le service client ne répond jamais.",COMPLAINT
+C0419,J'ai une question sur les frais de résiliation anticipée.,SUPPORT_TICKET
+C0419,"Service client réactif et efficace, je recommande vivement.",REVIEW
+C0419,"Excellente qualité de service, je suis client depuis des années.",REVIEW
+C0419,"Très bon suivi commercial, je renouvelle mon abonnement avec plaisir.",REVIEW
+C0420,"Ma facture du mois semble différente de d'habitude, pouvez-vous vérifier ?",REVIEW
+C0420,"Aucun problème depuis un an, je suis pleinement satisfait.",REVIEW
+C0421,"Assistant technique patient et compétent, problème résolu.",REVIEW
+C0421,Quels sont les délais pour un déménagement de ligne ?,SUPPORT_TICKET
+C0421,Je recommande cet opérateur à mon entourage sans hésiter.,REVIEW
+C0422,Les engagements de débit ne sont jamais respectés.,REVIEW
+C0423,"Installation rapide et technicien très professionnel, merci.",REVIEW
+C0423,"Équipe à l'écoute et vraiment arrangeante, un grand merci.",REVIEW
+C0423,Rapport qualité-prix très intéressant pour cette offre.,REVIEW
+C0423,"Très bon suivi commercial, je renouvelle mon abonnement avec plaisir.",REVIEW
+C0424,Je vais changer d'opérateur dès la fin de mon engagement.,REVIEW
+C0424,"Je suis très déçu, la connexion est instable et le service client ne répond jamais.",REVIEW
+C0424,"Très satisfait de mon abonnement, excellent rapport qualité-prix.",REVIEW
+C0425,"Aucun problème depuis un an, je suis pleinement satisfait.",REVIEW
+C0425,Je recommande cet opérateur à mon entourage sans hésiter.,REVIEW
+C0426,La connexion est rapide et parfaitement stable depuis plusieurs mois.,REVIEW
+C0427,"Service client réactif et efficace, je recommande vivement.",REVIEW
+C0427,Rapport qualité-prix très intéressant pour cette offre.,REVIEW
+C0427,"Service client réactif et efficace, je recommande vivement.",REVIEW
+C0428,Je vais changer d'opérateur dès la fin de mon engagement.,SUPPORT_TICKET
+C0428,Je voudrais connaître les modalités de changement d'option tarifaire.,SUPPORT_TICKET
+C0429,"Aucun problème depuis un an, je suis pleinement satisfait.",REVIEW
+C0430,"Débit très faible le soir, impossible de regarder une vidéo correctement.",COMPLAINT
+C0430,"Excellente qualité de service, je suis client depuis des années.",REVIEW
+C0430,"Prestation très en dessous de mes attentes, je cherche un autre opérateur.",REVIEW
+C0431,"Installation rapide et technicien très professionnel, merci.",REVIEW
+C0431,"Assistant technique patient et compétent, problème résolu.",REVIEW
+C0432,J'ai une question sur les frais de résiliation anticipée.,REVIEW
+C0433,"Impossible de travailler correctement, les coupures sont quotidiennes.",SUPPORT_TICKET
+C0433,Quels sont les délais pour un déménagement de ligne ?,REVIEW
+C0434,"Assistant technique patient et compétent, problème résolu.",REVIEW
+C0434,Le service correspond exactement à mes attentes.,REVIEW
+C0435,Comment activer le contrôle parental sur ma box ?,SUPPORT_TICKET
+C0436,"Aucun problème depuis un an, je suis pleinement satisfait.",REVIEW
+C0436,Le service correspond exactement à mes attentes.,REVIEW
+C0437,"Très satisfait de mon abonnement, excellent rapport qualité-prix.",REVIEW
+C0437,"Assistant technique patient et compétent, problème résolu.",REVIEW
+C0437,Je voudrais connaître les modalités de changement d'option tarifaire.,SUPPORT_TICKET
+C0437,"Excellente qualité de service, je suis client depuis des années.",REVIEW
+C0438,J'ai une question sur les frais de résiliation anticipée.,REVIEW
+C0438,"Très bon suivi commercial, je renouvelle mon abonnement avec plaisir.",REVIEW
+C0439,Le débit est conforme à ce qui était annoncé.,REVIEW
+C0439,"Débit très faible le soir, impossible de regarder une vidéo correctement.",COMPLAINT
+C0440,"La facturation est claire et sans surprise, c'est appréciable.",REVIEW
+C0440,"Assistant technique patient et compétent, problème résolu.",REVIEW
+C0440,"Installation rapide et technicien très professionnel, merci.",REVIEW
+C0440,Le support a résolu ma question en quelques minutes.,REVIEW
+C0441,Les engagements de débit ne sont jamais respectés.,REVIEW
+C0441,Le service est devenu trop cher pour ce qu'il propose réellement.,COMPLAINT
+C0442,"La facturation est claire et sans surprise, c'est appréciable.",REVIEW
+C0442,Quels sont les délais pour un déménagement de ligne ?,REVIEW
+C0443,"Aucun problème depuis un an, je suis pleinement satisfait.",REVIEW
+C0443,J'ai une question sur les frais de résiliation anticipée.,SUPPORT_TICKET
+C0443,La connexion est rapide et parfaitement stable depuis plusieurs mois.,REVIEW
+C0444,"Excellente qualité de service, je suis client depuis des années.",REVIEW
+C0444,"Service client réactif et efficace, je recommande vivement.",REVIEW
+C0444,Le service correspond exactement à mes attentes.,REVIEW
+C0445,Je voudrais connaître les modalités de changement d'option tarifaire.,SUPPORT_TICKET
+C0445,"Équipe à l'écoute et vraiment arrangeante, un grand merci.",REVIEW
+C0446,"Installation rapide et technicien très professionnel, merci.",REVIEW
+C0446,J'ai une question sur les frais de résiliation anticipée.,SUPPORT_TICKET
+C0446,"Aucun problème depuis un an, je suis pleinement satisfait.",REVIEW
+C0447,Je souhaite mettre à jour mon adresse de facturation.,SUPPORT_TICKET
+C0447,"Service client réactif et efficace, je recommande vivement.",REVIEW
+C0447,"Assistant technique patient et compétent, problème résolu.",REVIEW
+C0448,"Installation rapide et technicien très professionnel, merci.",REVIEW
+C0449,"Équipe à l'écoute et vraiment arrangeante, un grand merci.",REVIEW
+C0450,La connexion est rapide et parfaitement stable depuis plusieurs mois.,REVIEW
+C0450,Le débit est conforme à ce qui était annoncé.,REVIEW
+C0451,Quels sont les délais pour un déménagement de ligne ?,REVIEW
+C0451,J'ai une question sur les frais de résiliation anticipée.,REVIEW
+C0451,Quels sont les délais pour un déménagement de ligne ?,SUPPORT_TICKET
+C0451,Je recommande cet opérateur à mon entourage sans hésiter.,REVIEW
+C0452,"Encore une panne aujourd'hui, c'est la quatrième ce mois-ci.",COMPLAINT
+C0452,"Débit très faible le soir, impossible de regarder une vidéo correctement.",COMPLAINT
+C0453,"Impossible de travailler correctement, les coupures sont quotidiennes.",SUPPORT_TICKET
+C0453,On m'a facturé des options que je n'ai jamais demandées.,REVIEW
+C0454,Je souhaite mettre à jour mon adresse de facturation.,REVIEW
+C0454,"Ma facture du mois semble différente de d'habitude, pouvez-vous vérifier ?",SUPPORT_TICKET
+C0455,"Très bon suivi commercial, je renouvelle mon abonnement avec plaisir.",REVIEW
+C0457,Je regrette vraiment d'avoir choisi cet opérateur.,REVIEW
+C0459,"Trois semaines sans connexion, aucune compensation proposée.",SUPPORT_TICKET
+C0459,"Très satisfait de mon abonnement, excellent rapport qualité-prix.",REVIEW
+C0459,Rapport qualité-prix très intéressant pour cette offre.,REVIEW
+C0459,"Ma facture du mois semble différente de d'habitude, pouvez-vous vérifier ?",REVIEW
+C0460,"Équipe à l'écoute et vraiment arrangeante, un grand merci.",REVIEW
+C0460,Je recommande cet opérateur à mon entourage sans hésiter.,REVIEW
+C0460,Je recommande cet opérateur à mon entourage sans hésiter.,REVIEW
+C0460,Le support a résolu ma question en quelques minutes.,REVIEW
+C0461,"Ma facture du mois semble différente de d'habitude, pouvez-vous vérifier ?",SUPPORT_TICKET
+C0461,"Aucun suivi de ma réclamation, je suis extrêmement mécontent.",REVIEW
+C0462,Je souhaite mettre à jour mon adresse de facturation.,SUPPORT_TICKET
+C0463,Je recommande cet opérateur à mon entourage sans hésiter.,REVIEW
+C0463,"Excellente qualité de service, je suis client depuis des années.",REVIEW
+C0464,Quels sont les délais pour un déménagement de ligne ?,REVIEW
+C0464,Le support a résolu ma question en quelques minutes.,REVIEW
+C0464,Le service correspond exactement à mes attentes.,REVIEW
+C0464,Le service correspond exactement à mes attentes.,REVIEW
+C0465,"Je suis très déçu, la connexion est instable et le service client ne répond jamais.",SUPPORT_TICKET
+C0465,"Impossible de travailler correctement, les coupures sont quotidiennes.",SUPPORT_TICKET
+C0465,"Le conseiller a raccroché au nez, je suis furieux.",REVIEW
+C0466,"La facturation est claire et sans surprise, c'est appréciable.",REVIEW
+C0466,"Ma facture du mois semble différente de d'habitude, pouvez-vous vérifier ?",SUPPORT_TICKET
+C0466,"Je souhaite résilier, le service ne correspond plus du tout à mes besoins.",SUPPORT_TICKET
+C0467,Je souhaite mettre à jour mon adresse de facturation.,SUPPORT_TICKET
+C0467,"Aucun problème depuis un an, je suis pleinement satisfait.",REVIEW
+C0467,Rapport qualité-prix très intéressant pour cette offre.,REVIEW
+C0468,Le support a résolu ma question en quelques minutes.,REVIEW
+C0468,Rapport qualité-prix très intéressant pour cette offre.,REVIEW
+C0468,"Très satisfait de mon abonnement, excellent rapport qualité-prix.",REVIEW
+C0469,"Très bon suivi commercial, je renouvelle mon abonnement avec plaisir.",REVIEW
+C0470,"Débit très faible le soir, impossible de regarder une vidéo correctement.",COMPLAINT
+C0470,"Le conseiller a raccroché au nez, je suis furieux.",REVIEW
+C0471,"Je souhaite résilier, le service ne correspond plus du tout à mes besoins.",REVIEW
+C0471,"Ma facture du mois semble différente de d'habitude, pouvez-vous vérifier ?",SUPPORT_TICKET
+C0472,"Impossible de travailler correctement, les coupures sont quotidiennes.",COMPLAINT
+C0473,"Je suis très déçu, la connexion est instable et le service client ne répond jamais.",REVIEW
+C0473,Quels sont les délais pour un déménagement de ligne ?,SUPPORT_TICKET
+C0474,"Je souhaite résilier, le service ne correspond plus du tout à mes besoins.",SUPPORT_TICKET
+C0474,Je demande la résiliation immédiate de mon contrat.,REVIEW
+C0475,Rapport qualité-prix très intéressant pour cette offre.,REVIEW
+C0476,Le service correspond exactement à mes attentes.,REVIEW
+C0476,"Ma facture du mois semble différente de d'habitude, pouvez-vous vérifier ?",SUPPORT_TICKET
+C0477,Facturation erronée depuis trois mois et personne ne corrige le problème.,SUPPORT_TICKET
+C0477,Je demande la résiliation immédiate de mon contrat.,REVIEW
+C0478,"Service client réactif et efficace, je recommande vivement.",REVIEW
+C0479,"Encore une panne aujourd'hui, c'est la quatrième ce mois-ci.",REVIEW
+C0479,"Aucun problème depuis un an, je suis pleinement satisfait.",REVIEW
+C0480,Rapport qualité-prix très intéressant pour cette offre.,REVIEW
+C0480,Comment activer le contrôle parental sur ma box ?,SUPPORT_TICKET
+C0481,Je demande la résiliation immédiate de mon contrat.,SUPPORT_TICKET
+C0481,Le service est devenu trop cher pour ce qu'il propose réellement.,SUPPORT_TICKET
+C0483,Le débit est conforme à ce qui était annoncé.,REVIEW
+C0483,Comment activer le contrôle parental sur ma box ?,SUPPORT_TICKET
+C0483,"Très bon suivi commercial, je renouvelle mon abonnement avec plaisir.",REVIEW
+C0484,"La facturation est claire et sans surprise, c'est appréciable.",REVIEW
+C0485,"La qualité du réseau se dégrade, je ne recommande pas du tout.",SUPPORT_TICKET
+C0485,Je voudrais connaître les modalités de changement d'option tarifaire.,SUPPORT_TICKET
+C0486,Le service correspond exactement à mes attentes.,REVIEW
+C0487,"Le tarif a augmenté sans aucune justification, je vais résilier mon abonnement.",REVIEW
+C0487,"Très bon suivi commercial, je renouvelle mon abonnement avec plaisir.",REVIEW
+C0487,Je regrette vraiment d'avoir choisi cet opérateur.,COMPLAINT
+C0487,Je souhaite mettre à jour mon adresse de facturation.,SUPPORT_TICKET
+C0488,"Service client réactif et efficace, je recommande vivement.",REVIEW
+C0488,Le débit est conforme à ce qui était annoncé.,REVIEW
+C0488,Je recommande cet opérateur à mon entourage sans hésiter.,REVIEW
+C0488,Le débit est conforme à ce qui était annoncé.,REVIEW
+C0489,"Ma facture du mois semble différente de d'habitude, pouvez-vous vérifier ?",SUPPORT_TICKET
+C0490,"Prestation très en dessous de mes attentes, je cherche un autre opérateur.",SUPPORT_TICKET
+C0490,Le service est devenu trop cher pour ce qu'il propose réellement.,SUPPORT_TICKET
+C0490,"Je suis très déçu, la connexion est instable et le service client ne répond jamais.",SUPPORT_TICKET
+C0490,Le service est devenu trop cher pour ce qu'il propose réellement.,REVIEW
+C0491,"Très bon suivi commercial, je renouvelle mon abonnement avec plaisir.",REVIEW
+C0491,La connexion est rapide et parfaitement stable depuis plusieurs mois.,REVIEW
+C0491,"Assistant technique patient et compétent, problème résolu.",REVIEW
+C0492,Comment activer le contrôle parental sur ma box ?,SUPPORT_TICKET
+C0492,"Mes appels sont coupés en permanence, c'est inacceptable.",COMPLAINT
+C0493,"Je suis très déçu, la connexion est instable et le service client ne répond jamais.",COMPLAINT
+C0493,"Débit très faible le soir, impossible de regarder une vidéo correctement.",SUPPORT_TICKET
+C0495,"Ma facture du mois semble différente de d'habitude, pouvez-vous vérifier ?",SUPPORT_TICKET
+C0495,Je voudrais connaître les modalités de changement d'option tarifaire.,SUPPORT_TICKET
+C0495,"Trois semaines sans connexion, aucune compensation proposée.",COMPLAINT
+C0496,Le service correspond exactement à mes attentes.,REVIEW
+C0496,"Installation rapide et technicien très professionnel, merci.",REVIEW
+C0497,"Très bon suivi commercial, je renouvelle mon abonnement avec plaisir.",REVIEW
+C0497,La connexion est rapide et parfaitement stable depuis plusieurs mois.,REVIEW
+C0497,La connexion est rapide et parfaitement stable depuis plusieurs mois.,REVIEW
+C0497,"Équipe à l'écoute et vraiment arrangeante, un grand merci.",REVIEW
+C0498,Rapport qualité-prix très intéressant pour cette offre.,REVIEW
+C0499,"Ma facture du mois semble différente de d'habitude, pouvez-vous vérifier ?",SUPPORT_TICKET
+C0500,Je vais changer d'opérateur dès la fin de mon engagement.,SUPPORT_TICKET
+C0500,"Encore une panne aujourd'hui, c'est la quatrième ce mois-ci.",SUPPORT_TICKET
+C0501,"Débit très faible le soir, impossible de regarder une vidéo correctement.",SUPPORT_TICKET
+C0501,Je vais changer d'opérateur dès la fin de mon engagement.,REVIEW
+C0501,Je regrette vraiment d'avoir choisi cet opérateur.,REVIEW
+C0502,"Très satisfait de mon abonnement, excellent rapport qualité-prix.",REVIEW
+C0502,Quels sont les délais pour un déménagement de ligne ?,SUPPORT_TICKET
+C0503,La connexion est rapide et parfaitement stable depuis plusieurs mois.,REVIEW
+C0504,"Ma facture du mois semble différente de d'habitude, pouvez-vous vérifier ?",SUPPORT_TICKET
+C0504,"Encore une panne aujourd'hui, c'est la quatrième ce mois-ci.",SUPPORT_TICKET
+C0505,Je voudrais connaître les modalités de changement d'option tarifaire.,SUPPORT_TICKET
+C0505,"Service client réactif et efficace, je recommande vivement.",REVIEW
+C0506,"Aucun problème depuis un an, je suis pleinement satisfait.",REVIEW
+C0507,"Aucun problème depuis un an, je suis pleinement satisfait.",REVIEW
+C0507,Je souhaite mettre à jour mon adresse de facturation.,REVIEW
+C0507,"Très bon suivi commercial, je renouvelle mon abonnement avec plaisir.",REVIEW
+C0508,"Installation rapide et technicien très professionnel, merci.",REVIEW
+C0508,Je recommande cet opérateur à mon entourage sans hésiter.,REVIEW
+C0509,"Aucun suivi de ma réclamation, je suis extrêmement mécontent.",COMPLAINT
+C0509,Je vais changer d'opérateur dès la fin de mon engagement.,COMPLAINT
+C0510,Comment activer le contrôle parental sur ma box ?,REVIEW
+C0510,Quels sont les délais pour un déménagement de ligne ?,SUPPORT_TICKET
+C0510,Comment activer le contrôle parental sur ma box ?,REVIEW
+C0510,J'ai une question sur les frais de résiliation anticipée.,SUPPORT_TICKET
+C0511,"Excellente qualité de service, je suis client depuis des années.",REVIEW
+C0511,Comment activer le contrôle parental sur ma box ?,REVIEW
+C0511,"Excellente qualité de service, je suis client depuis des années.",REVIEW
+C0512,"Très satisfait de mon abonnement, excellent rapport qualité-prix.",REVIEW
+C0512,"Trois semaines sans connexion, aucune compensation proposée.",COMPLAINT
+C0513,"La facturation est claire et sans surprise, c'est appréciable.",REVIEW
+C0513,"Aucun problème depuis un an, je suis pleinement satisfait.",REVIEW
+C0514,"Débit très faible le soir, impossible de regarder une vidéo correctement.",REVIEW
+C0515,Le service correspond exactement à mes attentes.,REVIEW
+C0516,On m'a facturé des options que je n'ai jamais demandées.,SUPPORT_TICKET
+C0516,Quels sont les délais pour un déménagement de ligne ?,SUPPORT_TICKET
+C0517,Je recommande cet opérateur à mon entourage sans hésiter.,REVIEW
+C0517,"Aucun problème depuis un an, je suis pleinement satisfait.",REVIEW
+C0518,"Service client réactif et efficace, je recommande vivement.",REVIEW
+C0518,Le débit est conforme à ce qui était annoncé.,REVIEW
+C0518,Le support a résolu ma question en quelques minutes.,REVIEW
+C0519,"Ma facture du mois semble différente de d'habitude, pouvez-vous vérifier ?",REVIEW
+C0519,La connexion est rapide et parfaitement stable depuis plusieurs mois.,REVIEW
+C0520,Le support a résolu ma question en quelques minutes.,REVIEW
+C0521,On m'a facturé des options que je n'ai jamais demandées.,REVIEW
+C0521,"Le conseiller a raccroché au nez, je suis furieux.",COMPLAINT
+C0521,"Je souhaite résilier, le service ne correspond plus du tout à mes besoins.",COMPLAINT
+C0521,J'ai une question sur les frais de résiliation anticipée.,SUPPORT_TICKET
+C0523,Je demande la résiliation immédiate de mon contrat.,REVIEW
+C0523,"Le tarif a augmenté sans aucune justification, je vais résilier mon abonnement.",SUPPORT_TICKET
+C0524,"Excellente qualité de service, je suis client depuis des années.",REVIEW
+C0524,On m'a facturé des options que je n'ai jamais demandées.,COMPLAINT
+C0524,Rapport qualité-prix très intéressant pour cette offre.,REVIEW
+C0525,"Le tarif a augmenté sans aucune justification, je vais résilier mon abonnement.",SUPPORT_TICKET
+C0525,"Impossible de travailler correctement, les coupures sont quotidiennes.",COMPLAINT
+C0525,"Impossible de travailler correctement, les coupures sont quotidiennes.",SUPPORT_TICKET
+C0526,Les engagements de débit ne sont jamais respectés.,REVIEW
+C0527,La connexion est rapide et parfaitement stable depuis plusieurs mois.,REVIEW
+C0527,"Assistant technique patient et compétent, problème résolu.",REVIEW
+C0527,"Service client réactif et efficace, je recommande vivement.",REVIEW
+C0528,Comment activer le contrôle parental sur ma box ?,REVIEW
+C0529,"Aucun problème depuis un an, je suis pleinement satisfait.",REVIEW
+C0529,"Très satisfait de mon abonnement, excellent rapport qualité-prix.",REVIEW
+C0529,"Aucun problème depuis un an, je suis pleinement satisfait.",REVIEW
+C0530,Je voudrais connaître les modalités de changement d'option tarifaire.,SUPPORT_TICKET
+C0530,"Prestation très en dessous de mes attentes, je cherche un autre opérateur.",REVIEW
+C0530,Je demande la résiliation immédiate de mon contrat.,SUPPORT_TICKET
+C0530,"Prestation très en dessous de mes attentes, je cherche un autre opérateur.",REVIEW
+C0531,"Excellente qualité de service, je suis client depuis des années.",REVIEW
+C0531,"La facturation est claire et sans surprise, c'est appréciable.",REVIEW
+C0531,Facturation erronée depuis trois mois et personne ne corrige le problème.,COMPLAINT
+C0532,Le service correspond exactement à mes attentes.,REVIEW
+C0532,Les engagements de débit ne sont jamais respectés.,SUPPORT_TICKET
+C0532,"Mes appels sont coupés en permanence, c'est inacceptable.",SUPPORT_TICKET
+C0532,Je demande la résiliation immédiate de mon contrat.,COMPLAINT
+C0533,Je demande la résiliation immédiate de mon contrat.,REVIEW
+C0533,"Prestation très en dessous de mes attentes, je cherche un autre opérateur.",SUPPORT_TICKET
+C0534,"Installation rapide et technicien très professionnel, merci.",REVIEW
+C0535,"Encore une panne aujourd'hui, c'est la quatrième ce mois-ci.",SUPPORT_TICKET
+C0535,La connexion est rapide et parfaitement stable depuis plusieurs mois.,REVIEW
+C0535,Le débit est conforme à ce qui était annoncé.,REVIEW
+C0536,Comment activer le contrôle parental sur ma box ?,SUPPORT_TICKET
+C0536,"Débit très faible le soir, impossible de regarder une vidéo correctement.",SUPPORT_TICKET
+C0536,Je vais changer d'opérateur dès la fin de mon engagement.,SUPPORT_TICKET
+C0537,"Mes appels sont coupés en permanence, c'est inacceptable.",COMPLAINT
+C0537,"Le support technique me fait tourner en rond depuis des semaines, je veux partir.",SUPPORT_TICKET
+C0538,J'ai une question sur les frais de résiliation anticipée.,SUPPORT_TICKET
+C0539,Comment activer le contrôle parental sur ma box ?,REVIEW
+C0539,"Très bon suivi commercial, je renouvelle mon abonnement avec plaisir.",REVIEW
+C0540,Les engagements de débit ne sont jamais respectés.,SUPPORT_TICKET
+C0540,"La facturation est claire et sans surprise, c'est appréciable.",REVIEW
+C0541,Le débit est conforme à ce qui était annoncé.,REVIEW
+C0543,"Débit très faible le soir, impossible de regarder une vidéo correctement.",SUPPORT_TICKET
+C0543,"Excellente qualité de service, je suis client depuis des années.",REVIEW
+C0544,Je souhaite mettre à jour mon adresse de facturation.,SUPPORT_TICKET
+C0544,"Je souhaite résilier, le service ne correspond plus du tout à mes besoins.",COMPLAINT
+C0545,Je souhaite mettre à jour mon adresse de facturation.,REVIEW
+C0545,"Très bon suivi commercial, je renouvelle mon abonnement avec plaisir.",REVIEW
+C0546,"Aucun problème depuis un an, je suis pleinement satisfait.",REVIEW
+C0546,"Assistant technique patient et compétent, problème résolu.",REVIEW
+C0546,Comment activer le contrôle parental sur ma box ?,SUPPORT_TICKET
+C0547,"Excellente qualité de service, je suis client depuis des années.",REVIEW
+C0547,Je souhaite mettre à jour mon adresse de facturation.,REVIEW
+C0547,"Excellente qualité de service, je suis client depuis des années.",REVIEW
+C0547,Comment activer le contrôle parental sur ma box ?,REVIEW
+C0548,J'ai une question sur les frais de résiliation anticipée.,SUPPORT_TICKET
+C0548,"Service client réactif et efficace, je recommande vivement.",REVIEW
+C0548,Le support a résolu ma question en quelques minutes.,REVIEW
+C0549,Le support a résolu ma question en quelques minutes.,REVIEW
+C0549,"Équipe à l'écoute et vraiment arrangeante, un grand merci.",REVIEW
+C0550,"La facturation est claire et sans surprise, c'est appréciable.",REVIEW
+C0550,"Aucun problème depuis un an, je suis pleinement satisfait.",REVIEW
+C0550,"Service client réactif et efficace, je recommande vivement.",REVIEW
+C0551,Quels sont les délais pour un déménagement de ligne ?,REVIEW
+C0551,"Très bon suivi commercial, je renouvelle mon abonnement avec plaisir.",REVIEW
+C0552,"Très satisfait de mon abonnement, excellent rapport qualité-prix.",REVIEW
+C0554,J'ai une question sur les frais de résiliation anticipée.,SUPPORT_TICKET
+C0554,"Aucun problème depuis un an, je suis pleinement satisfait.",REVIEW
+C0554,Le service correspond exactement à mes attentes.,REVIEW
+C0554,Le support a résolu ma question en quelques minutes.,REVIEW
+C0555,"Aucun problème depuis un an, je suis pleinement satisfait.",REVIEW
+C0556,"Très satisfait de mon abonnement, excellent rapport qualité-prix.",REVIEW
+C0556,"Assistant technique patient et compétent, problème résolu.",REVIEW
+C0557,La connexion est rapide et parfaitement stable depuis plusieurs mois.,REVIEW
+C0558,"Très satisfait de mon abonnement, excellent rapport qualité-prix.",REVIEW
+C0558,"Équipe à l'écoute et vraiment arrangeante, un grand merci.",REVIEW
+C0558,"Ma facture du mois semble différente de d'habitude, pouvez-vous vérifier ?",SUPPORT_TICKET
+C0558,"Service client réactif et efficace, je recommande vivement.",REVIEW
+C0559,"Prestation très en dessous de mes attentes, je cherche un autre opérateur.",COMPLAINT
+C0559,"Je suis très déçu, la connexion est instable et le service client ne répond jamais.",REVIEW
+C0559,Les engagements de débit ne sont jamais respectés.,REVIEW
+C0559,Je demande la résiliation immédiate de mon contrat.,COMPLAINT
+C0560,La connexion est rapide et parfaitement stable depuis plusieurs mois.,REVIEW
+C0560,"Assistant technique patient et compétent, problème résolu.",REVIEW
+C0560,Je souhaite mettre à jour mon adresse de facturation.,REVIEW
+C0561,"Très satisfait de mon abonnement, excellent rapport qualité-prix.",REVIEW
+C0561,"Impossible de travailler correctement, les coupures sont quotidiennes.",SUPPORT_TICKET
+C0562,"Ma facture du mois semble différente de d'habitude, pouvez-vous vérifier ?",SUPPORT_TICKET
+C0562,"Équipe à l'écoute et vraiment arrangeante, un grand merci.",REVIEW
+C0562,Le débit est conforme à ce qui était annoncé.,REVIEW
+C0563,"La facturation est claire et sans surprise, c'est appréciable.",REVIEW
+C0563,"Excellente qualité de service, je suis client depuis des années.",REVIEW
+C0564,"Très bon suivi commercial, je renouvelle mon abonnement avec plaisir.",REVIEW
+C0565,"Équipe à l'écoute et vraiment arrangeante, un grand merci.",REVIEW
+C0566,J'ai une question sur les frais de résiliation anticipée.,SUPPORT_TICKET
+C0567,"Installation rapide et technicien très professionnel, merci.",REVIEW
+C0567,"Très bon suivi commercial, je renouvelle mon abonnement avec plaisir.",REVIEW
+C0567,"Ma facture du mois semble différente de d'habitude, pouvez-vous vérifier ?",SUPPORT_TICKET
+C0567,"Très satisfait de mon abonnement, excellent rapport qualité-prix.",REVIEW
+C0568,"Le conseiller a raccroché au nez, je suis furieux.",REVIEW
+C0568,Facturation erronée depuis trois mois et personne ne corrige le problème.,SUPPORT_TICKET
+C0569,Je voudrais connaître les modalités de changement d'option tarifaire.,REVIEW
+C0569,"Équipe à l'écoute et vraiment arrangeante, un grand merci.",REVIEW
+C0569,"Excellente qualité de service, je suis client depuis des années.",REVIEW
+C0570,"Aucun problème depuis un an, je suis pleinement satisfait.",REVIEW
+C0571,"Installation rapide et technicien très professionnel, merci.",REVIEW
+C0571,Le débit est conforme à ce qui était annoncé.,REVIEW
+C0572,"Aucun suivi de ma réclamation, je suis extrêmement mécontent.",COMPLAINT
+C0572,J'ai une question sur les frais de résiliation anticipée.,REVIEW
+C0573,Le service correspond exactement à mes attentes.,REVIEW
+C0573,Le débit est conforme à ce qui était annoncé.,REVIEW
+C0574,"Assistant technique patient et compétent, problème résolu.",REVIEW
+C0574,Comment activer le contrôle parental sur ma box ?,REVIEW
+C0575,"Mes appels sont coupés en permanence, c'est inacceptable.",COMPLAINT
+C0575,"La qualité du réseau se dégrade, je ne recommande pas du tout.",SUPPORT_TICKET
+C0575,Le service est devenu trop cher pour ce qu'il propose réellement.,SUPPORT_TICKET
+C0575,"Le conseiller a raccroché au nez, je suis furieux.",REVIEW
+C0576,"Je suis très déçu, la connexion est instable et le service client ne répond jamais.",REVIEW
+C0576,"Prestation très en dessous de mes attentes, je cherche un autre opérateur.",REVIEW
+C0577,Comment activer le contrôle parental sur ma box ?,REVIEW
+C0578,Je souhaite mettre à jour mon adresse de facturation.,SUPPORT_TICKET
+C0578,"Le tarif a augmenté sans aucune justification, je vais résilier mon abonnement.",REVIEW
+C0579,Je recommande cet opérateur à mon entourage sans hésiter.,REVIEW
+C0579,Comment activer le contrôle parental sur ma box ?,REVIEW
+C0580,"Très satisfait de mon abonnement, excellent rapport qualité-prix.",REVIEW
+C0580,"La facturation est claire et sans surprise, c'est appréciable.",REVIEW
+C0581,Je regrette vraiment d'avoir choisi cet opérateur.,SUPPORT_TICKET
+C0581,"Équipe à l'écoute et vraiment arrangeante, un grand merci.",REVIEW
+C0583,Je voudrais connaître les modalités de changement d'option tarifaire.,REVIEW
+C0583,Quels sont les délais pour un déménagement de ligne ?,SUPPORT_TICKET
+C0583,"Équipe à l'écoute et vraiment arrangeante, un grand merci.",REVIEW
+C0584,"Très satisfait de mon abonnement, excellent rapport qualité-prix.",REVIEW
+C0585,"Encore une panne aujourd'hui, c'est la quatrième ce mois-ci.",REVIEW
+C0585,Comment activer le contrôle parental sur ma box ?,SUPPORT_TICKET
+C0585,"Prestation très en dessous de mes attentes, je cherche un autre opérateur.",SUPPORT_TICKET
+C0586,"Le tarif a augmenté sans aucune justification, je vais résilier mon abonnement.",COMPLAINT
+C0586,Quels sont les délais pour un déménagement de ligne ?,SUPPORT_TICKET
+C0586,"La facturation est claire et sans surprise, c'est appréciable.",REVIEW
+C0587,"Aucun suivi de ma réclamation, je suis extrêmement mécontent.",COMPLAINT
+C0587,"Encore une panne aujourd'hui, c'est la quatrième ce mois-ci.",COMPLAINT
+C0588,"La facturation est claire et sans surprise, c'est appréciable.",REVIEW
+C0588,"Très bon suivi commercial, je renouvelle mon abonnement avec plaisir.",REVIEW
+C0589,Comment activer le contrôle parental sur ma box ?,SUPPORT_TICKET
+C0589,"Équipe à l'écoute et vraiment arrangeante, un grand merci.",REVIEW
+C0590,Je souhaite mettre à jour mon adresse de facturation.,SUPPORT_TICKET
+C0590,Rapport qualité-prix très intéressant pour cette offre.,REVIEW
+C0590,"Assistant technique patient et compétent, problème résolu.",REVIEW
+C0591,Je souhaite mettre à jour mon adresse de facturation.,SUPPORT_TICKET
+C0592,Comment activer le contrôle parental sur ma box ?,REVIEW
+C0592,"Service client réactif et efficace, je recommande vivement.",REVIEW
+C0592,Le débit est conforme à ce qui était annoncé.,REVIEW
+C0593,Les engagements de débit ne sont jamais respectés.,REVIEW
+C0593,"Mes appels sont coupés en permanence, c'est inacceptable.",COMPLAINT
+C0594,On m'a facturé des options que je n'ai jamais demandées.,REVIEW
+C0594,"Débit très faible le soir, impossible de regarder une vidéo correctement.",SUPPORT_TICKET
+C0595,Le débit est conforme à ce qui était annoncé.,REVIEW
+C0596,"Débit très faible le soir, impossible de regarder une vidéo correctement.",COMPLAINT
+C0596,Le service correspond exactement à mes attentes.,REVIEW
+C0596,Le service est devenu trop cher pour ce qu'il propose réellement.,COMPLAINT
+C0597,"Impossible de travailler correctement, les coupures sont quotidiennes.",SUPPORT_TICKET
+C0597,"Le support technique me fait tourner en rond depuis des semaines, je veux partir.",SUPPORT_TICKET
+C0598,"Je souhaite résilier, le service ne correspond plus du tout à mes besoins.",COMPLAINT
+C0598,Je souhaite mettre à jour mon adresse de facturation.,SUPPORT_TICKET
+C0598,Facturation erronée depuis trois mois et personne ne corrige le problème.,COMPLAINT
+C0598,"Le conseiller a raccroché au nez, je suis furieux.",SUPPORT_TICKET
+C0599,"Encore une panne aujourd'hui, c'est la quatrième ce mois-ci.",COMPLAINT
+C0599,Comment activer le contrôle parental sur ma box ?,SUPPORT_TICKET
+C0599,"La qualité du réseau se dégrade, je ne recommande pas du tout.",COMPLAINT
+C0601,"Je suis très déçu, la connexion est instable et le service client ne répond jamais.",REVIEW
+C0601,"Débit très faible le soir, impossible de regarder une vidéo correctement.",REVIEW
+C0601,"La qualité du réseau se dégrade, je ne recommande pas du tout.",SUPPORT_TICKET
+C0602,"Le conseiller a raccroché au nez, je suis furieux.",SUPPORT_TICKET
+C0603,Facturation erronée depuis trois mois et personne ne corrige le problème.,COMPLAINT
+C0603,Facturation erronée depuis trois mois et personne ne corrige le problème.,REVIEW
+C0604,Je demande la résiliation immédiate de mon contrat.,SUPPORT_TICKET
+C0605,Rapport qualité-prix très intéressant pour cette offre.,REVIEW
+C0606,"Mes appels sont coupés en permanence, c'est inacceptable.",REVIEW
+C0606,Je demande la résiliation immédiate de mon contrat.,REVIEW
+C0606,"Débit très faible le soir, impossible de regarder une vidéo correctement.",REVIEW
+C0606,"Aucun suivi de ma réclamation, je suis extrêmement mécontent.",COMPLAINT
+C0607,"Assistant technique patient et compétent, problème résolu.",REVIEW
+C0607,Comment activer le contrôle parental sur ma box ?,REVIEW
+C0608,Je recommande cet opérateur à mon entourage sans hésiter.,REVIEW
+C0608,"Aucun problème depuis un an, je suis pleinement satisfait.",REVIEW
+C0609,Le service correspond exactement à mes attentes.,REVIEW
+C0609,Je vais changer d'opérateur dès la fin de mon engagement.,SUPPORT_TICKET
+C0610,Le support a résolu ma question en quelques minutes.,REVIEW
+C0610,J'ai une question sur les frais de résiliation anticipée.,SUPPORT_TICKET
+C0611,Le débit est conforme à ce qui était annoncé.,REVIEW
+C0612,"Très satisfait de mon abonnement, excellent rapport qualité-prix.",REVIEW
+C0612,"Service client réactif et efficace, je recommande vivement.",REVIEW
+C0613,"Excellente qualité de service, je suis client depuis des années.",REVIEW
+C0614,"Impossible de travailler correctement, les coupures sont quotidiennes.",COMPLAINT
+C0615,La connexion est rapide et parfaitement stable depuis plusieurs mois.,REVIEW
+C0615,"Équipe à l'écoute et vraiment arrangeante, un grand merci.",REVIEW
+C0616,"Je suis très déçu, la connexion est instable et le service client ne répond jamais.",COMPLAINT
+C0616,"Mes appels sont coupés en permanence, c'est inacceptable.",SUPPORT_TICKET
+C0616,Je vais changer d'opérateur dès la fin de mon engagement.,SUPPORT_TICKET
+C0617,Quels sont les délais pour un déménagement de ligne ?,SUPPORT_TICKET
+C0617,"Très satisfait de mon abonnement, excellent rapport qualité-prix.",REVIEW
+C0617,"Installation rapide et technicien très professionnel, merci.",REVIEW
+C0618,La connexion est rapide et parfaitement stable depuis plusieurs mois.,REVIEW
+C0618,"Équipe à l'écoute et vraiment arrangeante, un grand merci.",REVIEW
+C0619,Comment activer le contrôle parental sur ma box ?,SUPPORT_TICKET
+C0619,Les engagements de débit ne sont jamais respectés.,SUPPORT_TICKET
+C0620,Quels sont les délais pour un déménagement de ligne ?,REVIEW
+C0621,"Installation rapide et technicien très professionnel, merci.",REVIEW
+C0621,Facturation erronée depuis trois mois et personne ne corrige le problème.,COMPLAINT
+C0622,"Je suis très déçu, la connexion est instable et le service client ne répond jamais.",REVIEW
+C0622,"Le tarif a augmenté sans aucune justification, je vais résilier mon abonnement.",COMPLAINT
+C0623,"Le conseiller a raccroché au nez, je suis furieux.",REVIEW
+C0623,"Impossible de travailler correctement, les coupures sont quotidiennes.",COMPLAINT
+C0624,"Très bon suivi commercial, je renouvelle mon abonnement avec plaisir.",REVIEW
+C0624,Le support a résolu ma question en quelques minutes.,REVIEW
+C0625,"Équipe à l'écoute et vraiment arrangeante, un grand merci.",REVIEW
+C0626,"Prestation très en dessous de mes attentes, je cherche un autre opérateur.",COMPLAINT
+C0626,Rapport qualité-prix très intéressant pour cette offre.,REVIEW
+C0627,"Mes appels sont coupés en permanence, c'est inacceptable.",SUPPORT_TICKET
+C0628,"Aucun problème depuis un an, je suis pleinement satisfait.",REVIEW
+C0628,"Équipe à l'écoute et vraiment arrangeante, un grand merci.",REVIEW
+C0629,"Très satisfait de mon abonnement, excellent rapport qualité-prix.",REVIEW
+C0629,Le support a résolu ma question en quelques minutes.,REVIEW
+C0629,J'ai une question sur les frais de résiliation anticipée.,REVIEW
+C0630,"Débit très faible le soir, impossible de regarder une vidéo correctement.",COMPLAINT
+C0630,"Je souhaite résilier, le service ne correspond plus du tout à mes besoins.",SUPPORT_TICKET
+C0630,"Installation rapide et technicien très professionnel, merci.",REVIEW
+C0631,"Service client réactif et efficace, je recommande vivement.",REVIEW
+C0631,Le support a résolu ma question en quelques minutes.,REVIEW
+C0632,On m'a facturé des options que je n'ai jamais demandées.,SUPPORT_TICKET
+C0633,"Service client réactif et efficace, je recommande vivement.",REVIEW
+C0633,Je recommande cet opérateur à mon entourage sans hésiter.,REVIEW
+C0633,"Service client réactif et efficace, je recommande vivement.",REVIEW
+C0633,On m'a facturé des options que je n'ai jamais demandées.,SUPPORT_TICKET
+C0634,"Je suis très déçu, la connexion est instable et le service client ne répond jamais.",SUPPORT_TICKET
+C0634,"Trois semaines sans connexion, aucune compensation proposée.",SUPPORT_TICKET
+C0635,J'ai une question sur les frais de résiliation anticipée.,SUPPORT_TICKET
+C0638,"Excellente qualité de service, je suis client depuis des années.",REVIEW
+C0638,Rapport qualité-prix très intéressant pour cette offre.,REVIEW
+C0638,"Très bon suivi commercial, je renouvelle mon abonnement avec plaisir.",REVIEW
+C0639,"Trois semaines sans connexion, aucune compensation proposée.",SUPPORT_TICKET
+C0639,"La qualité du réseau se dégrade, je ne recommande pas du tout.",COMPLAINT
+C0639,Comment activer le contrôle parental sur ma box ?,SUPPORT_TICKET
+C0640,Le service correspond exactement à mes attentes.,REVIEW
+C0640,Comment activer le contrôle parental sur ma box ?,REVIEW
+C0640,"Ma facture du mois semble différente de d'habitude, pouvez-vous vérifier ?",REVIEW
+C0640,Je recommande cet opérateur à mon entourage sans hésiter.,REVIEW
+C0641,J'ai une question sur les frais de résiliation anticipée.,SUPPORT_TICKET
+C0641,Rapport qualité-prix très intéressant pour cette offre.,REVIEW
+C0642,"Aucun problème depuis un an, je suis pleinement satisfait.",REVIEW
+C0642,Le débit est conforme à ce qui était annoncé.,REVIEW
+C0642,Le service correspond exactement à mes attentes.,REVIEW
+C0643,"Je souhaite résilier, le service ne correspond plus du tout à mes besoins.",SUPPORT_TICKET
+C0643,"Je suis très déçu, la connexion est instable et le service client ne répond jamais.",REVIEW
+C0644,"La qualité du réseau se dégrade, je ne recommande pas du tout.",REVIEW
+C0645,Le service correspond exactement à mes attentes.,REVIEW
+C0645,Je voudrais connaître les modalités de changement d'option tarifaire.,SUPPORT_TICKET
+C0646,Facturation erronée depuis trois mois et personne ne corrige le problème.,COMPLAINT
+C0646,"Je suis très déçu, la connexion est instable et le service client ne répond jamais.",COMPLAINT
+C0646,"Ma facture du mois semble différente de d'habitude, pouvez-vous vérifier ?",SUPPORT_TICKET
+C0646,"Trois semaines sans connexion, aucune compensation proposée.",COMPLAINT
+C0647,"Aucun problème depuis un an, je suis pleinement satisfait.",REVIEW
+C0647,J'ai une question sur les frais de résiliation anticipée.,SUPPORT_TICKET
+C0647,Rapport qualité-prix très intéressant pour cette offre.,REVIEW
+C0648,"Ma facture du mois semble différente de d'habitude, pouvez-vous vérifier ?",REVIEW
+C0648,"Excellente qualité de service, je suis client depuis des années.",REVIEW
+C0649,Le service correspond exactement à mes attentes.,REVIEW
+C0650,"Installation rapide et technicien très professionnel, merci.",REVIEW
+C0651,"Aucun problème depuis un an, je suis pleinement satisfait.",REVIEW
+C0651,Le débit est conforme à ce qui était annoncé.,REVIEW
+C0652,Les engagements de débit ne sont jamais respectés.,REVIEW
+C0653,Le débit est conforme à ce qui était annoncé.,REVIEW
+C0654,"Je souhaite résilier, le service ne correspond plus du tout à mes besoins.",COMPLAINT
+C0654,Le service correspond exactement à mes attentes.,REVIEW
+C0654,"Débit très faible le soir, impossible de regarder une vidéo correctement.",SUPPORT_TICKET
+C0655,Le support a résolu ma question en quelques minutes.,REVIEW
+C0655,Je recommande cet opérateur à mon entourage sans hésiter.,REVIEW
+C0656,"Excellente qualité de service, je suis client depuis des années.",REVIEW
+C0656,"Débit très faible le soir, impossible de regarder une vidéo correctement.",SUPPORT_TICKET
+C0656,"La facturation est claire et sans surprise, c'est appréciable.",REVIEW
+C0657,"Aucun problème depuis un an, je suis pleinement satisfait.",REVIEW
+C0658,"Je souhaite résilier, le service ne correspond plus du tout à mes besoins.",REVIEW
+C0658,Les engagements de débit ne sont jamais respectés.,REVIEW
+C0659,Les engagements de débit ne sont jamais respectés.,COMPLAINT
+C0659,"Impossible de travailler correctement, les coupures sont quotidiennes.",SUPPORT_TICKET
+C0660,"Ma facture du mois semble différente de d'habitude, pouvez-vous vérifier ?",REVIEW
+C0660,Le support a résolu ma question en quelques minutes.,REVIEW
+C0661,"Assistant technique patient et compétent, problème résolu.",REVIEW
+C0661,"Très satisfait de mon abonnement, excellent rapport qualité-prix.",REVIEW
+C0662,"Service client réactif et efficace, je recommande vivement.",REVIEW
+C0662,Le service correspond exactement à mes attentes.,REVIEW
+C0663,"Très bon suivi commercial, je renouvelle mon abonnement avec plaisir.",REVIEW
+C0663,Je souhaite mettre à jour mon adresse de facturation.,SUPPORT_TICKET
+C0664,"La qualité du réseau se dégrade, je ne recommande pas du tout.",REVIEW
+C0664,"Aucun suivi de ma réclamation, je suis extrêmement mécontent.",COMPLAINT
+C0665,Quels sont les délais pour un déménagement de ligne ?,SUPPORT_TICKET
+C0665,"Mes appels sont coupés en permanence, c'est inacceptable.",REVIEW
+C0665,"Très bon suivi commercial, je renouvelle mon abonnement avec plaisir.",REVIEW
+C0665,"Je souhaite résilier, le service ne correspond plus du tout à mes besoins.",SUPPORT_TICKET
+C0666,Je regrette vraiment d'avoir choisi cet opérateur.,SUPPORT_TICKET
+C0667,Les engagements de débit ne sont jamais respectés.,COMPLAINT
+C0667,"La qualité du réseau se dégrade, je ne recommande pas du tout.",COMPLAINT
+C0667,"Aucun problème depuis un an, je suis pleinement satisfait.",REVIEW
+C0667,"Ma facture du mois semble différente de d'habitude, pouvez-vous vérifier ?",SUPPORT_TICKET
+C0668,"Très satisfait de mon abonnement, excellent rapport qualité-prix.",REVIEW
+C0668,Je recommande cet opérateur à mon entourage sans hésiter.,REVIEW
+C0668,"Assistant technique patient et compétent, problème résolu.",REVIEW
+C0669,"Très satisfait de mon abonnement, excellent rapport qualité-prix.",REVIEW
+C0670,Facturation erronée depuis trois mois et personne ne corrige le problème.,SUPPORT_TICKET
+C0671,Rapport qualité-prix très intéressant pour cette offre.,REVIEW
+C0671,Je voudrais connaître les modalités de changement d'option tarifaire.,REVIEW
+C0672,"Débit très faible le soir, impossible de regarder une vidéo correctement.",SUPPORT_TICKET
+C0673,Le débit est conforme à ce qui était annoncé.,REVIEW
+C0673,Rapport qualité-prix très intéressant pour cette offre.,REVIEW
+C0674,"Assistant technique patient et compétent, problème résolu.",REVIEW
+C0674,"Très satisfait de mon abonnement, excellent rapport qualité-prix.",REVIEW
+C0675,Je souhaite mettre à jour mon adresse de facturation.,REVIEW
+C0676,J'ai une question sur les frais de résiliation anticipée.,REVIEW
+C0676,"Équipe à l'écoute et vraiment arrangeante, un grand merci.",REVIEW
+C0676,Le débit est conforme à ce qui était annoncé.,REVIEW
+C0677,"Service client réactif et efficace, je recommande vivement.",REVIEW
+C0677,Je regrette vraiment d'avoir choisi cet opérateur.,COMPLAINT
+C0678,Le support a résolu ma question en quelques minutes.,REVIEW
+C0678,"Service client réactif et efficace, je recommande vivement.",REVIEW
+C0678,"La facturation est claire et sans surprise, c'est appréciable.",REVIEW
+C0679,"Installation rapide et technicien très professionnel, merci.",REVIEW
+C0679,"Installation rapide et technicien très professionnel, merci.",REVIEW
+C0680,Facturation erronée depuis trois mois et personne ne corrige le problème.,REVIEW
+C0680,"Je souhaite résilier, le service ne correspond plus du tout à mes besoins.",REVIEW
+C0681,"Le conseiller a raccroché au nez, je suis furieux.",COMPLAINT
+C0681,"Mes appels sont coupés en permanence, c'est inacceptable.",COMPLAINT
+C0682,Rapport qualité-prix très intéressant pour cette offre.,REVIEW
+C0683,Comment activer le contrôle parental sur ma box ?,SUPPORT_TICKET
+C0684,"Je suis très déçu, la connexion est instable et le service client ne répond jamais.",COMPLAINT
+C0684,Les engagements de débit ne sont jamais respectés.,SUPPORT_TICKET
+C0685,"Le conseiller a raccroché au nez, je suis furieux.",SUPPORT_TICKET
+C0685,"Très bon suivi commercial, je renouvelle mon abonnement avec plaisir.",REVIEW
+C0686,"Très bon suivi commercial, je renouvelle mon abonnement avec plaisir.",REVIEW
+C0686,Je recommande cet opérateur à mon entourage sans hésiter.,REVIEW
+C0687,Je souhaite mettre à jour mon adresse de facturation.,REVIEW
+C0688,Rapport qualité-prix très intéressant pour cette offre.,REVIEW
+C0688,Le support a résolu ma question en quelques minutes.,REVIEW
+C0688,"Très satisfait de mon abonnement, excellent rapport qualité-prix.",REVIEW
+C0689,Le service est devenu trop cher pour ce qu'il propose réellement.,SUPPORT_TICKET
+C0689,"Je suis très déçu, la connexion est instable et le service client ne répond jamais.",REVIEW
+C0689,"Excellente qualité de service, je suis client depuis des années.",REVIEW
+C0689,"Prestation très en dessous de mes attentes, je cherche un autre opérateur.",SUPPORT_TICKET
+C0690,"Trois semaines sans connexion, aucune compensation proposée.",REVIEW
+C0690,"Aucun suivi de ma réclamation, je suis extrêmement mécontent.",COMPLAINT
+C0690,"Le conseiller a raccroché au nez, je suis furieux.",REVIEW
+C0691,J'ai une question sur les frais de résiliation anticipée.,REVIEW
+C0691,Le support a résolu ma question en quelques minutes.,REVIEW
+C0692,Je voudrais connaître les modalités de changement d'option tarifaire.,REVIEW
+C0692,Le support a résolu ma question en quelques minutes.,REVIEW
+C0693,"Aucun problème depuis un an, je suis pleinement satisfait.",REVIEW
+C0693,Le service correspond exactement à mes attentes.,REVIEW
+C0694,Quels sont les délais pour un déménagement de ligne ?,REVIEW
+C0695,La connexion est rapide et parfaitement stable depuis plusieurs mois.,REVIEW
+C0695,"Très satisfait de mon abonnement, excellent rapport qualité-prix.",REVIEW
+C0696,"Aucun problème depuis un an, je suis pleinement satisfait.",REVIEW
+C0696,Le débit est conforme à ce qui était annoncé.,REVIEW
+C0697,Je demande la résiliation immédiate de mon contrat.,SUPPORT_TICKET
+C0697,Facturation erronée depuis trois mois et personne ne corrige le problème.,REVIEW
+C0697,"Le support technique me fait tourner en rond depuis des semaines, je veux partir.",SUPPORT_TICKET
+C0698,"Assistant technique patient et compétent, problème résolu.",REVIEW
+C0698,"Équipe à l'écoute et vraiment arrangeante, un grand merci.",REVIEW
+C0698,Facturation erronée depuis trois mois et personne ne corrige le problème.,SUPPORT_TICKET
+C0698,J'ai une question sur les frais de résiliation anticipée.,REVIEW
+C0699,"Excellente qualité de service, je suis client depuis des années.",REVIEW
+C0699,Je recommande cet opérateur à mon entourage sans hésiter.,REVIEW
+C0700,"Assistant technique patient et compétent, problème résolu.",REVIEW
+C0700,La connexion est rapide et parfaitement stable depuis plusieurs mois.,REVIEW
+C0700,Quels sont les délais pour un déménagement de ligne ?,REVIEW
+C0701,"Débit très faible le soir, impossible de regarder une vidéo correctement.",COMPLAINT
+C0701,"Le tarif a augmenté sans aucune justification, je vais résilier mon abonnement.",REVIEW
+C0701,"Prestation très en dessous de mes attentes, je cherche un autre opérateur.",REVIEW
+C0701,"Je souhaite résilier, le service ne correspond plus du tout à mes besoins.",REVIEW
+C0702,Le service est devenu trop cher pour ce qu'il propose réellement.,COMPLAINT
+C0702,On m'a facturé des options que je n'ai jamais demandées.,COMPLAINT
+C0703,"Très bon suivi commercial, je renouvelle mon abonnement avec plaisir.",REVIEW
+C0703,"Aucun problème depuis un an, je suis pleinement satisfait.",REVIEW
+C0704,Je recommande cet opérateur à mon entourage sans hésiter.,REVIEW
+C0705,"Service client réactif et efficace, je recommande vivement.",REVIEW
+C0705,"Installation rapide et technicien très professionnel, merci.",REVIEW
+C0706,"Excellente qualité de service, je suis client depuis des années.",REVIEW
+C0707,"Très bon suivi commercial, je renouvelle mon abonnement avec plaisir.",REVIEW
+C0707,Le support a résolu ma question en quelques minutes.,REVIEW
+C0708,"Équipe à l'écoute et vraiment arrangeante, un grand merci.",REVIEW
+C0708,Le support a résolu ma question en quelques minutes.,REVIEW
+C0709,"Ma facture du mois semble différente de d'habitude, pouvez-vous vérifier ?",SUPPORT_TICKET
+C0710,"Prestation très en dessous de mes attentes, je cherche un autre opérateur.",SUPPORT_TICKET
+C0710,Le service est devenu trop cher pour ce qu'il propose réellement.,REVIEW
+C0711,Les engagements de débit ne sont jamais respectés.,COMPLAINT
+C0711,"Débit très faible le soir, impossible de regarder une vidéo correctement.",REVIEW
+C0712,Quels sont les délais pour un déménagement de ligne ?,REVIEW
+C0713,Je souhaite mettre à jour mon adresse de facturation.,SUPPORT_TICKET
+C0714,Je regrette vraiment d'avoir choisi cet opérateur.,SUPPORT_TICKET
+C0714,Je vais changer d'opérateur dès la fin de mon engagement.,SUPPORT_TICKET
+C0715,"Service client réactif et efficace, je recommande vivement.",REVIEW
+C0715,Comment activer le contrôle parental sur ma box ?,SUPPORT_TICKET
+C0716,"Installation rapide et technicien très professionnel, merci.",REVIEW
+C0716,"Équipe à l'écoute et vraiment arrangeante, un grand merci.",REVIEW
+C0717,Rapport qualité-prix très intéressant pour cette offre.,REVIEW
+C0718,"Installation rapide et technicien très professionnel, merci.",REVIEW
+C0719,"Je souhaite résilier, le service ne correspond plus du tout à mes besoins.",COMPLAINT
+C0719,J'ai une question sur les frais de résiliation anticipée.,SUPPORT_TICKET
+C0719,"Équipe à l'écoute et vraiment arrangeante, un grand merci.",REVIEW
+C0719,"Prestation très en dessous de mes attentes, je cherche un autre opérateur.",REVIEW
+C0720,"La facturation est claire et sans surprise, c'est appréciable.",REVIEW
+C0720,La connexion est rapide et parfaitement stable depuis plusieurs mois.,REVIEW
+C0720,Je recommande cet opérateur à mon entourage sans hésiter.,REVIEW
+C0720,"La qualité du réseau se dégrade, je ne recommande pas du tout.",SUPPORT_TICKET
+C0721,"La facturation est claire et sans surprise, c'est appréciable.",REVIEW
+C0721,Rapport qualité-prix très intéressant pour cette offre.,REVIEW
+C0722,Rapport qualité-prix très intéressant pour cette offre.,REVIEW
+C0722,"Aucun problème depuis un an, je suis pleinement satisfait.",REVIEW
+C0722,Rapport qualité-prix très intéressant pour cette offre.,REVIEW
+C0722,Le débit est conforme à ce qui était annoncé.,REVIEW
+C0723,La connexion est rapide et parfaitement stable depuis plusieurs mois.,REVIEW
+C0723,Je recommande cet opérateur à mon entourage sans hésiter.,REVIEW
+C0724,"Installation rapide et technicien très professionnel, merci.",REVIEW
+C0724,Le service correspond exactement à mes attentes.,REVIEW
+C0725,Je demande la résiliation immédiate de mon contrat.,COMPLAINT
+C0726,Je voudrais connaître les modalités de changement d'option tarifaire.,REVIEW
+C0726,"Très satisfait de mon abonnement, excellent rapport qualité-prix.",REVIEW
+C0727,Facturation erronée depuis trois mois et personne ne corrige le problème.,REVIEW
+C0727,Je regrette vraiment d'avoir choisi cet opérateur.,SUPPORT_TICKET
+C0728,"Installation rapide et technicien très professionnel, merci.",REVIEW
+C0728,"Ma facture du mois semble différente de d'habitude, pouvez-vous vérifier ?",REVIEW
+C0729,"Ma facture du mois semble différente de d'habitude, pouvez-vous vérifier ?",REVIEW
+C0729,"Ma facture du mois semble différente de d'habitude, pouvez-vous vérifier ?",REVIEW
+C0730,"Je suis très déçu, la connexion est instable et le service client ne répond jamais.",COMPLAINT
+C0730,"Trois semaines sans connexion, aucune compensation proposée.",COMPLAINT
+C0731,"Encore une panne aujourd'hui, c'est la quatrième ce mois-ci.",COMPLAINT
+C0731,"Équipe à l'écoute et vraiment arrangeante, un grand merci.",REVIEW
+C0731,Je regrette vraiment d'avoir choisi cet opérateur.,REVIEW
+C0732,"Ma facture du mois semble différente de d'habitude, pouvez-vous vérifier ?",SUPPORT_TICKET
+C0732,Facturation erronée depuis trois mois et personne ne corrige le problème.,COMPLAINT
+C0732,"Mes appels sont coupés en permanence, c'est inacceptable.",SUPPORT_TICKET
+C0733,Je voudrais connaître les modalités de changement d'option tarifaire.,SUPPORT_TICKET
+C0733,Comment activer le contrôle parental sur ma box ?,SUPPORT_TICKET
+C0733,Quels sont les délais pour un déménagement de ligne ?,SUPPORT_TICKET
+C0733,Je regrette vraiment d'avoir choisi cet opérateur.,SUPPORT_TICKET
+C0734,Le débit est conforme à ce qui était annoncé.,REVIEW
+C0734,"Excellente qualité de service, je suis client depuis des années.",REVIEW
+C0734,"La facturation est claire et sans surprise, c'est appréciable.",REVIEW
+C0734,Rapport qualité-prix très intéressant pour cette offre.,REVIEW
+C0735,Le service est devenu trop cher pour ce qu'il propose réellement.,SUPPORT_TICKET
+C0735,Je recommande cet opérateur à mon entourage sans hésiter.,REVIEW
+C0735,"Mes appels sont coupés en permanence, c'est inacceptable.",COMPLAINT
+C0736,Quels sont les délais pour un déménagement de ligne ?,SUPPORT_TICKET
+C0736,Comment activer le contrôle parental sur ma box ?,REVIEW
+C0737,"Installation rapide et technicien très professionnel, merci.",REVIEW
+C0737,"Ma facture du mois semble différente de d'habitude, pouvez-vous vérifier ?",REVIEW
+C0738,La connexion est rapide et parfaitement stable depuis plusieurs mois.,REVIEW
+C0739,"Encore une panne aujourd'hui, c'est la quatrième ce mois-ci.",REVIEW
+C0739,"Trois semaines sans connexion, aucune compensation proposée.",REVIEW
+C0740,Les engagements de débit ne sont jamais respectés.,REVIEW
+C0740,"Le support technique me fait tourner en rond depuis des semaines, je veux partir.",COMPLAINT
+C0740,"Je suis très déçu, la connexion est instable et le service client ne répond jamais.",COMPLAINT
+C0741,"Aucun suivi de ma réclamation, je suis extrêmement mécontent.",REVIEW
+C0741,"Très satisfait de mon abonnement, excellent rapport qualité-prix.",REVIEW
+C0741,"Aucun suivi de ma réclamation, je suis extrêmement mécontent.",REVIEW
+C0742,"Très satisfait de mon abonnement, excellent rapport qualité-prix.",REVIEW
+C0742,J'ai une question sur les frais de résiliation anticipée.,SUPPORT_TICKET
+C0742,"Aucun problème depuis un an, je suis pleinement satisfait.",REVIEW
+C0743,"Encore une panne aujourd'hui, c'est la quatrième ce mois-ci.",COMPLAINT
+C0743,Quels sont les délais pour un déménagement de ligne ?,SUPPORT_TICKET
+C0743,Les engagements de débit ne sont jamais respectés.,COMPLAINT
+C0744,Je demande la résiliation immédiate de mon contrat.,REVIEW
+C0744,"Je souhaite résilier, le service ne correspond plus du tout à mes besoins.",REVIEW
+C0745,"Équipe à l'écoute et vraiment arrangeante, un grand merci.",REVIEW
+C0745,Le support a résolu ma question en quelques minutes.,REVIEW
+C0746,J'ai une question sur les frais de résiliation anticipée.,SUPPORT_TICKET
+C0746,Je souhaite mettre à jour mon adresse de facturation.,SUPPORT_TICKET
+C0747,Facturation erronée depuis trois mois et personne ne corrige le problème.,REVIEW
+C0747,"Prestation très en dessous de mes attentes, je cherche un autre opérateur.",COMPLAINT
+C0748,"Excellente qualité de service, je suis client depuis des années.",REVIEW
+C0748,J'ai une question sur les frais de résiliation anticipée.,SUPPORT_TICKET
+C0749,"Assistant technique patient et compétent, problème résolu.",REVIEW
+C0749,"Service client réactif et efficace, je recommande vivement.",REVIEW
+C0750,Quels sont les délais pour un déménagement de ligne ?,SUPPORT_TICKET
+C0750,Comment activer le contrôle parental sur ma box ?,SUPPORT_TICKET
+C0750,La connexion est rapide et parfaitement stable depuis plusieurs mois.,REVIEW
+C0751,"Aucun problème depuis un an, je suis pleinement satisfait.",REVIEW
+C0751,"Équipe à l'écoute et vraiment arrangeante, un grand merci.",REVIEW
+C0751,Quels sont les délais pour un déménagement de ligne ?,SUPPORT_TICKET
+C0751,"Le tarif a augmenté sans aucune justification, je vais résilier mon abonnement.",SUPPORT_TICKET
+C0752,On m'a facturé des options que je n'ai jamais demandées.,SUPPORT_TICKET
+C0752,"Encore une panne aujourd'hui, c'est la quatrième ce mois-ci.",COMPLAINT
+C0753,"Le tarif a augmenté sans aucune justification, je vais résilier mon abonnement.",SUPPORT_TICKET
+C0753,On m'a facturé des options que je n'ai jamais demandées.,COMPLAINT
+C0753,Facturation erronée depuis trois mois et personne ne corrige le problème.,COMPLAINT
+C0754,"Encore une panne aujourd'hui, c'est la quatrième ce mois-ci.",COMPLAINT
+C0754,Les engagements de débit ne sont jamais respectés.,REVIEW
+C0755,"La facturation est claire et sans surprise, c'est appréciable.",REVIEW
+C0755,"La facturation est claire et sans surprise, c'est appréciable.",REVIEW
+C0756,"Impossible de travailler correctement, les coupures sont quotidiennes.",REVIEW
+C0756,"Prestation très en dessous de mes attentes, je cherche un autre opérateur.",COMPLAINT
+C0757,"Le conseiller a raccroché au nez, je suis furieux.",REVIEW
+C0757,Les engagements de débit ne sont jamais respectés.,REVIEW
+C0758,"Assistant technique patient et compétent, problème résolu.",REVIEW
+C0758,Je recommande cet opérateur à mon entourage sans hésiter.,REVIEW
+C0758,"La facturation est claire et sans surprise, c'est appréciable.",REVIEW
+C0759,Je voudrais connaître les modalités de changement d'option tarifaire.,REVIEW
+C0759,Quels sont les délais pour un déménagement de ligne ?,REVIEW
+C0760,"Équipe à l'écoute et vraiment arrangeante, un grand merci.",REVIEW
+C0760,"Aucun problème depuis un an, je suis pleinement satisfait.",REVIEW
+C0761,Rapport qualité-prix très intéressant pour cette offre.,REVIEW
+C0761,Le support a résolu ma question en quelques minutes.,REVIEW
+C0761,"Équipe à l'écoute et vraiment arrangeante, un grand merci.",REVIEW
+C0761,Je recommande cet opérateur à mon entourage sans hésiter.,REVIEW
+C0762,"Très satisfait de mon abonnement, excellent rapport qualité-prix.",REVIEW
+C0762,"La qualité du réseau se dégrade, je ne recommande pas du tout.",SUPPORT_TICKET
+C0763,Facturation erronée depuis trois mois et personne ne corrige le problème.,REVIEW
+C0763,"Impossible de travailler correctement, les coupures sont quotidiennes.",REVIEW
+C0764,"Je souhaite résilier, le service ne correspond plus du tout à mes besoins.",COMPLAINT
+C0765,"Ma facture du mois semble différente de d'habitude, pouvez-vous vérifier ?",REVIEW
+C0765,Le support a résolu ma question en quelques minutes.,REVIEW
+C0765,Je souhaite mettre à jour mon adresse de facturation.,SUPPORT_TICKET
+C0766,"Ma facture du mois semble différente de d'habitude, pouvez-vous vérifier ?",SUPPORT_TICKET
+C0766,"Installation rapide et technicien très professionnel, merci.",REVIEW
+C0766,"Ma facture du mois semble différente de d'habitude, pouvez-vous vérifier ?",SUPPORT_TICKET
+C0767,Je demande la résiliation immédiate de mon contrat.,REVIEW
+C0767,"Mes appels sont coupés en permanence, c'est inacceptable.",SUPPORT_TICKET
+C0768,Je souhaite mettre à jour mon adresse de facturation.,REVIEW
+C0769,Je vais changer d'opérateur dès la fin de mon engagement.,SUPPORT_TICKET
+C0769,"Aucun suivi de ma réclamation, je suis extrêmement mécontent.",REVIEW
+C0770,Je voudrais connaître les modalités de changement d'option tarifaire.,REVIEW
+C0770,"Très bon suivi commercial, je renouvelle mon abonnement avec plaisir.",REVIEW
+C0771,Je souhaite mettre à jour mon adresse de facturation.,SUPPORT_TICKET
+C0772,"Prestation très en dessous de mes attentes, je cherche un autre opérateur.",COMPLAINT
+C0772,On m'a facturé des options que je n'ai jamais demandées.,REVIEW
+C0772,Je voudrais connaître les modalités de changement d'option tarifaire.,SUPPORT_TICKET
+C0773,Comment activer le contrôle parental sur ma box ?,SUPPORT_TICKET
+C0774,"Prestation très en dessous de mes attentes, je cherche un autre opérateur.",SUPPORT_TICKET
+C0774,On m'a facturé des options que je n'ai jamais demandées.,COMPLAINT
+C0775,"Le conseiller a raccroché au nez, je suis furieux.",SUPPORT_TICKET
+C0775,"Le tarif a augmenté sans aucune justification, je vais résilier mon abonnement.",SUPPORT_TICKET
+C0776,"Le conseiller a raccroché au nez, je suis furieux.",COMPLAINT
+C0776,Le service correspond exactement à mes attentes.,REVIEW
+C0777,"Service client réactif et efficace, je recommande vivement.",REVIEW
+C0777,"Aucun problème depuis un an, je suis pleinement satisfait.",REVIEW
+C0778,"Aucun problème depuis un an, je suis pleinement satisfait.",REVIEW
+C0778,"Très satisfait de mon abonnement, excellent rapport qualité-prix.",REVIEW
+C0779,"La facturation est claire et sans surprise, c'est appréciable.",REVIEW
+C0779,"Ma facture du mois semble différente de d'habitude, pouvez-vous vérifier ?",SUPPORT_TICKET
+C0779,Le service correspond exactement à mes attentes.,REVIEW
+C0780,"Installation rapide et technicien très professionnel, merci.",REVIEW
+C0781,Je recommande cet opérateur à mon entourage sans hésiter.,REVIEW
+C0782,"Aucun problème depuis un an, je suis pleinement satisfait.",REVIEW
+C0783,Facturation erronée depuis trois mois et personne ne corrige le problème.,SUPPORT_TICKET
+C0783,"La qualité du réseau se dégrade, je ne recommande pas du tout.",REVIEW
+C0783,Je souhaite mettre à jour mon adresse de facturation.,SUPPORT_TICKET
+C0784,"La qualité du réseau se dégrade, je ne recommande pas du tout.",REVIEW
+C0784,Je vais changer d'opérateur dès la fin de mon engagement.,REVIEW
+C0784,On m'a facturé des options que je n'ai jamais demandées.,REVIEW
+C0785,"Ma facture du mois semble différente de d'habitude, pouvez-vous vérifier ?",SUPPORT_TICKET
+C0785,"Très bon suivi commercial, je renouvelle mon abonnement avec plaisir.",REVIEW
+C0786,"Service client réactif et efficace, je recommande vivement.",REVIEW
+C0786,Je voudrais connaître les modalités de changement d'option tarifaire.,REVIEW
+C0787,"Le tarif a augmenté sans aucune justification, je vais résilier mon abonnement.",SUPPORT_TICKET
+C0787,Comment activer le contrôle parental sur ma box ?,SUPPORT_TICKET
+C0788,Le service correspond exactement à mes attentes.,REVIEW
+C0788,La connexion est rapide et parfaitement stable depuis plusieurs mois.,REVIEW
+C0788,Quels sont les délais pour un déménagement de ligne ?,SUPPORT_TICKET
+C0789,Quels sont les délais pour un déménagement de ligne ?,SUPPORT_TICKET
+C0789,Je demande la résiliation immédiate de mon contrat.,COMPLAINT
+C0789,"Trois semaines sans connexion, aucune compensation proposée.",SUPPORT_TICKET
+C0789,"Prestation très en dessous de mes attentes, je cherche un autre opérateur.",COMPLAINT
+C0790,On m'a facturé des options que je n'ai jamais demandées.,REVIEW
+C0790,"Le support technique me fait tourner en rond depuis des semaines, je veux partir.",SUPPORT_TICKET
+C0790,"Je souhaite résilier, le service ne correspond plus du tout à mes besoins.",SUPPORT_TICKET
+C0791,"Mes appels sont coupés en permanence, c'est inacceptable.",COMPLAINT
+C0791,"Aucun suivi de ma réclamation, je suis extrêmement mécontent.",COMPLAINT
+C0792,"Je suis très déçu, la connexion est instable et le service client ne répond jamais.",COMPLAINT
+C0792,"Le support technique me fait tourner en rond depuis des semaines, je veux partir.",REVIEW
+C0793,"La qualité du réseau se dégrade, je ne recommande pas du tout.",SUPPORT_TICKET
+C0793,"Prestation très en dessous de mes attentes, je cherche un autre opérateur.",SUPPORT_TICKET
+C0793,"Assistant technique patient et compétent, problème résolu.",REVIEW
+C0794,"Ma facture du mois semble différente de d'habitude, pouvez-vous vérifier ?",SUPPORT_TICKET
+C0794,"Le support technique me fait tourner en rond depuis des semaines, je veux partir.",COMPLAINT
+C0794,"Impossible de travailler correctement, les coupures sont quotidiennes.",COMPLAINT
+C0795,"Le tarif a augmenté sans aucune justification, je vais résilier mon abonnement.",COMPLAINT
+C0795,La connexion est rapide et parfaitement stable depuis plusieurs mois.,REVIEW
+C0796,"Encore une panne aujourd'hui, c'est la quatrième ce mois-ci.",SUPPORT_TICKET
+C0796,"Aucun suivi de ma réclamation, je suis extrêmement mécontent.",COMPLAINT
+C0797,"Prestation très en dessous de mes attentes, je cherche un autre opérateur.",REVIEW
+C0797,"Trois semaines sans connexion, aucune compensation proposée.",COMPLAINT
+C0798,"Trois semaines sans connexion, aucune compensation proposée.",SUPPORT_TICKET
+C0798,"Ma facture du mois semble différente de d'habitude, pouvez-vous vérifier ?",SUPPORT_TICKET
+C0798,"Trois semaines sans connexion, aucune compensation proposée.",REVIEW
+C0799,Le service est devenu trop cher pour ce qu'il propose réellement.,SUPPORT_TICKET
+C0799,Je voudrais connaître les modalités de changement d'option tarifaire.,SUPPORT_TICKET
+C0800,Les engagements de débit ne sont jamais respectés.,SUPPORT_TICKET
+C0800,"Je souhaite résilier, le service ne correspond plus du tout à mes besoins.",COMPLAINT
+C0800,"Le conseiller a raccroché au nez, je suis furieux.",SUPPORT_TICKET
+C0800,"La qualité du réseau se dégrade, je ne recommande pas du tout.",REVIEW
