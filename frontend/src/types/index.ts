@@ -296,6 +296,8 @@ export interface Prediction {
   model_version: string | null;
   context: Record<string, unknown> | null;
   created_at: string;
+  /** Variables structurées du client (jointes par l'API des prédictions). */
+  customer?: Customer | null;
 }
 
 export interface PredictionDetail extends Prediction {

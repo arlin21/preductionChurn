@@ -22,6 +22,8 @@ import {
   TableRow,
 } from '../components/ui/Table';
 import {
+  APPROACH_LABELS,
+  DIRECTION_LABELS,
   ML_ALGORITHM_LABELS,
   ORDER_BY_LABELS,
   RISK_LABELS,
@@ -39,11 +41,15 @@ import {
 } from '../lib/format';
 import type {
   Approach,
+  Customer,
+  Explanation,
+  ExplanationSet,
   ModelRecord,
   OrderBy,
   Prediction,
   PredictionDetail,
   PredictionRunResult,
+  RiskLevel,
 } from '../types';
 
 const OPTIONS_NIVEAU = [
@@ -311,7 +317,8 @@ function FormulairePrediction({ onTermine }: { onTermine: () => void }) {
   const modeles: ModelRecord[] = modelesAsync.donnees?.items ?? [];
 
   const [approche, setApproche] = useState<Approach>('FUSION');
-  const [identifiants, setIdentifiants] = useState('');
+  const [selection, setSelection] = useState<string[]>([]);
+  const [selectionOuverte, setSelectionOuverte] = useState(false);
   const [persist, setPersist] = useState(true);
   const [modeleId, setModeleId] = useState('');
   const [mlModelId, setMlModelId] = useState('');
@@ -321,21 +328,14 @@ function FormulairePrediction({ onTermine }: { onTermine: () => void }) {
   const [erreur, setErreur] = useState<string | null>(null);
   const [resultat, setResultat] = useState<PredictionRunResult | null>(null);
 
-  const lireIdentifiants = (): string[] | null => {
-    const valeurs = identifiants
-      .split(/[\n,;]+/)
-      .map((valeur) => valeur.trim())
-      .filter((valeur) => valeur !== '');
-    return valeurs.length > 0 ? valeurs : null;
-  };
-
   const onSubmit = async (event: FormEvent) => {
     event.preventDefault();
     setErreur(null);
     setResultat(null);
     setEnvoi(true);
     try {
-      const customerIds = lireIdentifiants();
+      // Sélection vide = analyse de tous les clients disponibles.
+      const customerIds = selection.length > 0 ? selection : null;
       let reponse: PredictionRunResult;
       if (approche === 'FUSION') {
         reponse = await api.predictFusion({
@@ -372,7 +372,8 @@ function FormulairePrediction({ onTermine }: { onTermine: () => void }) {
   const modelesFusion = modeles.filter((modele) => modele.model_type === 'FUSION');
 
   return (
-    <div className="grid gap-6 lg:grid-cols-2">
+    <div className="space-y-6">
+      <div className="grid gap-6 lg:grid-cols-2">
       <Card>
         <CardHeader>
           <CardTitle>Paramètres de la prédiction</CardTitle>
@@ -442,21 +443,28 @@ function FormulairePrediction({ onTermine }: { onTermine: () => void }) {
               </div>
             )}
 
-            <div className="flex flex-col gap-1">
-              <label htmlFor="identifiants" className="text-sm font-medium text-slate-700">
-                Identifiants clients (un par ligne ou séparés par des virgules)
-              </label>
-              <textarea
-                id="identifiants"
-                rows={4}
-                value={identifiants}
-                onChange={(event) => setIdentifiants(event.target.value)}
-                placeholder="Laisser vide pour scorer tous les clients disponibles"
-                className="rounded-md border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 placeholder:text-slate-400 focus:border-brand-500 focus:outline-none focus:ring-2 focus:ring-brand-100"
-              />
-              <span className="text-xs text-slate-500">
-                Si le champ est vide, tous les clients disponibles sont traités.
-              </span>
+            <div className="space-y-2 rounded-md border border-slate-200 bg-slate-50/60 p-3">
+              <p className="text-sm font-medium text-slate-700">Clients à analyser</p>
+              <p className="text-sm text-slate-600">
+                {selection.length > 0
+                  ? `${formatEntier(selection.length)} client(s) sélectionné(s) pour une analyse ciblée.`
+                  : 'Aucun client sélectionné : tous les clients disponibles seront analysés.'}
+              </p>
+              <div className="flex flex-wrap gap-2">
+                <Button
+                  type="button"
+                  size="sm"
+                  variant="outline"
+                  onClick={() => setSelectionOuverte(true)}
+                >
+                  {selection.length > 0 ? 'Modifier la sélection' : 'Choisir les clients'}
+                </Button>
+                {selection.length > 0 && (
+                  <Button type="button" size="sm" variant="ghost" onClick={() => setSelection([])}>
+                    Effacer la sélection
+                  </Button>
+                )}
+              </div>
             </div>
 
             <label className="flex items-center gap-2 text-sm text-slate-600">
@@ -491,15 +499,53 @@ function FormulairePrediction({ onTermine }: { onTermine: () => void }) {
           )}
         </CardContent>
       </Card>
+      </div>
+
+      <Dialog
+        open={selectionOuverte}
+        onClose={() => setSelectionOuverte(false)}
+        title="Sélection des clients à analyser"
+        widthClass="max-w-3xl"
+      >
+        <SelectionClients selection={selection} onChange={setSelection} />
+        <div className="mt-4 flex justify-end border-t border-slate-100 pt-4">
+          <Button type="button" onClick={() => setSelectionOuverte(false)}>
+            Valider la sélection
+          </Button>
+        </div>
+      </Dialog>
     </div>
   );
 }
 
 function ResultatPrediction({ resultat }: { resultat: PredictionRunResult }) {
+  const [clientOuvert, setClientOuvert] = useState<Prediction | null>(null);
+  const [listeOuverte, setListeOuverte] = useState(false);
+
+  const predictions = resultat.predictions;
+  const approche = approcheDuResultat(resultat);
+
+  const repartition: Record<RiskLevel, number> = { LOW: 0, MEDIUM: 0, HIGH: 0 };
+  let sommeScores = 0;
+  let compteurScores = 0;
+  for (const prediction of predictions) {
+    if (prediction.risk_level) repartition[prediction.risk_level] += 1;
+    const score =
+      prediction.fusion_probability ?? prediction.ml_probability ?? prediction.dl_probability;
+    if (score !== null && score !== undefined) {
+      sommeScores += score;
+      compteurScores += 1;
+    }
+  }
+  const total = predictions.length;
+  const scoreMoyen = compteurScores > 0 ? sommeScores / compteurScores : null;
+  const partHaute = total > 0 ? repartition.HIGH / total : 0;
+
   return (
-    <div className="space-y-4 text-sm">
+    <div className="space-y-5 text-sm">
       <dl className="grid grid-cols-2 gap-3">
         <InfoLigne label="Clients traités" valeur={formatEntier(resultat.count)} />
+        <InfoLigne label="Score moyen" valeur={formatPourcentage(scoreMoyen)} />
         {resultat.modality !== undefined && (
           <InfoLigne label="Modalité" valeur={formatTexte(resultat.modality)} />
         )}
@@ -520,10 +566,44 @@ function ResultatPrediction({ resultat }: { resultat: PredictionRunResult }) {
         )}
       </dl>
 
-      {resultat.predictions.length === 0 ? (
+      <div className="space-y-3 rounded-md border border-slate-200 bg-slate-50/60 p-4">
+        <p className="font-medium text-slate-800">Interprétation de l'analyse</p>
+        <p className="text-slate-600">
+          <span className="font-medium text-slate-700">Comment :</span>{' '}
+          {phraseComment(resultat, approche)}
+        </p>
+        <p className="text-slate-600">
+          <span className="font-medium text-slate-700">Quand :</span> {phraseQuand(resultat)}
+        </p>
+        <p className="text-slate-600">
+          <span className="font-medium text-slate-700">Résultat :</span> sur {formatEntier(total)}{' '}
+          client(s) analysé(s), {formatEntier(repartition.HIGH)} présentent un risque élevé (
+          {formatPourcentage(partHaute)}), {formatEntier(repartition.MEDIUM)} un risque moyen et{' '}
+          {formatEntier(repartition.LOW)} un risque faible.
+        </p>
+        <p className="font-medium text-slate-700">{conclusionInterpretation(total, repartition.HIGH)}</p>
+        <p className="text-xs text-slate-500">
+          L'interprétation s'appuie sur les scores produits par les modèles et sur les données
+          observées de chaque client. Une contribution ou une corrélation ne constitue pas une preuve
+          de causalité.
+        </p>
+      </div>
+
+      {total === 0 ? (
         <EmptyState titre="Aucune prédiction renvoyée" />
       ) : (
-        <div className="max-h-80 overflow-auto">
+        <Button size="sm" variant="outline" onClick={() => setListeOuverte(true)}>
+          Afficher la liste des clients et le statut de risque ({formatEntier(total)})
+        </Button>
+      )}
+
+      <Dialog
+        open={listeOuverte}
+        onClose={() => setListeOuverte(false)}
+        title="Clients analysés et statut de risque"
+        widthClass="max-w-5xl"
+      >
+        <div className="max-h-[70vh] overflow-auto">
           <Table>
             <TableHead>
               <TableRow>
@@ -532,11 +612,12 @@ function ResultatPrediction({ resultat }: { resultat: PredictionRunResult }) {
                 <TableHeaderCell>ML</TableHeaderCell>
                 <TableHeaderCell>DL</TableHeaderCell>
                 <TableHeaderCell>Niveau</TableHeaderCell>
+                <TableHeaderCell>Interprétation</TableHeaderCell>
               </TableRow>
             </TableHead>
             <TableBody>
-              {resultat.predictions.map((prediction) => (
-                <TableRow key={prediction.id}>
+              {predictions.map((prediction) => (
+                <TableRow key={prediction.customer_id}>
                   <TableCell className="font-medium text-slate-800">{prediction.customer_id}</TableCell>
                   <TableCell>{formatPourcentage(prediction.fusion_probability)}</TableCell>
                   <TableCell>{formatPourcentage(prediction.ml_probability)}</TableCell>
@@ -546,14 +627,446 @@ function ResultatPrediction({ resultat }: { resultat: PredictionRunResult }) {
                       {label(RISK_LABELS, prediction.risk_level)}
                     </Badge>
                   </TableCell>
+                  <TableCell>
+                    <Button size="sm" variant="outline" onClick={() => setClientOuvert(prediction)}>
+                      Interpréter
+                    </Button>
+                  </TableCell>
                 </TableRow>
               ))}
             </TableBody>
           </Table>
         </div>
+      </Dialog>
+
+      <Dialog
+        open={clientOuvert !== null}
+        onClose={() => setClientOuvert(null)}
+        title={clientOuvert ? `Interprétation — client ${clientOuvert.customer_id}` : 'Interprétation'}
+      >
+        {clientOuvert && (
+          <InterpretationClient prediction={clientOuvert} approche={approche} resultat={resultat} />
+        )}
+      </Dialog>
+    </div>
+  );
+}
+
+// --------------------------------------------------------------------
+// Sélection des clients (cases à cocher)
+// --------------------------------------------------------------------
+function SelectionClients({
+  selection,
+  onChange,
+}: {
+  selection: string[];
+  onChange: (ids: string[]) => void;
+}) {
+  const [page, setPage] = useState(1);
+  const [recherche, setRecherche] = useState('');
+
+  const clientsAsync = useAsync(
+    () =>
+      api.listCustomers({
+        page,
+        page_size: 20,
+        search: recherche.trim() || undefined,
+      }),
+    [page, recherche],
+  );
+
+  const selectionSet = new Set(selection);
+  const clients = clientsAsync.donnees?.items ?? [];
+  const pageEntiereSelectionnee =
+    clients.length > 0 && clients.every((client) => selectionSet.has(client.customer_id));
+
+  const basculerClient = (customerId: string) => {
+    const suivant = new Set(selectionSet);
+    if (suivant.has(customerId)) suivant.delete(customerId);
+    else suivant.add(customerId);
+    onChange(Array.from(suivant));
+  };
+
+  const basculerPage = () => {
+    const suivant = new Set(selectionSet);
+    if (pageEntiereSelectionnee) clients.forEach((client) => suivant.delete(client.customer_id));
+    else clients.forEach((client) => suivant.add(client.customer_id));
+    onChange(Array.from(suivant));
+  };
+
+  return (
+    <div className="space-y-3">
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <p className="text-sm text-slate-600">
+          {selection.length > 0 ? (
+            <>
+              <span className="font-medium text-slate-800">{formatEntier(selection.length)}</span>{' '}
+              client(s) sélectionné(s) pour l'analyse ciblée.
+            </>
+          ) : (
+            'Aucun client sélectionné : tous les clients disponibles seront analysés.'
+          )}
+        </p>
+        {selection.length > 0 && (
+          <Button size="sm" variant="ghost" onClick={() => onChange([])}>
+            Effacer la sélection
+          </Button>
+        )}
+      </div>
+
+      <Input
+        label="Rechercher un client"
+        name="recherche_clients"
+        value={recherche}
+        placeholder="Ex. : C-1001"
+        onChange={(event) => {
+          setRecherche(event.target.value);
+          setPage(1);
+        }}
+      />
+
+      {clientsAsync.chargement && <Chargement hauteur="h-24" />}
+      {clientsAsync.erreur && (
+        <Alert variant="error" title="Chargement impossible">
+          {clientsAsync.erreur}
+        </Alert>
+      )}
+      {!clientsAsync.chargement && !clientsAsync.erreur && clients.length === 0 && (
+        <EmptyState
+          titre="Aucun client"
+          description="Aucun client ne correspond à la recherche."
+        />
+      )}
+
+      {clients.length > 0 && (
+        <>
+          <div className="max-h-64 overflow-auto rounded-md border border-slate-100">
+            <Table>
+              <TableHead>
+                <TableRow>
+                  <TableHeaderCell className="w-10">
+                    <input
+                      type="checkbox"
+                      aria-label="Sélectionner les clients de cette page"
+                      checked={pageEntiereSelectionnee}
+                      onChange={basculerPage}
+                      className="h-4 w-4 rounded border-slate-300"
+                    />
+                  </TableHeaderCell>
+                  <TableHeaderCell>Client</TableHeaderCell>
+                  <TableHeaderCell>Contrat</TableHeaderCell>
+                  <TableHeaderCell>Ancienneté</TableHeaderCell>
+                  <TableHeaderCell>Réclamations</TableHeaderCell>
+                  <TableHeaderCell>Étiquette</TableHeaderCell>
+                </TableRow>
+              </TableHead>
+              <TableBody>
+                {clients.map((client) => (
+                  <TableRow key={client.id}>
+                    <TableCell>
+                      <input
+                        type="checkbox"
+                        aria-label={`Sélectionner ${client.customer_id}`}
+                        checked={selectionSet.has(client.customer_id)}
+                        onChange={() => basculerClient(client.customer_id)}
+                        className="h-4 w-4 rounded border-slate-300"
+                      />
+                    </TableCell>
+                    <TableCell className="font-medium text-slate-800">{client.customer_id}</TableCell>
+                    <TableCell>{formatTexte(client.contract_type)}</TableCell>
+                    <TableCell>{formatEntier(client.tenure)}</TableCell>
+                    <TableCell>{formatEntier(client.number_of_complaints)}</TableCell>
+                    <TableCell>
+                      <Badge variant={client.churn_label ? 'danger' : 'neutral'}>
+                        {formatBooleen(client.churn_label)}
+                      </Badge>
+                    </TableCell>
+                  </TableRow>
+                ))}
+              </TableBody>
+            </Table>
+          </div>
+          {clientsAsync.donnees && <Pagination meta={clientsAsync.donnees.meta} onChange={setPage} />}
+        </>
       )}
     </div>
   );
+}
+
+// --------------------------------------------------------------------
+// Interprétation d'une prédiction (comment / pourquoi / quand)
+// --------------------------------------------------------------------
+function InterpretationClient({
+  prediction,
+  approche,
+  resultat,
+}: {
+  prediction: Prediction;
+  approche: Approach | null;
+  resultat: PredictionRunResult;
+}) {
+  const client = prediction.customer ?? null;
+  const score =
+    prediction.fusion_probability ?? prediction.ml_probability ?? prediction.dl_probability;
+  const facteurs = facteursObserves(client);
+
+  const [explications, setExplications] = useState<ExplanationSet | null>(null);
+  const [erreur, setErreur] = useState<string | null>(null);
+  const [chargement, setChargement] = useState(false);
+
+  const persistant =
+    typeof prediction.id === 'number' && Number.isInteger(prediction.id) && prediction.id > 0;
+
+  const chargerExplications = async () => {
+    setErreur(null);
+    setChargement(true);
+    try {
+      setExplications(await api.generateExplanations(prediction.id, 5));
+    } catch (error: unknown) {
+      setErreur(messageErreur(error));
+    } finally {
+      setChargement(false);
+    }
+  };
+
+  return (
+    <div className="space-y-5 text-sm">
+      <dl className="grid grid-cols-2 gap-3 sm:grid-cols-3">
+        <InfoLigne label="Client" valeur={prediction.customer_id} />
+        <InfoLigne label="Score" valeur={formatPourcentage(score)} />
+        <InfoLigne label="Niveau de risque" valeur={label(RISK_LABELS, prediction.risk_level)} />
+        <InfoLigne
+          label="Classe prédite (désabonnement)"
+          valeur={formatBooleen(prediction.predicted_class)}
+        />
+        <InfoLigne label="Approche" valeur={approche ? APPROACH_LABELS[approche] : NON_DISPONIBLE} />
+        <InfoLigne label="Date de calcul" valeur={formatDateHeure(prediction.created_at)} />
+      </dl>
+
+      <section>
+        <p className="font-medium text-slate-700">Comment ce score est obtenu</p>
+        <p className="text-slate-600">{phraseComment(resultat, approche)}</p>
+      </section>
+
+      <section>
+        <p className="font-medium text-slate-700">Pourquoi ce résultat</p>
+        {client ? (
+          <>
+            <p className="text-slate-600">
+              Le modèle s'appuie sur les données structurées du client (et, le cas échéant, sur ses
+              textes). Variables observées pour ce client :
+            </p>
+            <ul className="mt-2 list-disc space-y-1 pl-5 text-slate-600">
+              {facteurs.length > 0 ? (
+                facteurs.map((facteur) => <li key={facteur}>{facteur}</li>)
+              ) : (
+                <li>Aucune variable structurée renseignée.</li>
+              )}
+            </ul>
+            <p className="mt-2 text-xs text-slate-500">
+              Lecture : {interpretationNiveau(prediction.risk_level)}
+            </p>
+          </>
+        ) : (
+          <p className="text-slate-500">
+            Aucune donnée structurée n'est disponible pour ce client ; le score repose uniquement sur
+            ses textes (le cas échéant).
+          </p>
+        )}
+      </section>
+
+      <section className="space-y-2">
+        <p className="font-medium text-slate-700">Détail des contributions du modèle (optionnel)</p>
+        <p className="text-slate-600">
+          Calculez l'explication détaillée pour voir les variables (ML) ou les mots (DL) qui ont pesé
+          sur ce score.
+        </p>
+        {erreur && <Alert variant="error">{erreur}</Alert>}
+        {persistant ? (
+          <Button size="sm" variant="outline" loading={chargement} onClick={chargerExplications}>
+            Calculer l'explication détaillée
+          </Button>
+        ) : (
+          <Alert variant="warning">
+            Cette prédiction n'a pas été enregistrée : l'explication détaillée nécessite de la
+            persister (cochez « Enregistrer les prédictions en base »).
+          </Alert>
+        )}
+        {explications && <ListeContributions ensemble={explications} />}
+      </section>
+
+      <Alert variant="info">
+        Les contributions décrivent l'influence des variables sur le score du modèle ; elles ne
+        constituent pas une preuve de causalité.
+      </Alert>
+    </div>
+  );
+}
+
+function ListeContributions({ ensemble }: { ensemble: ExplanationSet }) {
+  const ml = [...ensemble.ml_explanations]
+    .sort((a, b) => Math.abs(b.feature_contribution ?? 0) - Math.abs(a.feature_contribution ?? 0))
+    .slice(0, 5);
+  const dl = [...ensemble.dl_explanations]
+    .sort(
+      (a, b) =>
+        (b.feature_contribution ?? Number.NEGATIVE_INFINITY) -
+        (a.feature_contribution ?? Number.NEGATIVE_INFINITY),
+    )
+    .slice(0, 5);
+
+  if (ml.length === 0 && dl.length === 0 && ensemble.fusion_explanations.length === 0) {
+    return (
+      <p className="text-slate-500">
+        Aucune contribution n'a pu être calculée (données ou modèle indisponibles).
+      </p>
+    );
+  }
+
+  return (
+    <div className="space-y-3">
+      {ml.length > 0 && <BlocContributions titre="Variables les plus influentes (ML / SHAP)" items={ml} />}
+      {dl.length > 0 && <BlocContributions titre="Mots les plus influents (DL)" items={dl} />}
+      {ensemble.fusion_explanations.length > 0 && (
+        <BlocContributions titre="Répartition ML / DL (fusion)" items={ensemble.fusion_explanations} />
+      )}
+    </div>
+  );
+}
+
+function BlocContributions({ titre, items }: { titre: string; items: Explanation[] }) {
+  return (
+    <div>
+      <p className="text-xs font-semibold uppercase tracking-wide text-slate-500">{titre}</p>
+      <ul className="mt-1 space-y-1">
+        {items.map((item) => {
+          const direction =
+            typeof item.explanation_details?.direction === 'string'
+              ? item.explanation_details.direction
+              : null;
+          return (
+            <li
+              key={item.id}
+              className="flex items-center justify-between gap-3 border-b border-slate-100 py-1 last:border-0"
+            >
+              <span className="text-slate-700">{item.feature_name}</span>
+              <span className="text-slate-500">
+                {formatNombre(item.feature_contribution, 4)}
+                {direction ? ` — ${DIRECTION_LABELS[direction] ?? direction}` : ''}
+              </span>
+            </li>
+          );
+        })}
+      </ul>
+    </div>
+  );
+}
+
+// --------------------------------------------------------------------
+// Aides à l'interprétation
+// --------------------------------------------------------------------
+function approcheDuResultat(resultat: PredictionRunResult): Approach | null {
+  if (resultat.modality === 'ML') return 'ML';
+  if (resultat.modality === 'DL') return 'DL';
+  if (resultat.strategy !== undefined || resultat.models?.fusion) return 'FUSION';
+  return null;
+}
+
+function phraseComment(resultat: PredictionRunResult, approche: Approach | null): string {
+  const morceaux: string[] = [];
+  morceaux.push(
+    `le score est produit par l'approche « ${approche ? APPROACH_LABELS[approche] : 'modèle de prédiction'} ».`,
+  );
+
+  if (resultat.model) {
+    morceaux.push(
+      `Modèle : ${label(ML_ALGORITHM_LABELS, resultat.model.algorithm)} (version ${formatTexte(
+        resultat.model.version,
+      )}).`,
+    );
+  } else if (resultat.models) {
+    const details: string[] = [];
+    if (resultat.models.ml) {
+      details.push(
+        `ML ${label(ML_ALGORITHM_LABELS, resultat.models.ml.algorithm)} (v${resultat.models.ml.version})`,
+      );
+    }
+    if (resultat.models.dl) {
+      details.push(
+        `DL ${label(ML_ALGORITHM_LABELS, resultat.models.dl.algorithm)} (v${resultat.models.dl.version})`,
+      );
+    }
+    if (resultat.models.fusion) {
+      details.push(
+        `fusion ${label(ML_ALGORITHM_LABELS, resultat.models.fusion.algorithm)} (v${resultat.models.fusion.version})`,
+      );
+    }
+    if (details.length > 0) morceaux.push(`Modèles : ${details.join(', ')}.`);
+  }
+
+  if (resultat.strategy) {
+    let texte = `La fusion combine le score ML et le score DL (stratégie « ${label(
+      ML_ALGORITHM_LABELS,
+      resultat.strategy,
+    )} »`;
+    if (resultat.alpha !== undefined && resultat.beta !== undefined) {
+      texte += `, poids α = ${formatNombre(resultat.alpha, 2)}, β = ${formatNombre(resultat.beta, 2)}`;
+    }
+    texte += ').';
+    morceaux.push(texte);
+  }
+
+  morceaux.push(
+    'Le score est une probabilité entre 0 et 1 : plus il est proche de 1, plus le risque de désabonnement estimé est élevé.',
+  );
+  return morceaux.join(' ');
+}
+
+function phraseQuand(resultat: PredictionRunResult): string {
+  const premier = resultat.predictions[0];
+  const date = premier ? formatDateHeure(premier.created_at) : NON_DISPONIBLE;
+  const version =
+    premier?.model_version != null ? ` Version du modèle : ${formatTexte(premier.model_version)}.` : '';
+  const duree =
+    resultat.duration_seconds !== undefined
+      ? ` Durée du calcul : ${formatNombre(resultat.duration_seconds, 2)} s.`
+      : '';
+  return `le résultat a été calculé le ${date}.${version}${duree}`;
+}
+
+function conclusionInterpretation(total: number, haute: number): string {
+  if (total === 0) return 'Aucun client n\u2019a pu être analysé.';
+  if (haute === 0)
+    return 'Aucun client ne présente un risque élevé : aucune action prioritaire n\u2019est requise.';
+  return `${formatEntier(haute)} client(s) à risque élevé à prioriser (relance préventive ou offre de fidélisation).`;
+}
+
+function facteursObserves(client: Customer | null | undefined): string[] {
+  if (!client) return [];
+  const facteurs: string[] = [];
+  if (client.contract_type) facteurs.push(`Type de contrat : ${client.contract_type}`);
+  if (client.tenure !== null && client.tenure !== undefined) {
+    facteurs.push(`Ancienneté : ${formatEntier(client.tenure)} mois`);
+  }
+  if (client.number_of_complaints !== null && client.number_of_complaints !== undefined) {
+    facteurs.push(`Réclamations enregistrées : ${formatEntier(client.number_of_complaints)}`);
+  }
+  if (client.monthly_charges !== null && client.monthly_charges !== undefined) {
+    facteurs.push(`Facture mensuelle : ${formatNombre(client.monthly_charges, 2)} €`);
+  }
+  if (client.internet_service) facteurs.push(`Service Internet : ${client.internet_service}`);
+  if (client.payment_method) facteurs.push(`Mode de paiement : ${client.payment_method}`);
+  if (client.age !== null && client.age !== undefined) {
+    facteurs.push(`Âge : ${formatEntier(client.age)} ans`);
+  }
+  return facteurs;
+}
+
+function interpretationNiveau(niveau: RiskLevel | null | undefined): string {
+  if (niveau === 'HIGH') return 'risque élevé — contacter le client en priorité.';
+  if (niveau === 'MEDIUM') return 'risque modéré — une relance préventive est conseillée.';
+  if (niveau === 'LOW') return 'risque faible — aucune action urgente.';
+  return NON_DISPONIBLE;
 }
 
 // Les coefficients de fusion (alpha/beta) sont des ratios entre 0 et 1.
