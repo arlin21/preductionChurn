@@ -1,6 +1,8 @@
-import { useState, type FormEvent } from 'react';
+import { useMemo, useState, type FormEvent } from 'react';
 import { api, messageErreur } from '../lib/api';
 import { useAsync } from '../hooks/useAsync';
+import { useSyntheseVocale } from '../hooks/useSyntheseVocale';
+import { useNotification } from '../context/NotificationContext';
 import { Alert } from '../components/ui/Alert';
 import { Badge } from '../components/ui/Badge';
 import { Button } from '../components/ui/Button';
@@ -11,7 +13,9 @@ import { EmptyState } from '../components/ui/EmptyState';
 import { InfoLigne } from '../components/ui/InfoLigne';
 import { Input } from '../components/ui/Input';
 import { Pagination } from '../components/ui/Pagination';
+import { ProgressBar } from '../components/ui/ProgressBar';
 import { Select } from '../components/ui/Select';
+import { StatCard } from '../components/ui/StatCard';
 import { Tabs } from '../components/ui/Tabs';
 import {
   Table,
@@ -524,36 +528,78 @@ function ResultatPrediction({ resultat }: { resultat: PredictionRunResult }) {
 
   const predictions = resultat.predictions;
   const approche = approcheDuResultat(resultat);
-
-  const repartition: Record<RiskLevel, number> = { LOW: 0, MEDIUM: 0, HIGH: 0 };
-  let sommeScores = 0;
-  let compteurScores = 0;
-  for (const prediction of predictions) {
-    if (prediction.risk_level) repartition[prediction.risk_level] += 1;
-    const score =
-      prediction.fusion_probability ?? prediction.ml_probability ?? prediction.dl_probability;
-    if (score !== null && score !== undefined) {
-      sommeScores += score;
-      compteurScores += 1;
-    }
-  }
-  const total = predictions.length;
-  const scoreMoyen = compteurScores > 0 ? sommeScores / compteurScores : null;
+  const { repartition, scoreMoyen, total } = agregerPredictions(predictions);
   const partHaute = total > 0 ? repartition.HIGH / total : 0;
+
+  const niveauGlobal: RiskLevel | null =
+    total === 0 ? null : partHaute >= 0.5 ? 'HIGH' : partHaute >= 0.2 ? 'MEDIUM' : 'LOW';
+
+  const texteInterpretation = [
+    "Interprétation de l'analyse.",
+    phraseComment(resultat, approche),
+    phraseQuand(resultat),
+    `Sur ${formatEntier(total)} client(s) analysé(s), ${formatEntier(repartition.HIGH)} présentent un risque élevé (${formatPourcentage(partHaute)}), ${formatEntier(repartition.MEDIUM)} un risque moyen et ${formatEntier(repartition.LOW)} un risque faible.`,
+    conclusionInterpretation(total, repartition.HIGH),
+    "Cette interprétation s'appuie sur les scores produits par les modèles et sur les données observées de chaque client. Une contribution ou une corrélation ne constitue pas une preuve de causalité.",
+  ].join(' ');
 
   return (
     <div className="space-y-5 text-sm">
-      <dl className="grid grid-cols-2 gap-3">
-        <InfoLigne label="Clients traités" valeur={formatEntier(resultat.count)} />
-        <InfoLigne label="Score moyen" valeur={formatPourcentage(scoreMoyen)} />
+      {/* Bandeau de synthèse */}
+      <div className="rounded-xl border border-slate-200 bg-gradient-to-br from-brand-50 via-white to-white p-5">
+        <div className="flex flex-wrap items-start justify-between gap-4">
+          <div>
+            <p className="text-xs font-medium uppercase tracking-wide text-slate-500">
+              Risque moyen estimé
+            </p>
+            <p className="mt-1 text-4xl font-bold text-slate-800">{formatPourcentage(scoreMoyen)}</p>
+            <p className="mt-1 text-slate-500">
+              {formatEntier(total)} client(s) analysé(s)
+              {resultat.duration_seconds !== undefined
+                ? ` · durée ${formatNombre(resultat.duration_seconds, 2)} s`
+                : ''}
+            </p>
+          </div>
+          <div className="text-right">
+            <p className="mb-1 text-xs font-medium uppercase tracking-wide text-slate-500">
+              Niveau global
+            </p>
+            <Badge variant={varianteRisque(niveauGlobal)} className="px-3 py-1 text-sm">
+              {niveauGlobal ? label(RISK_LABELS, niveauGlobal) : NON_DISPONIBLE}
+            </Badge>
+          </div>
+        </div>
+        <div className="mt-4">
+          <ProgressBar
+            value={Math.round(partHaute * 100)}
+            label={`Part de clients à risque élevé — ${formatPourcentage(partHaute)}`}
+          />
+        </div>
+      </div>
+
+      {/* Indicateurs clés */}
+      <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
+        <StatCard label="Risque élevé" valeur={formatEntier(repartition.HIGH)} accent="rouge" />
+        <StatCard label="Risque moyen" valeur={formatEntier(repartition.MEDIUM)} accent="ambre" />
+        <StatCard label="Risque faible" valeur={formatEntier(repartition.LOW)} accent="vert" />
+        <StatCard label="Score moyen" valeur={formatPourcentage(scoreMoyen)} accent="indigo" />
+      </div>
+
+      {/* Répartition visuelle */}
+      <div className="space-y-2 rounded-md border border-slate-200 bg-white p-4">
+        <p className="font-medium text-slate-800">Répartition par niveau</p>
+        <BarreRepartition label="Risque élevé" valeur={repartition.HIGH} total={total} couleur="bg-red-500" />
+        <BarreRepartition label="Risque moyen" valeur={repartition.MEDIUM} total={total} couleur="bg-amber-500" />
+        <BarreRepartition label="Risque faible" valeur={repartition.LOW} total={total} couleur="bg-emerald-500" />
+      </div>
+
+      {/* Paramètres techniques */}
+      <dl className="grid grid-cols-2 gap-3 sm:grid-cols-3">
         {resultat.modality !== undefined && (
           <InfoLigne label="Modalité" valeur={formatTexte(resultat.modality)} />
         )}
         {resultat.strategy !== undefined && (
           <InfoLigne label="Stratégie de fusion" valeur={formatTexte(resultat.strategy)} />
-        )}
-        {resultat.duration_seconds !== undefined && (
-          <InfoLigne label="Durée" valeur={`${formatNombre(resultat.duration_seconds, 2)} s`} />
         )}
         {resultat.alpha !== undefined && (
           <InfoLigne label="Alpha" valeur={formatNombreOuPourcentage(resultat.alpha)} />
@@ -566,8 +612,12 @@ function ResultatPrediction({ resultat }: { resultat: PredictionRunResult }) {
         )}
       </dl>
 
+      {/* Interprétation + lecture vocale */}
       <div className="space-y-3 rounded-md border border-slate-200 bg-slate-50/60 p-4">
-        <p className="font-medium text-slate-800">Interprétation de l'analyse</p>
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <p className="font-medium text-slate-800">Interprétation de l'analyse</p>
+          <CommandeVocale texte={texteInterpretation} />
+        </div>
         <p className="text-slate-600">
           <span className="font-medium text-slate-700">Comment :</span>{' '}
           {phraseComment(resultat, approche)}
@@ -603,40 +653,12 @@ function ResultatPrediction({ resultat }: { resultat: PredictionRunResult }) {
         title="Clients analysés et statut de risque"
         widthClass="max-w-5xl"
       >
-        <div className="max-h-[70vh] overflow-auto">
-          <Table>
-            <TableHead>
-              <TableRow>
-                <TableHeaderCell>Client</TableHeaderCell>
-                <TableHeaderCell>Fusion</TableHeaderCell>
-                <TableHeaderCell>ML</TableHeaderCell>
-                <TableHeaderCell>DL</TableHeaderCell>
-                <TableHeaderCell>Niveau</TableHeaderCell>
-                <TableHeaderCell>Interprétation</TableHeaderCell>
-              </TableRow>
-            </TableHead>
-            <TableBody>
-              {predictions.map((prediction) => (
-                <TableRow key={prediction.customer_id}>
-                  <TableCell className="font-medium text-slate-800">{prediction.customer_id}</TableCell>
-                  <TableCell>{formatPourcentage(prediction.fusion_probability)}</TableCell>
-                  <TableCell>{formatPourcentage(prediction.ml_probability)}</TableCell>
-                  <TableCell>{formatPourcentage(prediction.dl_probability)}</TableCell>
-                  <TableCell>
-                    <Badge variant={varianteRisque(prediction.risk_level)}>
-                      {label(RISK_LABELS, prediction.risk_level)}
-                    </Badge>
-                  </TableCell>
-                  <TableCell>
-                    <Button size="sm" variant="outline" onClick={() => setClientOuvert(prediction)}>
-                      Interpréter
-                    </Button>
-                  </TableCell>
-                </TableRow>
-              ))}
-            </TableBody>
-          </Table>
-        </div>
+        <TableauResultats
+          predictions={predictions}
+          resultat={resultat}
+          approche={approche}
+          onInterpreter={(prediction) => setClientOuvert(prediction)}
+        />
       </Dialog>
 
       <Dialog
@@ -648,6 +670,261 @@ function ResultatPrediction({ resultat }: { resultat: PredictionRunResult }) {
           <InterpretationClient prediction={clientOuvert} approche={approche} resultat={resultat} />
         )}
       </Dialog>
+    </div>
+  );
+}
+
+// --------------------------------------------------------------------
+// Tableau des résultats : filtrage, indicateurs et export CSV / PDF
+// --------------------------------------------------------------------
+function TableauResultats({
+  predictions,
+  resultat,
+  approche,
+  onInterpreter,
+}: {
+  predictions: Prediction[];
+  resultat: PredictionRunResult;
+  approche: Approach | null;
+  onInterpreter: (prediction: Prediction) => void;
+}) {
+  const [recherche, setRecherche] = useState('');
+  const [niveau, setNiveau] = useState('');
+  const { notifier } = useNotification();
+
+  const filtrees = useMemo(() => {
+    const terme = recherche.trim().toLowerCase();
+    return predictions.filter((prediction) => {
+      const okNiveau = !niveau || prediction.risk_level === niveau;
+      const okRecherche = !terme || prediction.customer_id.toLowerCase().includes(terme);
+      return okNiveau && okRecherche;
+    });
+  }, [predictions, recherche, niveau]);
+
+  const agregat = agregerPredictions(filtrees);
+  const indicateurs = indicateursAnalyse(resultat, approche, agregat);
+
+  const entetes = [
+    'Client',
+    'Score fusion',
+    'Score ML',
+    'Score DL',
+    'Niveau',
+    'Classe prédite',
+    'Version du modèle',
+    'Date',
+  ];
+  const lignes = filtrees.map((prediction) => [
+    prediction.customer_id,
+    formatPourcentage(prediction.fusion_probability),
+    formatPourcentage(prediction.ml_probability),
+    formatPourcentage(prediction.dl_probability),
+    label(RISK_LABELS, prediction.risk_level),
+    formatBooleen(prediction.predicted_class),
+    formatTexte(prediction.model_version),
+    formatDateHeure(prediction.created_at),
+  ]);
+
+  const horodatage = new Date().toISOString().slice(0, 19).replace(/[:T]/g, '-');
+  const nomFichier = `analyse-churn-${horodatage}`;
+
+  const exporterCsv = () => {
+    const contenu = [
+      ["Export d'analyse de prédiction du désabonnement"],
+      ...indicateurs.map(([cle, valeur]) => [cle, valeur]),
+      [],
+      entetes,
+      ...lignes,
+    ];
+    telechargerFichier(`${nomFichier}.csv`, versLignesCsv(contenu), 'text/csv;charset=utf-8');
+    notifier(
+      `${formatEntier(filtrees.length)} ligne(s) exportée(s) en CSV le ${formatDateHeure(new Date().toISOString())}.`,
+      { variant: 'success', titre: 'Export CSV terminé' },
+    );
+  };
+
+  const exporterPdf = () => {
+    const blocIndicateurs = `<div class="indicateurs">${indicateurs
+      .map(([cle, valeur]) => `<div class="indicateur">${cle}<b>${valeur}</b></div>`)
+      .join('')}</div>`;
+    const ouverture = imprimerPdf(
+      "Analyse de prédiction du désabonnement — résultats par client",
+      blocIndicateurs,
+      entetes,
+      lignes.map((ligne) => ligne.map(String)),
+    );
+    if (ouverture) {
+      notifier(
+        `${formatEntier(filtrees.length)} ligne(s) prête(s) pour l'export PDF le ${formatDateHeure(new Date().toISOString())}.`,
+        { variant: 'success', titre: 'Export PDF prêt' },
+      );
+    } else {
+      notifier(
+        "Impossible d'ouvrir la fenêtre d'impression. Autorisez les fenêtres pop-up puis réessayez.",
+        { variant: 'error', titre: 'Export PDF bloqué' },
+      );
+    }
+  };
+
+  return (
+    <div className="space-y-4">
+      <div className="flex flex-wrap items-end gap-3">
+        <div className="min-w-[12rem] flex-1">
+          <Input
+            label="Filtrer par client"
+            name="filtre_client"
+            value={recherche}
+            placeholder="Ex. : C-1001"
+            onChange={(event) => setRecherche(event.target.value)}
+          />
+        </div>
+        <div className="min-w-[12rem]">
+          <Select
+            label="Filtrer par niveau"
+            name="filtre_niveau_dialog"
+            placeholder="Tous les niveaux"
+            options={OPTIONS_NIVEAU}
+            value={niveau}
+            onChange={(event) => setNiveau(event.target.value)}
+          />
+        </div>
+        <div className="flex flex-wrap gap-2">
+          <Button
+            size="sm"
+            variant="ghost"
+            onClick={() => {
+              setRecherche('');
+              setNiveau('');
+            }}
+          >
+            Réinitialiser
+          </Button>
+          <Button size="sm" variant="secondary" onClick={exporterCsv}>
+            Exporter en CSV
+          </Button>
+          <Button size="sm" variant="secondary" onClick={exporterPdf}>
+            Exporter en PDF
+          </Button>
+        </div>
+      </div>
+
+      <div className="rounded-md border border-slate-200 bg-slate-50/60 px-3 py-2 text-xs text-slate-600">
+        <span className="font-medium text-slate-700">
+          {formatEntier(filtrees.length)} / {formatEntier(predictions.length)}
+        </span>{' '}
+        client(s) affiché(s) — risque élevé : {formatEntier(agregat.repartition.HIGH)}, moyen :{' '}
+        {formatEntier(agregat.repartition.MEDIUM)}, faible : {formatEntier(agregat.repartition.LOW)},
+        score moyen : {formatPourcentage(agregat.scoreMoyen)}.
+      </div>
+
+      <div className="max-h-[55vh] overflow-auto">
+        <Table>
+          <TableHead>
+            <TableRow>
+              <TableHeaderCell>Client</TableHeaderCell>
+              <TableHeaderCell>Fusion</TableHeaderCell>
+              <TableHeaderCell>ML</TableHeaderCell>
+              <TableHeaderCell>DL</TableHeaderCell>
+              <TableHeaderCell>Niveau</TableHeaderCell>
+              <TableHeaderCell>Interprétation</TableHeaderCell>
+            </TableRow>
+          </TableHead>
+          <TableBody>
+            {filtrees.map((prediction) => (
+              <TableRow key={prediction.customer_id}>
+                <TableCell className="font-medium text-slate-800">{prediction.customer_id}</TableCell>
+                <TableCell>{formatPourcentage(prediction.fusion_probability)}</TableCell>
+                <TableCell>{formatPourcentage(prediction.ml_probability)}</TableCell>
+                <TableCell>{formatPourcentage(prediction.dl_probability)}</TableCell>
+                <TableCell>
+                  <Badge variant={varianteRisque(prediction.risk_level)}>
+                    {label(RISK_LABELS, prediction.risk_level)}
+                  </Badge>
+                </TableCell>
+                <TableCell>
+                  <Button size="sm" variant="outline" onClick={() => onInterpreter(prediction)}>
+                    Interpréter
+                  </Button>
+                </TableCell>
+              </TableRow>
+            ))}
+          </TableBody>
+        </Table>
+        {filtrees.length === 0 && (
+          <EmptyState
+            titre="Aucun client"
+            description="Aucun client ne correspond aux filtres appliqués."
+          />
+        )}
+      </div>
+    </div>
+  );
+}
+
+// --------------------------------------------------------------------
+// Lecture vocale de l'interprétation (voix au choix)
+// --------------------------------------------------------------------
+function CommandeVocale({ texte }: { texte: string }) {
+  const { supporte, voix, setVoix, voixDisponibles, enLecture, parler, arreter } = useSyntheseVocale();
+
+  if (!supporte) {
+    return (
+      <span className="text-xs text-slate-400">
+        Lecture vocale non prise en charge par ce navigateur.
+      </span>
+    );
+  }
+
+  return (
+    <div className="flex flex-wrap items-center gap-2">
+      {voixDisponibles.length > 1 && (
+        <select
+          aria-label="Choix de la voix"
+          value={voix}
+          onChange={(event) => setVoix(event.target.value)}
+          className="rounded-md border border-slate-300 bg-white px-2 py-1 text-xs text-slate-700 focus:border-brand-500 focus:outline-none"
+        >
+          {voixDisponibles.map((item) => (
+            <option key={item.name} value={item.name}>
+              {item.name} ({item.lang})
+            </option>
+          ))}
+        </select>
+      )}
+      {enLecture ? (
+        <Button size="sm" variant="outline" onClick={arreter}>
+          Arrêter la lecture
+        </Button>
+      ) : (
+        <Button size="sm" variant="outline" onClick={() => parler(texte)}>
+          Écouter l'interprétation
+        </Button>
+      )}
+    </div>
+  );
+}
+
+function BarreRepartition({
+  label: libelle,
+  valeur,
+  total,
+  couleur,
+}: {
+  label: string;
+  valeur: number;
+  total: number;
+  couleur: string;
+}) {
+  const pourcentage = total > 0 ? Math.round((valeur / total) * 100) : 0;
+  return (
+    <div className="flex items-center gap-3">
+      <span className="w-28 shrink-0 text-slate-600">{libelle}</span>
+      <div className="h-2.5 flex-1 overflow-hidden rounded-full bg-slate-100">
+        <div className={`h-full rounded-full ${couleur} transition-all`} style={{ width: `${pourcentage}%` }} />
+      </div>
+      <span className="w-28 shrink-0 text-right text-slate-500">
+        {formatEntier(valeur)} ({pourcentage} %)
+      </span>
     </div>
   );
 }
@@ -1072,4 +1349,159 @@ function interpretationNiveau(niveau: RiskLevel | null | undefined): string {
 // Les coefficients de fusion (alpha/beta) sont des ratios entre 0 et 1.
 function formatNombreOuPourcentage(valeur: number): string {
   return formatPourcentage(valeur, 4);
+}
+
+// --------------------------------------------------------------------
+// Agrégation et export des résultats
+// --------------------------------------------------------------------
+interface AgregatPredictions {
+  repartition: { HIGH: number; MEDIUM: number; LOW: number };
+  scoreMoyen: number;
+  total: number;
+}
+
+function agregerPredictions(predictions: Prediction[]): AgregatPredictions {
+  const repartition = { HIGH: 0, MEDIUM: 0, LOW: 0 };
+  let somme = 0;
+  let compte = 0;
+  for (const prediction of predictions) {
+    if (prediction.risk_level === 'HIGH') repartition.HIGH += 1;
+    else if (prediction.risk_level === 'MEDIUM') repartition.MEDIUM += 1;
+    else if (prediction.risk_level === 'LOW') repartition.LOW += 1;
+    const score =
+      prediction.fusion_probability ?? prediction.ml_probability ?? prediction.dl_probability;
+    if (typeof score === 'number' && Number.isFinite(score)) {
+      somme += score;
+      compte += 1;
+    }
+  }
+  return {
+    repartition,
+    scoreMoyen: compte > 0 ? somme / compte : 0,
+    total: predictions.length,
+  };
+}
+
+function indicateursAnalyse(
+  resultat: PredictionRunResult,
+  approche: Approach | null,
+  agregat: AgregatPredictions,
+): [string, string][] {
+  const indicateurs: [string, string][] = [
+    ["Date de l'export", formatDateHeure(new Date().toISOString())],
+    ['Approche', approche ? APPROACH_LABELS[approche] : NON_DISPONIBLE],
+    ['Clients analysés', formatEntier(agregat.total)],
+    ['Risque élevé', formatEntier(agregat.repartition.HIGH)],
+    ['Risque moyen', formatEntier(agregat.repartition.MEDIUM)],
+    ['Risque faible', formatEntier(agregat.repartition.LOW)],
+    ['Score moyen', formatPourcentage(agregat.scoreMoyen)],
+  ];
+  if (resultat.modality !== undefined) {
+    indicateurs.push(['Modalité', formatTexte(resultat.modality)]);
+  }
+  if (resultat.strategy !== undefined) {
+    indicateurs.push(['Stratégie de fusion', formatTexte(resultat.strategy)]);
+  }
+  if (resultat.alpha !== undefined) {
+    indicateurs.push(['Alpha', formatNombre(resultat.alpha, 4)]);
+  }
+  if (resultat.beta !== undefined) {
+    indicateurs.push(['Beta', formatNombre(resultat.beta, 4)]);
+  }
+  if (resultat.duration_seconds !== undefined) {
+    indicateurs.push(['Durée (s)', formatNombre(resultat.duration_seconds, 2)]);
+  }
+  return indicateurs;
+}
+
+function versLignesCsv(lignes: (string | number)[][]): string {
+  return lignes
+    .map((ligne) =>
+      ligne
+        .map((cellule) => {
+          const texte = String(cellule ?? '');
+          if (/[";\n]/.test(texte)) return `"${texte.replace(/"/g, '""')}"`;
+          return texte;
+        })
+        .join(';'),
+    )
+    .join('\r\n');
+}
+
+function telechargerFichier(nom: string, contenu: string, type: string): void {
+  const blob = new Blob(['\uFEFF', contenu], { type });
+  const url = URL.createObjectURL(blob);
+  const lien = document.createElement('a');
+  lien.href = url;
+  lien.download = nom;
+  document.body.appendChild(lien);
+  lien.click();
+  document.body.removeChild(lien);
+  URL.revokeObjectURL(url);
+}
+
+function echapperHtml(texte: string): string {
+  return texte
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+}
+
+function imprimerPdf(
+  titre: string,
+  blocIndicateurs: string,
+  entetes: string[],
+  lignes: string[][],
+): boolean {
+  const fenetre = window.open('', '_blank');
+  if (!fenetre) return false;
+
+  const enteteHtml = entetes.map((entete) => `<th>${echapperHtml(entete)}</th>`).join('');
+  const corpsHtml = lignes
+    .map(
+      (ligne) =>
+        `<tr>${ligne.map((cellule) => `<td>${echapperHtml(cellule)}</td>`).join('')}</tr>`,
+    )
+    .join('');
+  const horodatage = echapperHtml(formatDateHeure(new Date().toISOString()));
+
+  const html = `<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<title>${echapperHtml(titre)}</title>
+<style>
+  * { box-sizing: border-box; }
+  body { font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; margin: 24px; color: #1e293b; }
+  h1 { font-size: 18px; margin: 0 0 4px; }
+  .sous-titre { font-size: 12px; color: #64748b; margin-bottom: 16px; }
+  .indicateurs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+  .indicateur { border: 1px solid #e2e8f0; border-radius: 8px; padding: 8px 12px; font-size: 12px; color: #475569; min-width: 150px; }
+  .indicateur b { display: block; margin-top: 2px; font-size: 14px; color: #0f172a; }
+  table { width: 100%; border-collapse: collapse; font-size: 12px; }
+  th, td { border: 1px solid #e2e8f0; padding: 6px 8px; text-align: left; }
+  th { background: #f1f5f9; color: #334155; }
+  tr:nth-child(even) td { background: #f8fafc; }
+  footer { margin-top: 16px; font-size: 11px; color: #94a3b8; }
+  @media print { body { margin: 12mm; } }
+</style>
+</head>
+<body>
+  <h1>${echapperHtml(titre)}</h1>
+  <p class="sous-titre">Export généré le ${horodatage}</p>
+  ${blocIndicateurs}
+  <table>
+    <thead><tr>${enteteHtml}</tr></thead>
+    <tbody>${corpsHtml}</tbody>
+  </table>
+  <footer>Document généré automatiquement par l'application de prédiction du désabonnement — les scores sont des estimations et ne constituent pas une preuve de causalité.</footer>
+  <script>window.addEventListener('load', function () { window.print(); });</script>
+</body>
+</html>`;
+
+  fenetre.document.write(html);
+  fenetre.document.close();
+  fenetre.focus();
+  return true;
 }

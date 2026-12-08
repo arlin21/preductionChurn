@@ -1,6 +1,7 @@
-import { useState, type FormEvent } from 'react';
+import { useMemo, useState, type FormEvent } from 'react';
 import { api, messageErreur } from '../lib/api';
 import { useAsync } from '../hooks/useAsync';
+import { useNotification } from '../context/NotificationContext';
 import { Alert } from '../components/ui/Alert';
 import { Badge } from '../components/ui/Badge';
 import { Button } from '../components/ui/Button';
@@ -113,14 +114,19 @@ function TableauClient() {
               description="Vous n'avez pas encore déposé de retour."
             />
           ) : (
-            <ul className="space-y-2">
+            <ul className="space-y-4">
               {donnees.recent_texts.map((texte) => (
-                <li key={texte.id} className="rounded-md border border-slate-200 px-3 py-2">
-                  <div className="mb-1 flex items-center justify-between">
-                    <Badge variant="brand">{label(TEXT_TYPE_LABELS, texte.text_type)}</Badge>
+                <li key={texte.id} className="flex flex-col items-end">
+                  <div className="mb-1 flex items-center gap-2">
+                    <span className="text-xs font-medium text-slate-500">Vous</span>
+                    <Badge variant={varianteTypeTexte(texte.text_type)}>
+                      {label(TEXT_TYPE_LABELS, texte.text_type)}
+                    </Badge>
                     <span className="text-xs text-slate-400">{formatDateHeure(texte.created_at)}</span>
                   </div>
-                  <p className="whitespace-pre-line text-sm text-slate-700">{texte.text_content}</p>
+                  <p className="max-w-[85%] whitespace-pre-line rounded-2xl rounded-tr-sm bg-brand-600 px-4 py-2 text-sm text-white shadow-sm">
+                    {texte.text_content}
+                  </p>
                 </li>
               ))}
             </ul>
@@ -167,6 +173,7 @@ function FormulaireProfil({
   const [envoi, setEnvoi] = useState(false);
   const [erreur, setErreur] = useState<string | null>(null);
   const [succes, setSucces] = useState<string | null>(null);
+  const { notifier } = useNotification();
 
   const onSubmit = async (event: FormEvent) => {
     event.preventDefault();
@@ -186,9 +193,15 @@ function FormulaireProfil({
         number_of_complaints: versEntier(reclamations),
       });
       setSucces('Profil mis à jour avec succès.');
+      notifier('Vos informations ont été enregistrées.', {
+        variant: 'success',
+        titre: 'Profil enregistré',
+      });
       onEnregistre();
     } catch (error: unknown) {
-      setErreur(messageErreur(error));
+      const message = messageErreur(error);
+      setErreur(message);
+      notifier(message, { variant: 'error', titre: 'Enregistrement impossible' });
     } finally {
       setEnvoi(false);
     }
@@ -231,76 +244,102 @@ function FormulaireProfil({
 
 function RetoursClient() {
   const textesAsync = useAsync(() => api.clientTexts(), []);
-  const [type, setType] = useState<TextType>('REVIEW');
+  const { notifier } = useNotification();
+  const [type, setType] = useState<TextType>('COMPLAINT');
   const [contenu, setContenu] = useState('');
   const [envoi, setEnvoi] = useState(false);
   const [erreur, setErreur] = useState<string | null>(null);
-  const [succes, setSucces] = useState<string | null>(null);
+  const [accuse, setAccuse] = useState<string | null>(null);
+
+  const messages = useMemo(() => {
+    const liste = textesAsync.donnees ?? [];
+    return [...liste].sort((a, b) => {
+      const dateA = Date.parse(a.created_at);
+      const dateB = Date.parse(b.created_at);
+      if (Number.isFinite(dateA) && Number.isFinite(dateB) && dateA !== dateB) return dateA - dateB;
+      return a.id - b.id;
+    });
+  }, [textesAsync.donnees]);
 
   const onSubmit = async (event: FormEvent) => {
     event.preventDefault();
     setErreur(null);
-    setSucces(null);
-    if (contenu.trim().length < 3) {
+    setAccuse(null);
+    const texte = contenu.trim();
+    if (texte.length < 3) {
       setErreur('Le texte doit comporter au moins 3 caractères.');
       return;
     }
     setEnvoi(true);
     try {
-      await api.createClientText({ text_content: contenu.trim(), text_type: type });
+      await api.createClientText({ text_content: texte, text_type: type });
       setContenu('');
-      setSucces('Retour transmis avec succès.');
+      const libelle = label(TEXT_TYPE_LABELS, type).toLowerCase();
+      const horodatage = formatDateHeure(new Date().toISOString());
+      setAccuse(
+        `Votre ${libelle} a bien été reçue le ${horodatage}. Le service client revient vers vous sous 48 heures ouvrées.`,
+      );
+      notifier(`Votre ${libelle} a été transmise avec succès.`, {
+        variant: 'success',
+        titre: 'Envoi confirmé',
+      });
       textesAsync.recharger();
     } catch (error: unknown) {
-      setErreur(messageErreur(error));
+      const message = messageErreur(error);
+      setErreur(message);
+      notifier(message, { variant: 'error', titre: 'Envoi impossible' });
     } finally {
       setEnvoi(false);
     }
   };
 
   return (
-    <div className="grid gap-6 lg:grid-cols-2">
-      <Card>
-        <CardHeader>
-          <CardTitle>Mes retours</CardTitle>
-        </CardHeader>
-        <CardContent>
-          {textesAsync.chargement && <Chargement />}
-          {textesAsync.erreur && <Alert variant="error">{textesAsync.erreur}</Alert>}
-          {!textesAsync.chargement &&
-            !textesAsync.erreur &&
-            textesAsync.donnees?.length === 0 && (
-              <EmptyState
-                titre="Aucun retour"
-                description="Vous n'avez pas encore déposé de retour."
-              />
-            )}
-          {textesAsync.donnees && textesAsync.donnees.length > 0 && (
-            <ul className="space-y-2">
-              {textesAsync.donnees.map((texte: CustomerText) => (
-                <li key={texte.id} className="rounded-md border border-slate-200 px-3 py-2">
-                  <div className="mb-1 flex items-center justify-between">
-                    <Badge variant="brand">{label(TEXT_TYPE_LABELS, texte.text_type)}</Badge>
-                    <span className="text-xs text-slate-400">{formatDateHeure(texte.created_at)}</span>
-                  </div>
-                  <p className="whitespace-pre-line text-sm text-slate-700">{texte.text_content}</p>
-                </li>
-              ))}
-            </ul>
-          )}
-        </CardContent>
-      </Card>
+    <Card>
+      <CardHeader>
+        <CardTitle>Mes échanges avec le service client</CardTitle>
+        <Badge variant="brand">{formatEntier(messages.length)} message(s)</Badge>
+      </CardHeader>
+      <CardContent className="space-y-4">
+        <div className="flex items-center gap-2 rounded-md bg-slate-50 px-3 py-2 text-xs text-slate-500">
+          <span className="inline-flex h-2 w-2 rounded-full bg-emerald-500" />
+          Un conseiller prend en charge votre demande sous 48 heures ouvrées.
+        </div>
 
-      <Card>
-        <CardHeader>
-          <CardTitle>Déposer un retour</CardTitle>
-        </CardHeader>
-        <CardContent>
-          <form onSubmit={onSubmit} className="space-y-4">
-            {erreur && <Alert variant="error">{erreur}</Alert>}
-            {succes && <Alert variant="success">{succes}</Alert>}
+        <div className="max-h-[24rem] space-y-4 overflow-y-auto rounded-lg border border-slate-200 bg-slate-50/70 p-4">
+          {textesAsync.chargement && <Chargement hauteur="h-24" />}
+          {textesAsync.erreur && <Alert variant="error">{textesAsync.erreur}</Alert>}
+          {!textesAsync.chargement && !textesAsync.erreur && messages.length === 0 && (
+            <EmptyState
+              titre="Aucun message"
+              description="Envoyez un avis, une réclamation ou une demande d'assistance pour démarrer la conversation."
+            />
+          )}
+          {messages.map((texte: CustomerText) => (
+            <div key={texte.id} className="flex flex-col items-end">
+              <div className="mb-1 flex items-center gap-2">
+                <span className="text-xs font-medium text-slate-500">Vous</span>
+                <Badge variant={varianteTypeTexte(texte.text_type)}>
+                  {label(TEXT_TYPE_LABELS, texte.text_type)}
+                </Badge>
+                <span className="text-xs text-slate-400">{formatDateHeure(texte.created_at)}</span>
+              </div>
+              <p className="max-w-[85%] whitespace-pre-line rounded-2xl rounded-tr-sm bg-brand-600 px-4 py-2 text-sm text-white shadow-sm">
+                {texte.text_content}
+              </p>
+            </div>
+          ))}
+        </div>
+
+        <form onSubmit={onSubmit} className="space-y-3 rounded-lg border border-slate-200 p-4">
+          {erreur && <Alert variant="error">{erreur}</Alert>}
+          {accuse && (
+            <Alert variant="success" title="Message reçu">
+              {accuse}
+            </Alert>
+          )}
+          <div className="grid gap-3 sm:grid-cols-[12rem_1fr] sm:items-start">
             <Select
-              label="Type de retour"
+              label="Type de message"
               name="text_type"
               options={OPTIONS_TYPE_TEXTE}
               value={type}
@@ -312,15 +351,20 @@ function RetoursClient() {
               rows={4}
               value={contenu}
               onChange={(event) => setContenu(event.target.value)}
-              placeholder="Partagez votre avis, une réclamation ou une demande d'assistance…"
+              placeholder="Décrivez votre réclamation, votre avis ou votre demande d'assistance…"
             />
-            <Button type="submit" loading={envoi} disabled={envoi}>
-              Envoyer
+          </div>
+          <div className="flex items-center justify-between gap-3">
+            <span className="text-xs text-slate-400">
+              {formatEntier(contenu.trim().length)} caractère(s)
+            </span>
+            <Button type="submit" loading={envoi} disabled={envoi || contenu.trim().length < 3}>
+              Envoyer le message
             </Button>
-          </form>
-        </CardContent>
-      </Card>
-    </div>
+          </div>
+        </form>
+      </CardContent>
+    </Card>
   );
 }
 
@@ -346,4 +390,11 @@ function versEntier(valeur: string): number | null {
 function texteOuNull(valeur: string): string | null {
   const brut = valeur.trim();
   return brut === '' ? null : brut;
+}
+
+// Couleur de la pastille selon le type de message (avis, réclamation, ticket).
+function varianteTypeTexte(type: string): 'brand' | 'warning' | 'info' {
+  if (type === 'COMPLAINT') return 'warning';
+  if (type === 'SUPPORT_TICKET') return 'info';
+  return 'brand';
 }

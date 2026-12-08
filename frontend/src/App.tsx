@@ -1,5 +1,6 @@
 import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom';
 import { AuthProvider } from './context/AuthContext';
+import { NotificationProvider } from './context/NotificationContext';
 import { AppLayout } from './components/layout/AppLayout';
 import { ProtectedRoute } from './components/layout/ProtectedRoute';
 
@@ -25,8 +26,9 @@ import { Introuvable } from './pages/Introuvable';
 export default function App() {
   return (
     <BrowserRouter>
-      <AuthProvider>
-        <Routes>
+      <NotificationProvider>
+        <AuthProvider>
+          <Routes>
           <Route path="/connexion" element={<Connexion />} />
           <Route path="/non-autorise" element={<NonAutorise />} />
 
@@ -116,8 +118,9 @@ export default function App() {
           </Route>
 
           <Route path="*" element={<Introuvable />} />
-        </Routes>
-      </AuthProvider>
+          </Routes>
+        </AuthProvider>
+      </NotificationProvider>
     </BrowserRouter>
   );
 }
